@@ -1,11 +1,11 @@
 ---
 title: Set seller attributes and capacity
 description: Learn  how to configure seller attributes and capacity in Dynamics 365 Sales to assign records automatically based on your sellers' language, location, skills, and workload.
-author: udaykirang
-ms.author: udag
-ms.reviewer: udag
+author: lavanyakr01
+ms.author: lavanyakr
+ms.reviewer: lavanyakr
 ms.topic: how-to
-ms.date: 11/18/2024
+ms.date: 04/30/2026
 ms.custom:
   - bap-template
   - ai-gen-docs-bap
@@ -29,7 +29,7 @@ Define the attributes that you want your assignment rules to consider when they 
 
 ### Create an attribute
 
-You can set the value of an attribute either by getting it from Dynamics 365 or by entering it manually.
+Set the value of an attribute by getting it from Dynamics 365 or by entering it manually.
 
 1. Sign in to your Sales Hub app.  
 1. In the lower-left corner of the page, select **Change area** > **Sales Insights settings**.  

@@ -1,8 +1,8 @@
 ---
 title: Enable supervisor access to manage conversations | MicrosoftDocs
-description: How to enable supervisors to monitor, assign, transfer, and close conversations in the Customer Service admin center app.
-ms.date: 6/14/2024
-ms.topic: article
+description: How to enable supervisors to monitor, assign, transfer, and close conversations in the Copilot Service admin center app.
+ms.date: 05/28/2026
+ms.topic: how-to
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -13,11 +13,11 @@ ms.reviewer: laalexan
 [!INCLUDE[cc-feature-availability](../../includes/cc-feature-availability.md)]
 
 
-As an administrator, you can enable your supervisors to take specific actions on various conversations being handled by their customer service representatives (service representatives or representatives) in Omnichannel for Customer Service. You can grant your supervisors permissions to monitor, assign, transfer, and forcibly end conversations by enabling the respective permissions in the admin app.
+As an administrator, you can enable your supervisors to take specific actions on various conversations being handled by their customer service representatives (service representatives or representatives) in Dynamics 365 Contact Center. You can grant your supervisors permissions to monitor, assign, transfer, and forcibly end conversations by enabling the respective permissions in the admin app.
 
 ## Configure supervisor settings
 
-1. In the site map of Customer Service admin center, select **Insights** in **Operations**. The **Insights** page appears.
+1. In the site map of Copilot Service admin center, select **Insights** in **Operations**. The **Insights** page appears.
 1. In the **Ongoing conversation insights** section, select **Manage**. The **Omnichannel Configuration.Supervisor Settings** page is displayed.
 
 2. To enable the supervisors to perform the following actions, set the corresponding toggles to **Yes**:

@@ -1,10 +1,10 @@
 ---
 title: Introduction to the voice channel
-description: Enable customer service representatives to communicate with customers on the phone to resolve issues using the voice channel in Customer Service.
+description: Enable customer service representatives to communicate with customers on the phone to resolve issues using the voice channel in Customer Service and Dynamics 365 Contact Center.
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
-ms.date: 12/09/2024
+ms.date: 04/15/2026
 ms.topic: overview
 ms.custom:
   - ai-gen-docs-bap
@@ -14,18 +14,16 @@ ms.custom:
 
 # Introduction to the voice channel
 
-
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
+[!INCLUDE[cc-rebrand-bot-agent](../../includes/cc-rebrand-bot-agent.md)]
 
 > [!NOTE]
 > Voice-enabled Copilots provide [enhanced voice capabilities](/microsoft-copilot-studio/voice-overview). If you have an existing voice channel configured, [migrate your existing workstreams](migrate-voice-workstream.md) to make sure that they are compatible with the enhanced Copilots. New deployments and voice workstreams get the enhanced experience out of the box.
 
-[!INCLUDE[pva-rebrand](../../includes/cc-pva-rebrand.md)]
-
 [!INCLUDE[cc-trial-sign-up](../../includes/cc-trial-sign-up.md)]
 
-Enable your customer service representatives (service representative or representative) to communicate with customers on the phone to resolve issues using the voice channel in Dynamics 365 Customer Service. While many customers increasingly use chat, SMS messages, and social media to engage and request support from organizations, phone calls continue to be an important communication channel. The voice channel provides representatives with the ability to receive and make public switched telephone network (PSTN) calls through a native calling experience in Dynamics 365. Real-time AI-powered features such as live call transcription, sentiment analysis, and AI-based suggestions are available to boost productivity. The application also provides a rich set of analytics and insights, including AI-driven topic clustering and call insights.
+Enable your customer service representatives to communicate with customers on the phone to resolve issues using the voice channel in Dynamics 365 Customer Service. While many customers increasingly use chat, SMS messages, and social media to engage and request support from organizations, phone calls continue to be an important communication channel. The voice channel provides representatives with the ability to receive and make public switched telephone network (PSTN) calls through a native calling experience in Dynamics 365. Real-time AI-powered features such as live call transcription, sentiment analysis, and AI-based suggestions are available to boost productivity. The application also provides a rich set of analytics and insights, including AI-driven topic clustering and call insights.
 
 ## Why choose the voice channel
 
@@ -65,10 +63,10 @@ Take a look at some of the key capabilities that makes the voice channel great f
 
 [Install the voice channel](voice-channel-install.md)  
 [Supported cloud locations, languages, and locale codes ](voice-channel-region-availability.md)  
-[International availability of Omnichannel for Customer Service](../implement/international-availability.md)  
-[System requirements](../implement/system-requirements-omnichannel.md)  
+[International availability](/dynamics365/contact-center/implement/international-availability)  
+[System requirements](/dynamics365/contact-center/implement/system-requirements-contact-center)  
 [Provision channels](/dynamics365/contact-center/implement/provision-channels#set-up-channels)  
-[FAQ about the voice channel in Omnichannel for Customer Service](voice-channel-faqs.md)  
+[FAQ about the voice channel in Dynamics 365 Contact Center](voice-channel-faqs.md)  
 [Blog: New voice channel streamlines omnichannel customer experiences](https://cloudblogs.microsoft.com/dynamics365/bdm/2020/09/23/new-voice-channel-streamlines-omnichannel-customer-experiences/)  
 
 

@@ -28,6 +28,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [EnableEmailTemplateViews](#BKMK_EnableEmailTemplateViews)
 - [EnableSensitivityLabelsForTeamsCollab](#BKMK_EnableSensitivityLabelsForTeamsCollab)
 - [EnhancedOQOIAddProductsSettings](#BKMK_EnhancedOQOIAddProductsSettings)
+- [IsCopyOpportunityEnabled](#BKMK_IsCopyOpportunityEnabled)
 - [IsEmbedTeamsCollabEnabled](#BKMK_IsEmbedTeamsCollabEnabled)
 - [IsSalesMobilePreviewEnabled](#BKMK_IsSalesMobilePreviewEnabled)
 - [SalesMobileQuickCreateDisabled](#BKMK_SalesMobileQuickCreateDisabled)
@@ -154,6 +155,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |IsLocalizable|False|
 |MaxLength|1000|
+
+### <a name="BKMK_IsCopyOpportunityEnabled"></a> IsCopyOpportunityEnabled
+
+|Property|Value|
+|---|---|
+|Description|**Indicates whether Copy Opportunity is enabled for the organization**|
+|DisplayName|**Indicates whether Copy Opportunity is enabled for the organization**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`iscopyopportunityenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Boolean|
+|GlobalChoiceName|`organization_featureenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
 
 ### <a name="BKMK_IsEmbedTeamsCollabEnabled"></a> IsEmbedTeamsCollabEnabled
 
@@ -286,6 +303,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_constraint_based_groups](#BKMK_organization_constraint_based_groups)
 - [organization_contract_templates](#BKMK_organization_contract_templates)
 - [organization_discount_types](#BKMK_organization_discount_types)
+- [organization_entitystorageprofile](#BKMK_organization_entitystorageprofile)
 - [organization_equipment](#BKMK_organization_equipment)
 - [organization_leadtoopportunitysalesprocess](#BKMK_organization_leadtoopportunitysalesprocess)
 - [organization_marketingformdisplayattributes](#BKMK_organization_marketingformdisplayattributes)
@@ -294,9 +312,15 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_activityanalysisconfig](#BKMK_organization_msdyn_activityanalysisconfig)
 - [organization_msdyn_adaptivecardconfiguration](#BKMK_organization_msdyn_adaptivecardconfiguration)
 - [organization_msdyn_agentcopilotsetting](#BKMK_organization_msdyn_agentcopilotsetting)
+- [organization_msdyn_agentcopilotterm](#BKMK_organization_msdyn_agentcopilotterm)
 - [organization_msdyn_agentresourceforecasting](#BKMK_organization_msdyn_agentresourceforecasting)
+- [organization_msdyn_agentsourceinfo](#BKMK_organization_msdyn_agentsourceinfo)
+- [organization_msdyn_aiagentstatus](#BKMK_organization_msdyn_aiagentstatus)
+- [organization_msdyn_aiconnectormapping](#BKMK_organization_msdyn_aiconnectormapping)
 - [organization_msdyn_appcopilotconfiguration](#BKMK_organization_msdyn_appcopilotconfiguration)
 - [organization_msdyn_attributeinfluencestatistics](#BKMK_organization_msdyn_attributeinfluencestatistics)
+- [organization_msdyn_autocaseclosureagentactivity](#BKMK_organization_msdyn_autocaseclosureagentactivity)
+- [organization_msdyn_autocaseclosureagentmonitoring](#BKMK_organization_msdyn_autocaseclosureagentmonitoring)
 - [organization_msdyn_cannedmessage](#BKMK_organization_msdyn_cannedmessage)
 - [organization_msdyn_caseenrichment](#BKMK_organization_msdyn_caseenrichment)
 - [organization_msdyn_casefollowupandclosureconfiguration](#BKMK_organization_msdyn_casefollowupandclosureconfiguration)
@@ -306,7 +330,9 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_casetopicsetting](#BKMK_organization_msdyn_casetopicsetting)
 - [organization_msdyn_casetopicsummary](#BKMK_organization_msdyn_casetopicsummary)
 - [organization_msdyn_channelcapability](#BKMK_organization_msdyn_channelcapability)
+- [organization_msdyn_chtprofileconfiguration](#BKMK_organization_msdyn_chtprofileconfiguration)
 - [organization_msdyn_ciprovider](#BKMK_organization_msdyn_ciprovider)
+- [organization_msdyn_compliancerule](#BKMK_organization_msdyn_compliancerule)
 - [organization_msdyn_contactkpiitem](#BKMK_organization_msdyn_contactkpiitem)
 - [organization_msdyn_conversationsummaryinteraction](#BKMK_organization_msdyn_conversationsummaryinteraction)
 - [organization_msdyn_conversationsummarysetting](#BKMK_organization_msdyn_conversationsummarysetting)
@@ -315,6 +341,12 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_conversationtopicsetting](#BKMK_organization_msdyn_conversationtopicsetting)
 - [organization_msdyn_conversationtopicsummary](#BKMK_organization_msdyn_conversationtopicsummary)
 - [organization_msdyn_copilotinteraction](#BKMK_organization_msdyn_copilotinteraction)
+- [organization_msdyn_copilotorganizationworkload](#BKMK_organization_msdyn_copilotorganizationworkload)
+- [organization_msdyn_copilotscenariosetting](#BKMK_organization_msdyn_copilotscenariosetting)
+- [organization_msdyn_copilotskill](#BKMK_organization_msdyn_copilotskill)
+- [organization_msdyn_copilotskillmapping](#BKMK_organization_msdyn_copilotskillmapping)
+- [organization_msdyn_copilotskillrole](#BKMK_organization_msdyn_copilotskillrole)
+- [organization_msdyn_copilotstarterprompt](#BKMK_organization_msdyn_copilotstarterprompt)
 - [organization_msdyn_copilotsummarizationsetting](#BKMK_organization_msdyn_copilotsummarizationsetting)
 - [organization_msdyn_cskeyvalueconfig](#BKMK_organization_msdyn_cskeyvalueconfig)
 - [organization_msdyn_customeremailcommunication](#BKMK_organization_msdyn_customeremailcommunication)
@@ -325,6 +357,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_dailycontactkpiitem](#BKMK_organization_msdyn_dailycontactkpiitem)
 - [organization_msdyn_dailyleadkpiitem](#BKMK_organization_msdyn_dailyleadkpiitem)
 - [organization_msdyn_dailyopportunitykpiitem](#BKMK_organization_msdyn_dailyopportunitykpiitem)
+- [organization_msdyn_dataanalyticsreport_caseprocessingagent](#BKMK_organization_msdyn_dataanalyticsreport_caseprocessingagent)
 - [organization_msdyn_dataanalyticsreport_copilot](#BKMK_organization_msdyn_dataanalyticsreport_copilot)
 - [organization_msdyn_dataanalyticsreport_csrmanager](#BKMK_organization_msdyn_dataanalyticsreport_csrmanager)
 - [organization_msdyn_dataanalyticsreport_email](#BKMK_organization_msdyn_dataanalyticsreport_email)
@@ -333,8 +366,9 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_dataanalyticsreport_mc](#BKMK_organization_msdyn_dataanalyticsreport_mc)
 - [organization_msdyn_dataanalyticsreport_oc](#BKMK_organization_msdyn_dataanalyticsreport_oc)
 - [organization_msdyn_dataanalyticsreport_oc_rt](#BKMK_organization_msdyn_dataanalyticsreport_oc_rt)
+- [organization_msdyn_dataanalyticsreport_ocmodern](#BKMK_organization_msdyn_dataanalyticsreport_ocmodern)
+- [organization_msdyn_dataanalyticsreport_qualityevaluationagent](#BKMK_organization_msdyn_dataanalyticsreport_qualityevaluationagent)
 - [organization_msdyn_dataanalyticsreport_sareporting](#BKMK_organization_msdyn_dataanalyticsreport_sareporting)
-- [organization_msdyn_dataanalyticsreport_sutreporting](#BKMK_organization_msdyn_dataanalyticsreport_sutreporting)
 - [organization_msdyn_dataanalyticsreport_ur_recordrouting_rt](#BKMK_organization_msdyn_dataanalyticsreport_ur_recordrouting_rt)
 - [organization_msdyn_databaseversion](#BKMK_organization_msdyn_databaseversion)
 - [organization_msdyn_datahygienesettinginfo](#BKMK_organization_msdyn_datahygienesettinginfo)
@@ -344,13 +378,21 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_digitalsellingcompletedtask](#BKMK_organization_msdyn_digitalsellingcompletedtask)
 - [organization_msdyn_distributedlock](#BKMK_organization_msdyn_distributedlock)
 - [organization_msdyn_duplicatedetectionpluginrun](#BKMK_organization_msdyn_duplicatedetectionpluginrun)
+- [organization_msdyn_emailtemplatelanguagegroup](#BKMK_organization_msdyn_emailtemplatelanguagegroup)
+- [organization_msdyn_emailtemplatelanguagegroupitem](#BKMK_organization_msdyn_emailtemplatelanguagegroupitem)
+- [organization_msdyn_entitycopilotconfiguration](#BKMK_organization_msdyn_entitycopilotconfiguration)
 - [organization_msdyn_entityderivedinsight](#BKMK_organization_msdyn_entityderivedinsight)
+- [organization_msdyn_evaluationinputconfig](#BKMK_organization_msdyn_evaluationinputconfig)
+- [organization_msdyn_evaluationrunconfig](#BKMK_organization_msdyn_evaluationrunconfig)
 - [organization_msdyn_forecastingcache](#BKMK_organization_msdyn_forecastingcache)
 - [organization_msdyn_forecastpredictionstatus](#BKMK_organization_msdyn_forecastpredictionstatus)
 - [organization_msdyn_forecastsettingsandsummary](#BKMK_organization_msdyn_forecastsettingsandsummary)
 - [organization_msdyn_inboxcardconfiguration](#BKMK_organization_msdyn_inboxcardconfiguration)
 - [organization_msdyn_inboxconfiguration](#BKMK_organization_msdyn_inboxconfiguration)
 - [organization_msdyn_inboxentityconfig](#BKMK_organization_msdyn_inboxentityconfig)
+- [organization_msdyn_intentcoreevaluationjob](#BKMK_organization_msdyn_intentcoreevaluationjob)
+- [organization_msdyn_intentfamily_adminassignment](#BKMK_organization_msdyn_intentfamily_adminassignment)
+- [organization_msdyn_intentfamily_emailtemplateconfig](#BKMK_organization_msdyn_intentfamily_emailtemplateconfig)
 - [organization_msdyn_iottocaseprocess](#BKMK_organization_msdyn_iottocaseprocess)
 - [organization_msdyn_kbenrichment](#BKMK_organization_msdyn_kbenrichment)
 - [organization_msdyn_kbkeywordsdescsuggestionsetting](#BKMK_organization_msdyn_kbkeywordsdescsuggestionsetting)
@@ -363,6 +405,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_nextaction](#BKMK_organization_msdyn_nextaction)
 - [organization_msdyn_occhannelconfiguration](#BKMK_organization_msdyn_occhannelconfiguration)
 - [organization_msdyn_occhannelstateconfiguration](#BKMK_organization_msdyn_occhannelstateconfiguration)
+- [organization_msdyn_ocliveworkitemextension](#BKMK_organization_msdyn_ocliveworkitemextension)
 - [organization_msdyn_oclocalizationdata](#BKMK_organization_msdyn_oclocalizationdata)
 - [organization_msdyn_ocsystemmessage](#BKMK_organization_msdyn_ocsystemmessage)
 - [organization_msdyn_octag](#BKMK_organization_msdyn_octag)
@@ -370,6 +413,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_odosmetadata](#BKMK_organization_msdyn_odosmetadata)
 - [organization_msdyn_omnichannelconfiguration](#BKMK_organization_msdyn_omnichannelconfiguration)
 - [organization_msdyn_opportunitykpiitem](#BKMK_organization_msdyn_opportunitykpiitem)
+- [organization_msdyn_organizationprompt](#BKMK_organization_msdyn_organizationprompt)
 - [organization_msdyn_paneconfiguration](#BKMK_organization_msdyn_paneconfiguration)
 - [organization_msdyn_panetabconfiguration](#BKMK_organization_msdyn_panetabconfiguration)
 - [organization_msdyn_panetoolconfiguration](#BKMK_organization_msdyn_panetoolconfiguration)
@@ -379,9 +423,13 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_predictivemodelscore](#BKMK_organization_msdyn_predictivemodelscore)
 - [organization_msdyn_predictivescore](#BKMK_organization_msdyn_predictivescore)
 - [organization_msdyn_presence](#BKMK_organization_msdyn_presence)
+- [organization_msdyn_productmap](#BKMK_organization_msdyn_productmap)
 - [organization_msdyn_provider](#BKMK_organization_msdyn_provider)
 - [organization_msdyn_rawinsightentitylink](#BKMK_organization_msdyn_rawinsightentitylink)
 - [organization_msdyn_readtrackingenabledinfo](#BKMK_organization_msdyn_readtrackingenabledinfo)
+- [organization_msdyn_recommendedactionpullwatermark](#BKMK_organization_msdyn_recommendedactionpullwatermark)
+- [organization_msdyn_recommendedactionrundetails](#BKMK_organization_msdyn_recommendedactionrundetails)
+- [organization_msdyn_recommendedactionsourceagentconfig](#BKMK_organization_msdyn_recommendedactionsourceagentconfig)
 - [organization_msdyn_recomputetracker](#BKMK_organization_msdyn_recomputetracker)
 - [organization_msdyn_recurringsalesaction](#BKMK_organization_msdyn_recurringsalesaction)
 - [organization_msdyn_recurringsalesactionv2](#BKMK_organization_msdyn_recurringsalesactionv2)
@@ -396,6 +444,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_salesroutingdiagnostic](#BKMK_organization_msdyn_salesroutingdiagnostic)
 - [organization_msdyn_saruninstance](#BKMK_organization_msdyn_saruninstance)
 - [organization_msdyn_scienvironmentsettings](#BKMK_organization_msdyn_scienvironmentsettings)
+- [organization_msdyn_screenrecordingconfig](#BKMK_organization_msdyn_screenrecordingconfig)
 - [organization_msdyn_segmentationsetting](#BKMK_organization_msdyn_segmentationsetting)
 - [organization_msdyn_segmentattribute](#BKMK_organization_msdyn_segmentattribute)
 - [organization_msdyn_segmentcatalogue](#BKMK_organization_msdyn_segmentcatalogue)
@@ -403,6 +452,8 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_servicecopilotplugin](#BKMK_organization_msdyn_servicecopilotplugin)
 - [organization_msdyn_servicecopilotpluginaction](#BKMK_organization_msdyn_servicecopilotpluginaction)
 - [organization_msdyn_servicecopilotpluginrole](#BKMK_organization_msdyn_servicecopilotpluginrole)
+- [organization_msdyn_sessionextension](#BKMK_organization_msdyn_sessionextension)
+- [organization_msdyn_sessionparticipantextension](#BKMK_organization_msdyn_sessionparticipantextension)
 - [organization_msdyn_shareasconfiguration](#BKMK_organization_msdyn_shareasconfiguration)
 - [organization_msdyn_sikeyvalueconfig](#BKMK_organization_msdyn_sikeyvalueconfig)
 - [organization_msdyn_similarentitiesfeatureimportance](#BKMK_organization_msdyn_similarentitiesfeatureimportance)
@@ -419,14 +470,22 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [organization_msdyn_upgradestep](#BKMK_organization_msdyn_upgradestep)
 - [organization_msdyn_upgradeversion](#BKMK_organization_msdyn_upgradeversion)
 - [organization_msdyn_usagemetric](#BKMK_organization_msdyn_usagemetric)
-- [organization_msdyn_usagereporting](#BKMK_organization_msdyn_usagereporting)
 - [organization_msdyn_usersetting](#BKMK_organization_msdyn_usersetting)
 - [organization_msdyn_wallsavedquery](#BKMK_organization_msdyn_wallsavedquery)
 - [organization_msdyn_wkwcolleaguesforcompany](#BKMK_organization_msdyn_wkwcolleaguesforcompany)
 - [organization_msdyn_wkwcolleaguesforcontact](#BKMK_organization_msdyn_wkwcolleaguesforcontact)
+- [organization_msdyncrm_digitalassetsconfiguration](#BKMK_organization_msdyncrm_digitalassetsconfiguration)
+- [organization_msdynmkt_consent](#BKMK_organization_msdynmkt_consent)
+- [organization_msdynmkt_consentcenterconfiguration](#BKMK_organization_msdynmkt_consentcenterconfiguration)
+- [organization_msdynmkt_consentproviderlocalization](#BKMK_organization_msdynmkt_consentproviderlocalization)
+- [organization_msdynmkt_contactpointsettings](#BKMK_organization_msdynmkt_contactpointsettings)
+- [organization_msdynmkt_customerdatamapping](#BKMK_organization_msdynmkt_customerdatamapping)
+- [organization_msdynmkt_customerdataselection](#BKMK_organization_msdynmkt_customerdataselection)
 - [organization_msdynmkt_eventmetadata_sdkmessageprocessingstep](#BKMK_organization_msdynmkt_eventmetadata_sdkmessageprocessingstep)
+- [organization_msdynmkt_preferencecenterlink](#BKMK_organization_msdynmkt_preferencecenterlink)
 - [organization_opportunitysalesprocess](#BKMK_organization_opportunitysalesprocess)
 - [organization_phonetocaseprocess](#BKMK_organization_phonetocaseprocess)
+- [organization_policycriterion](#BKMK_organization_policycriterion)
 - [organization_price_levels](#BKMK_organization_price_levels)
 - [organization_ProductAssociation](#BKMK_organization_ProductAssociation)
 - [organization_products](#BKMK_organization_products)
@@ -559,6 +618,18 @@ Many-To-One Relationship: [discounttype organization_discount_types](discounttyp
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_entitystorageprofile"></a> organization_entitystorageprofile
+
+Many-To-One Relationship: [entitystorageprofile organization_entitystorageprofile](entitystorageprofile.md#BKMK_organization_entitystorageprofile)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`entitystorageprofile`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_entitystorageprofile`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_equipment"></a> organization_equipment
 
 Many-To-One Relationship: [equipment organization_equipment](equipment.md#BKMK_organization_equipment)
@@ -655,6 +726,18 @@ Many-To-One Relationship: [msdyn_agentcopilotsetting organization_msdyn_agentcop
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_agentcopilotterm"></a> organization_msdyn_agentcopilotterm
+
+Many-To-One Relationship: [msdyn_agentcopilotterm organization_msdyn_agentcopilotterm](msdyn_agentcopilotterm.md#BKMK_organization_msdyn_agentcopilotterm)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_agentcopilotterm`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_agentcopilotterm`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_agentresourceforecasting"></a> organization_msdyn_agentresourceforecasting
 
 Many-To-One Relationship: [msdyn_agentresourceforecasting organization_msdyn_agentresourceforecasting](msdyn_agentresourceforecasting.md#BKMK_organization_msdyn_agentresourceforecasting)
@@ -664,6 +747,42 @@ Many-To-One Relationship: [msdyn_agentresourceforecasting organization_msdyn_age
 |ReferencingEntity|`msdyn_agentresourceforecasting`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_agentresourceforecasting`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_agentsourceinfo"></a> organization_msdyn_agentsourceinfo
+
+Many-To-One Relationship: [msdyn_agentsourceinfo organization_msdyn_agentsourceinfo](msdyn_agentsourceinfo.md#BKMK_organization_msdyn_agentsourceinfo)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_agentsourceinfo`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_agentsourceinfo`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_aiagentstatus"></a> organization_msdyn_aiagentstatus
+
+Many-To-One Relationship: [msdyn_aiagentstatus organization_msdyn_aiagentstatus](msdyn_aiagentstatus.md#BKMK_organization_msdyn_aiagentstatus)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_aiagentstatus`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_aiagentstatus`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_aiconnectormapping"></a> organization_msdyn_aiconnectormapping
+
+Many-To-One Relationship: [msdyn_aiconnectormapping organization_msdyn_aiconnectormapping](msdyn_aiconnectormapping.md#BKMK_organization_msdyn_aiconnectormapping)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_aiconnectormapping`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_aiconnectormapping`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -688,6 +807,30 @@ Many-To-One Relationship: [msdyn_attributeinfluencestatistics organization_msdyn
 |ReferencingEntity|`msdyn_attributeinfluencestatistics`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_attributeinfluencestatistics`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_autocaseclosureagentactivity"></a> organization_msdyn_autocaseclosureagentactivity
+
+Many-To-One Relationship: [msdyn_autocaseclosureagentactivity organization_msdyn_autocaseclosureagentactivity](msdyn_autocaseclosureagentactivity.md#BKMK_organization_msdyn_autocaseclosureagentactivity)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_autocaseclosureagentactivity`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_autocaseclosureagentactivity`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_autocaseclosureagentmonitoring"></a> organization_msdyn_autocaseclosureagentmonitoring
+
+Many-To-One Relationship: [msdyn_autocaseclosureagentmonitoring organization_msdyn_autocaseclosureagentmonitoring](msdyn_autocaseclosureagentmonitoring.md#BKMK_organization_msdyn_autocaseclosureagentmonitoring)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_autocaseclosureagentmonitoring`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_autocaseclosureagentmonitoring`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -799,6 +942,18 @@ Many-To-One Relationship: [msdyn_channelcapability organization_msdyn_channelcap
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_chtprofileconfiguration"></a> organization_msdyn_chtprofileconfiguration
+
+Many-To-One Relationship: [msdyn_chtprofileconfiguration organization_msdyn_chtprofileconfiguration](msdyn_chtprofileconfiguration.md#BKMK_organization_msdyn_chtprofileconfiguration)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_chtprofileconfiguration`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_chtprofileconfiguration`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_ciprovider"></a> organization_msdyn_ciprovider
 
 Many-To-One Relationship: [msdyn_ciprovider organization_msdyn_ciprovider](msdyn_ciprovider.md#BKMK_organization_msdyn_ciprovider)
@@ -808,6 +963,18 @@ Many-To-One Relationship: [msdyn_ciprovider organization_msdyn_ciprovider](msdyn
 |ReferencingEntity|`msdyn_ciprovider`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_ciprovider`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_compliancerule"></a> organization_msdyn_compliancerule
+
+Many-To-One Relationship: [msdyn_compliancerule organization_msdyn_compliancerule](msdyn_compliancerule.md#BKMK_organization_msdyn_compliancerule)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_compliancerule`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_compliancerule`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -904,6 +1071,78 @@ Many-To-One Relationship: [msdyn_copilotinteraction organization_msdyn_copilotin
 |ReferencingEntity|`msdyn_copilotinteraction`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotinteraction`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotorganizationworkload"></a> organization_msdyn_copilotorganizationworkload
+
+Many-To-One Relationship: [msdyn_copilotorganizationworkload organization_msdyn_copilotorganizationworkload](msdyn_copilotorganizationworkload.md#BKMK_organization_msdyn_copilotorganizationworkload)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotorganizationworkload`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotorganizationworkload`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotscenariosetting"></a> organization_msdyn_copilotscenariosetting
+
+Many-To-One Relationship: [msdyn_copilotscenariosetting organization_msdyn_copilotscenariosetting](msdyn_copilotscenariosetting.md#BKMK_organization_msdyn_copilotscenariosetting)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotscenariosetting`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotscenariosetting`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotskill"></a> organization_msdyn_copilotskill
+
+Many-To-One Relationship: [msdyn_copilotskill organization_msdyn_copilotskill](msdyn_copilotskill.md#BKMK_organization_msdyn_copilotskill)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotskill`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotskill`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotskillmapping"></a> organization_msdyn_copilotskillmapping
+
+Many-To-One Relationship: [msdyn_copilotskillmapping organization_msdyn_copilotskillmapping](msdyn_copilotskillmapping.md#BKMK_organization_msdyn_copilotskillmapping)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotskillmapping`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotskillmapping`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotskillrole"></a> organization_msdyn_copilotskillrole
+
+Many-To-One Relationship: [msdyn_copilotskillrole organization_msdyn_copilotskillrole](msdyn_copilotskillrole.md#BKMK_organization_msdyn_copilotskillrole)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotskillrole`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotskillrole`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_copilotstarterprompt"></a> organization_msdyn_copilotstarterprompt
+
+Many-To-One Relationship: [msdyn_copilotstarterprompt organization_msdyn_copilotstarterprompt](msdyn_copilotstarterprompt.md#BKMK_organization_msdyn_copilotstarterprompt)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_copilotstarterprompt`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_copilotstarterprompt`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -1027,6 +1266,18 @@ Many-To-One Relationship: [msdyn_dailyopportunitykpiitem organization_msdyn_dail
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_dataanalyticsreport_caseprocessingagent"></a> organization_msdyn_dataanalyticsreport_caseprocessingagent
+
+Many-To-One Relationship: [msdyn_dataanalyticsreport_caseprocessingagent organization_msdyn_dataanalyticsreport_caseprocessingagent](msdyn_dataanalyticsreport_caseprocessingagent.md#BKMK_organization_msdyn_dataanalyticsreport_caseprocessingagent)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_dataanalyticsreport_caseprocessingagent`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_dataanalyticsreport_caseprocessingagent`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_dataanalyticsreport_copilot"></a> organization_msdyn_dataanalyticsreport_copilot
 
 Many-To-One Relationship: [msdyn_dataanalyticsreport_copilot organization_msdyn_dataanalyticsreport_copilot](msdyn_dataanalyticsreport_copilot.md#BKMK_organization_msdyn_dataanalyticsreport_copilot)
@@ -1123,6 +1374,30 @@ Many-To-One Relationship: [msdyn_dataanalyticsreport_oc_rt organization_msdyn_da
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_dataanalyticsreport_ocmodern"></a> organization_msdyn_dataanalyticsreport_ocmodern
+
+Many-To-One Relationship: [msdyn_dataanalyticsreport_ocmodern organization_msdyn_dataanalyticsreport_ocmodern](msdyn_dataanalyticsreport_ocmodern.md#BKMK_organization_msdyn_dataanalyticsreport_ocmodern)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_dataanalyticsreport_ocmodern`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_dataanalyticsreport_ocmodern`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_dataanalyticsreport_qualityevaluationagent"></a> organization_msdyn_dataanalyticsreport_qualityevaluationagent
+
+Many-To-One Relationship: [msdyn_dataanalyticsreport_qualityevaluationagent organization_msdyn_dataanalyticsreport_qualityevaluationagent](msdyn_dataanalyticsreport_qualityevaluationagent.md#BKMK_organization_msdyn_dataanalyticsreport_qualityevaluationagent)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_dataanalyticsreport_qualityevaluationagent`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_dataanalyticsreport_qualityevaluationagent`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_dataanalyticsreport_sareporting"></a> organization_msdyn_dataanalyticsreport_sareporting
 
 Many-To-One Relationship: [msdyn_dataanalyticsreport_sareporting organization_msdyn_dataanalyticsreport_sareporting](msdyn_dataanalyticsreport_sareporting.md#BKMK_organization_msdyn_dataanalyticsreport_sareporting)
@@ -1132,18 +1407,6 @@ Many-To-One Relationship: [msdyn_dataanalyticsreport_sareporting organization_ms
 |ReferencingEntity|`msdyn_dataanalyticsreport_sareporting`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_dataanalyticsreport_sareporting`|
-|IsCustomizable|`True`|
-|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
-
-### <a name="BKMK_organization_msdyn_dataanalyticsreport_sutreporting"></a> organization_msdyn_dataanalyticsreport_sutreporting
-
-Many-To-One Relationship: [msdyn_dataanalyticsreport_sutreporting organization_msdyn_dataanalyticsreport_sutreporting](msdyn_dataanalyticsreport_sutreporting.md#BKMK_organization_msdyn_dataanalyticsreport_sutreporting)
-
-|Property|Value|
-|---|---|
-|ReferencingEntity|`msdyn_dataanalyticsreport_sutreporting`|
-|ReferencingAttribute|`organizationid`|
-|ReferencedEntityNavigationPropertyName|`organization_msdyn_dataanalyticsreport_sutreporting`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -1255,6 +1518,42 @@ Many-To-One Relationship: [msdyn_duplicatedetectionpluginrun organization_msdyn_
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_emailtemplatelanguagegroup"></a> organization_msdyn_emailtemplatelanguagegroup
+
+Many-To-One Relationship: [msdyn_emailtemplatelanguagegroup organization_msdyn_emailtemplatelanguagegroup](msdyn_emailtemplatelanguagegroup.md#BKMK_organization_msdyn_emailtemplatelanguagegroup)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_emailtemplatelanguagegroup`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_emailtemplatelanguagegroup`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_emailtemplatelanguagegroupitem"></a> organization_msdyn_emailtemplatelanguagegroupitem
+
+Many-To-One Relationship: [msdyn_emailtemplatelanguagegroupitem organization_msdyn_emailtemplatelanguagegroupitem](msdyn_emailtemplatelanguagegroupitem.md#BKMK_organization_msdyn_emailtemplatelanguagegroupitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_emailtemplatelanguagegroupitem`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_emailtemplatelanguagegroupitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_entitycopilotconfiguration"></a> organization_msdyn_entitycopilotconfiguration
+
+Many-To-One Relationship: [msdyn_entitycopilotconfiguration organization_msdyn_entitycopilotconfiguration](msdyn_entitycopilotconfiguration.md#BKMK_organization_msdyn_entitycopilotconfiguration)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_entitycopilotconfiguration`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_entitycopilotconfiguration`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_entityderivedinsight"></a> organization_msdyn_entityderivedinsight
 
 Many-To-One Relationship: [msdyn_entityderivedinsight organization_msdyn_entityderivedinsight](msdyn_entityderivedinsight.md#BKMK_organization_msdyn_entityderivedinsight)
@@ -1264,6 +1563,30 @@ Many-To-One Relationship: [msdyn_entityderivedinsight organization_msdyn_entityd
 |ReferencingEntity|`msdyn_entityderivedinsight`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_entityderivedinsight`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_evaluationinputconfig"></a> organization_msdyn_evaluationinputconfig
+
+Many-To-One Relationship: [msdyn_evaluationinputconfig organization_msdyn_evaluationinputconfig](msdyn_evaluationinputconfig.md#BKMK_organization_msdyn_evaluationinputconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_evaluationinputconfig`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_evaluationinputconfig`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_evaluationrunconfig"></a> organization_msdyn_evaluationrunconfig
+
+Many-To-One Relationship: [msdyn_evaluationrunconfig organization_msdyn_evaluationrunconfig](msdyn_evaluationrunconfig.md#BKMK_organization_msdyn_evaluationrunconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_evaluationrunconfig`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_evaluationrunconfig`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -1337,6 +1660,42 @@ Many-To-One Relationship: [msdyn_inboxentityconfig organization_msdyn_inboxentit
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_inboxentityconfig`|
 |IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_intentcoreevaluationjob"></a> organization_msdyn_intentcoreevaluationjob
+
+Many-To-One Relationship: [msdyn_intentcoreevaluationjob organization_msdyn_intentcoreevaluationjob](msdyn_intentcoreevaluationjob.md#BKMK_organization_msdyn_intentcoreevaluationjob)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_intentcoreevaluationjob`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_intentcoreevaluationjob`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_intentfamily_adminassignment"></a> organization_msdyn_intentfamily_adminassignment
+
+Many-To-One Relationship: [msdyn_intentfamily_adminassignment organization_msdyn_intentfamily_adminassignment](msdyn_intentfamily_adminassignment.md#BKMK_organization_msdyn_intentfamily_adminassignment)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_intentfamily_adminassignment`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_intentfamily_adminassignment`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_intentfamily_emailtemplateconfig"></a> organization_msdyn_intentfamily_emailtemplateconfig
+
+Many-To-One Relationship: [msdyn_intentfamily_emailtemplateconfig organization_msdyn_intentfamily_emailtemplateconfig](msdyn_intentfamily_emailtemplateconfig.md#BKMK_organization_msdyn_intentfamily_emailtemplateconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_intentfamily_emailtemplateconfig`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_intentfamily_emailtemplateconfig`|
+|IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_organization_msdyn_iottocaseprocess"></a> organization_msdyn_iottocaseprocess
@@ -1483,6 +1842,18 @@ Many-To-One Relationship: [msdyn_occhannelstateconfiguration organization_msdyn_
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_ocliveworkitemextension"></a> organization_msdyn_ocliveworkitemextension
+
+Many-To-One Relationship: [msdyn_ocliveworkitemextension organization_msdyn_ocliveworkitemextension](msdyn_ocliveworkitemextension.md#BKMK_organization_msdyn_ocliveworkitemextension)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocliveworkitemextension`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_ocliveworkitemextension`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_oclocalizationdata"></a> organization_msdyn_oclocalizationdata
 
 Many-To-One Relationship: [msdyn_oclocalizationdata organization_msdyn_oclocalizationdata](msdyn_oclocalizationdata.md#BKMK_organization_msdyn_oclocalizationdata)
@@ -1565,6 +1936,18 @@ Many-To-One Relationship: [msdyn_opportunitykpiitem organization_msdyn_opportuni
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_opportunitykpiitem`|
 |IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_organizationprompt"></a> organization_msdyn_organizationprompt
+
+Many-To-One Relationship: [msdyn_organizationprompt organization_msdyn_organizationprompt](msdyn_organizationprompt.md#BKMK_organization_msdyn_organizationprompt)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_organizationprompt`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_organizationprompt`|
+|IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_organization_msdyn_paneconfiguration"></a> organization_msdyn_paneconfiguration
@@ -1675,6 +2058,18 @@ Many-To-One Relationship: [msdyn_presence organization_msdyn_presence](msdyn_pre
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_productmap"></a> organization_msdyn_productmap
+
+Many-To-One Relationship: [msdyn_productmap organization_msdyn_productmap](msdyn_productmap.md#BKMK_organization_msdyn_productmap)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_productmap`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_productmap`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_provider"></a> organization_msdyn_provider
 
 Many-To-One Relationship: [msdyn_provider organization_msdyn_provider](msdyn_provider.md#BKMK_organization_msdyn_provider)
@@ -1709,6 +2104,42 @@ Many-To-One Relationship: [msdyn_readtrackingenabledinfo organization_msdyn_read
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_readtrackingenabledinfo`|
 |IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_recommendedactionpullwatermark"></a> organization_msdyn_recommendedactionpullwatermark
+
+Many-To-One Relationship: [msdyn_recommendedactionpullwatermark organization_msdyn_recommendedactionpullwatermark](msdyn_recommendedactionpullwatermark.md#BKMK_organization_msdyn_recommendedactionpullwatermark)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_recommendedactionpullwatermark`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_recommendedactionpullwatermark`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_recommendedactionrundetails"></a> organization_msdyn_recommendedactionrundetails
+
+Many-To-One Relationship: [msdyn_recommendedactionrundetails organization_msdyn_recommendedactionrundetails](msdyn_recommendedactionrundetails.md#BKMK_organization_msdyn_recommendedactionrundetails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_recommendedactionrundetails`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_recommendedactionrundetails`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_recommendedactionsourceagentconfig"></a> organization_msdyn_recommendedactionsourceagentconfig
+
+Many-To-One Relationship: [msdyn_recommendedactionsourceagentconfig organization_msdyn_recommendedactionsourceagentconfig](msdyn_recommendedactionsourceagentconfig.md#BKMK_organization_msdyn_recommendedactionsourceagentconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_recommendedactionsourceagentconfig`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_recommendedactionsourceagentconfig`|
+|IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_organization_msdyn_recomputetracker"></a> organization_msdyn_recomputetracker
@@ -1879,6 +2310,18 @@ Many-To-One Relationship: [msdyn_scienvironmentsettings organization_msdyn_scien
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyn_screenrecordingconfig"></a> organization_msdyn_screenrecordingconfig
+
+Many-To-One Relationship: [msdyn_screenrecordingconfig organization_msdyn_screenrecordingconfig](msdyn_screenrecordingconfig.md#BKMK_organization_msdyn_screenrecordingconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_screenrecordingconfig`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_screenrecordingconfig`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdyn_segmentationsetting"></a> organization_msdyn_segmentationsetting
 
 Many-To-One Relationship: [msdyn_segmentationsetting organization_msdyn_segmentationsetting](msdyn_segmentationsetting.md#BKMK_organization_msdyn_segmentationsetting)
@@ -1960,6 +2403,30 @@ Many-To-One Relationship: [msdyn_servicecopilotpluginrole organization_msdyn_ser
 |ReferencingEntity|`msdyn_servicecopilotpluginrole`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdyn_servicecopilotpluginrole`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_sessionextension"></a> organization_msdyn_sessionextension
+
+Many-To-One Relationship: [msdyn_sessionextension organization_msdyn_sessionextension](msdyn_sessionextension.md#BKMK_organization_msdyn_sessionextension)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_sessionextension`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_sessionextension`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdyn_sessionparticipantextension"></a> organization_msdyn_sessionparticipantextension
+
+Many-To-One Relationship: [msdyn_sessionparticipantextension organization_msdyn_sessionparticipantextension](msdyn_sessionparticipantextension.md#BKMK_organization_msdyn_sessionparticipantextension)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_sessionparticipantextension`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyn_sessionparticipantextension`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -2155,18 +2622,6 @@ Many-To-One Relationship: [msdyn_usagemetric organization_msdyn_usagemetric](msd
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
-### <a name="BKMK_organization_msdyn_usagereporting"></a> organization_msdyn_usagereporting
-
-Many-To-One Relationship: [msdyn_usagereporting organization_msdyn_usagereporting](msdyn_usagereporting.md#BKMK_organization_msdyn_usagereporting)
-
-|Property|Value|
-|---|---|
-|ReferencingEntity|`msdyn_usagereporting`|
-|ReferencingAttribute|`organizationid`|
-|ReferencedEntityNavigationPropertyName|`organization_msdyn_usagereporting`|
-|IsCustomizable|`True`|
-|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
-
 ### <a name="BKMK_organization_msdyn_usersetting"></a> organization_msdyn_usersetting
 
 Many-To-One Relationship: [msdyn_usersetting organization_msdyn_usersetting](msdyn_usersetting.md#BKMK_organization_msdyn_usersetting)
@@ -2215,6 +2670,90 @@ Many-To-One Relationship: [msdyn_wkwcolleaguesforcontact organization_msdyn_wkwc
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_organization_msdyncrm_digitalassetsconfiguration"></a> organization_msdyncrm_digitalassetsconfiguration
+
+Many-To-One Relationship: [msdyncrm_digitalassetsconfiguration organization_msdyncrm_digitalassetsconfiguration](msdyncrm_digitalassetsconfiguration.md#BKMK_organization_msdyncrm_digitalassetsconfiguration)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyncrm_digitalassetsconfiguration`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdyncrm_digitalassetsconfiguration`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_consent"></a> organization_msdynmkt_consent
+
+Many-To-One Relationship: [msdynmkt_consent organization_msdynmkt_consent](msdynmkt_consent.md#BKMK_organization_msdynmkt_consent)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_consent`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_consent`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_consentcenterconfiguration"></a> organization_msdynmkt_consentcenterconfiguration
+
+Many-To-One Relationship: [msdynmkt_consentcenterconfiguration organization_msdynmkt_consentcenterconfiguration](msdynmkt_consentcenterconfiguration.md#BKMK_organization_msdynmkt_consentcenterconfiguration)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_consentcenterconfiguration`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_consentcenterconfiguration`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_consentproviderlocalization"></a> organization_msdynmkt_consentproviderlocalization
+
+Many-To-One Relationship: [msdynmkt_consentproviderlocalization organization_msdynmkt_consentproviderlocalization](msdynmkt_consentproviderlocalization.md#BKMK_organization_msdynmkt_consentproviderlocalization)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_consentproviderlocalization`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_consentproviderlocalization`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_contactpointsettings"></a> organization_msdynmkt_contactpointsettings
+
+Many-To-One Relationship: [msdynmkt_contactpointsettings organization_msdynmkt_contactpointsettings](msdynmkt_contactpointsettings.md#BKMK_organization_msdynmkt_contactpointsettings)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_contactpointsettings`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_contactpointsettings`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_customerdatamapping"></a> organization_msdynmkt_customerdatamapping
+
+Many-To-One Relationship: [msdynmkt_customerdatamapping organization_msdynmkt_customerdatamapping](msdynmkt_customerdatamapping.md#BKMK_organization_msdynmkt_customerdatamapping)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_customerdatamapping`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_customerdatamapping`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_customerdataselection"></a> organization_msdynmkt_customerdataselection
+
+Many-To-One Relationship: [msdynmkt_customerdataselection organization_msdynmkt_customerdataselection](msdynmkt_customerdataselection.md#BKMK_organization_msdynmkt_customerdataselection)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_customerdataselection`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_customerdataselection`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_organization_msdynmkt_eventmetadata_sdkmessageprocessingstep"></a> organization_msdynmkt_eventmetadata_sdkmessageprocessingstep
 
 Many-To-One Relationship: [msdynmkt_eventmetadata_sdkmessageprocessingstep organization_msdynmkt_eventmetadata_sdkmessageprocessingstep](msdynmkt_eventmetadata_sdkmessageprocessingstep.md#BKMK_organization_msdynmkt_eventmetadata_sdkmessageprocessingstep)
@@ -2224,6 +2763,18 @@ Many-To-One Relationship: [msdynmkt_eventmetadata_sdkmessageprocessingstep organ
 |ReferencingEntity|`msdynmkt_eventmetadata_sdkmessageprocessingstep`|
 |ReferencingAttribute|`organizationid`|
 |ReferencedEntityNavigationPropertyName|`organization_msdynmkt_eventmetadata_sdkmessageprocessingstep`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_msdynmkt_preferencecenterlink"></a> organization_msdynmkt_preferencecenterlink
+
+Many-To-One Relationship: [msdynmkt_preferencecenterlink organization_msdynmkt_preferencecenterlink](msdynmkt_preferencecenterlink.md#BKMK_organization_msdynmkt_preferencecenterlink)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdynmkt_preferencecenterlink`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_msdynmkt_preferencecenterlink`|
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -2250,6 +2801,18 @@ Many-To-One Relationship: [phonetocaseprocess organization_phonetocaseprocess](p
 |ReferencedEntityNavigationPropertyName|`organization_phonetocaseprocess`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_organization_policycriterion"></a> organization_policycriterion
+
+Many-To-One Relationship: [policycriterion organization_policycriterion](policycriterion.md#BKMK_organization_policycriterion)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`policycriterion`|
+|ReferencingAttribute|`organizationid`|
+|ReferencedEntityNavigationPropertyName|`organization_policycriterion`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_organization_price_levels"></a> organization_price_levels
 

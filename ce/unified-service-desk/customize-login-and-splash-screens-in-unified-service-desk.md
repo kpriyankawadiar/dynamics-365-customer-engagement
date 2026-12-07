@@ -2,14 +2,13 @@
 title: "Customize sign in and splash screens in Unified Service Desk | MicrosoftDocs"
 description: "Learn how to customize the branding of sign in and splash screens in Unified Service Desk by modifying XAML styles."
 ms.date: 06/27/2024
-ms.topic: article
+ms.topic: how-to
 author: gandhamm
 ms.author: mgandham
 ms.reviewer: mgandham
 search.audienceType: 
   - customizer
   - developer
-ms.custom: evergreen
 ---
 # Customize login and splash screens in Unified Service Desk
 You can customize the branding of [!INCLUDE[pn_unified_service_desk](../includes/pn-unified-service-desk.md)] login and splash screens to change the name and appearance of the application name on the login screen and change the application name, appearance, foreground and background colors of the splash screen by modifying XAML styles.  

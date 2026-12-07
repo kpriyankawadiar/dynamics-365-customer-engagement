@@ -1,16 +1,14 @@
 ---
-title: "Manage applications in Omnichannel for Customer Service app | MicrosoftDocs"
-description: "Learn how to manage applications using the application tab panel in Omnichannel for Customer Service app."
-ms.date: 07/02/2024
-ms.topic: article
+title: Manage applications in your contact center
+description: Learn how to manage applications using the application tab panel in Omnichannel for Customer Service app.
+ms.date: 07/30/2026
+ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
 ---
 
 # Manage applications in Omnichannel for Customer Service
-
-[!INCLUDE[cc-use-with-omnichannel](../../includes/cc-use-with-omnichannel.md)]
 
 The horizontal bar below the navigation bar is called the application tab panel. Every customer session has at least one application that is not closable; it is called an **anchor** tab. In the following image, **Omnichannel Agent Dashboard** is the anchor tab.
 

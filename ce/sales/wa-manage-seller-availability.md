@@ -1,11 +1,11 @@
 ---
 title: Let sellers set their availability
 description: Learn how to allow sellers to set their work schedule in Outlook or the CRM calendar in Dynamics 365 Sales. You can also set their availability yourself.
-author: udaykirang
-ms.author: udag
-ms.reviewer: udag
+author: lavanyakr01
+ms.author: lavanyakr
+ms.reviewer: lavanyakr
 ms.topic: how-to
-ms.date: 03/15/2024
+ms.date: 04/30/2026
 ms.custom:
   - bap-template
   - ai-gen-docs-bap
@@ -39,7 +39,7 @@ To temporarily stop assigning sellers who are on vacation or otherwise unavailab
 
 Use the Work assignment settings to configure the sellers' work hours.
 
-1. Go to **Sales insight settings** > **Sales accelerator** > **Work assignment** > **settings** .
+1. Go to **Sales insight settings** > **Sales accelerator** > **Work assignment** > **Settings** .
 
 1. In the **Work assignment settings** page, select the seller from the list and then select **Set availability**.
 

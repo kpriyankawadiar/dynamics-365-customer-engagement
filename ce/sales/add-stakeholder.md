@@ -1,8 +1,8 @@
 ---
 title: "Add stakeholders, sales team, and competitors for the opportunity | MicrosoftDocs"
 description: "Add people that you're working with on the opportunity as stakeholders and sales team."
-ms.date: 09/09/2024
-ms.topic: article
+ms.date: 09/05/2025
+ms.topic: how-to
 author: lavanyakr01
 ms.author: lavanyakr
 ms.reviewer: lavanyakr
@@ -72,7 +72,7 @@ If multiple users and teams from your organization are working on an opportunity
 Add the organizations that are competing with you for the opportunity as competitors for the opportunity.  
 
 > [!NOTE]
-> The competitors entity is not supported for Sales Professional license.  
+> Adding competitors is supported only in the Sales Hub app.  
 
 **To add competitors:**
 

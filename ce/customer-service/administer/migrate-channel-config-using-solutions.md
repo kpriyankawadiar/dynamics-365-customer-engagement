@@ -1,18 +1,17 @@
 ---
 title: Migrate configurations for channels using solutions
-description: Learn to use solutions for exporting and importing configurations pertaining to channels from source to target environments in Omnichannel for Customer Service.
-ms.date: 05/29/2024
+description: Learn to use solutions for exporting and importing configurations pertaining to channels from source to target environments in Dynamics 365 Contact Center.
+ms.date: 05/15/2026
 ms.topic: how-to
-author: mjfjesus
-ms.author: marcoje
-ms.reviewer: marcoje
+author: neeranelli
+ms.author: nenellim
+ms.reviewer: nenellim
 ms.collection:
 ms.custom: bap-template
 ---
 # Migrate configurations for channels using solutions
 
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
-
 
 Use solutions and the Configuration Migration tool to migrate the configurations from the source environment to the target environment for channels.
 
@@ -35,7 +34,7 @@ The following prerequisites must be met:
   - Lookup values
 
 > [!IMPORTANT]
-> The migration of the account, channel provider, bot configuration, and AI and analytics settings is not in scope.
+> The migration of the account, channel provider, agent configuration, and AI and analytics settings is not in scope.
 
 ## Channel configuration migration steps
 
@@ -58,14 +57,14 @@ If skill-based routing rulesets are used in your channel routing setup, perform 
 
 ## Migrate configuration for new capacity profiles
 
-If you have configured new capacity profiles in your channel routing setup, perform the steps outlined in [Migrate configuration for new capacity profiles](migrate-record-routing-config-using-solutions.md#migrate-configuration-for-new-capacity-profiles). Make sure to adjust any filtering FetchXML appropriately for all channels.
+If you have configured new capacity profiles in your channel routing setup, perform the steps outlined in [Migrate configuration for new capacity profiles](migrate-record-routing-config-using-solutions.md#migrate-configuration-for-skill-based-routing-rulesets). Make sure to adjust any filtering FetchXML appropriately for all channels.
 
 > [!TIP]
 > After you migrate a new capacity profile using the Configuration Migration tool, updates can be migrated using solutions.
 
 ## Migrate configuration for queues
 
-For migrating channel queues, perform the steps outlined in [Migrate configuration for queues](migrate-record-routing-config-using-solutions.md#migrate-configuration-for-queues). Make sure to adjust any filtering FetchXML appropriately for all channels you want to migrate.
+For migrating channel queues, perform the steps outlined in [Migrate configuration for queues](migrate-record-routing-config-using-solutions.md#migrate-configuration-for-record-queues). Make sure to adjust any filtering FetchXML appropriately for all channels you want to migrate.
 
 ## Migrate configuration for channel workstreams and channel settings
 

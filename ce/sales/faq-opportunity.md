@@ -1,11 +1,11 @@
 ---
 title: Opportunity management FAQs
 description: Get answers to frequently asked questions about opportunity management.
-ms.date: 07/25/2024
-ms.topic: troubleshooting
-author: udaykirang
-ms.author: udag
-ms.reviewer: udag
+ms.date: 09/12/2025
+ms.topic: faq
+author: lavanyakr01
+ms.author: lavanyakr
+ms.reviewer: lavanyakr
 ms.owner: shujoshi
 ms.custom:
   - bap-template
@@ -16,7 +16,7 @@ ms.custom:
 
 # Opportunity management FAQs
 
-This article answers frequently asked questions about Opportunity management in Dynamics 365 Sales, Sales premium, and Sales professional.
+This article answers frequently asked questions about Opportunity management in Dynamics 365 Sales.
 
 ## Where is the deal manager workspace?
 
@@ -97,7 +97,7 @@ If you're planning to use the [per stage model](configure-predictive-opportunity
 
 ## Can I customize the model?
 
-Yes, you are able to modify which attributes are selected to train the model. That said, the out-of-the-box model automatically selects the attributes it determines are most relevant for your business.
+Yes, you're able to modify which attributes are selected to train the model. That said, the out-of-the-box model automatically selects the attributes it determines are most relevant for your business.
 
 ## Can I create multiple models for opportunities?​
 

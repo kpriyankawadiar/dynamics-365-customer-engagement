@@ -1,8 +1,8 @@
 ---
-title: Queue Dashboard | Microsoft Docs
+title: Queue Dashboard 
 description: Learn about the Queue dashboard to better understand customer service representative performance in your organization.
-ms.date: 10/12/2022
-ms.topic: article
+ms.date: 03/05/2026
+ms.topic: concept-article
 author: gandhamm
 ms.author: mgandham
 ms.reviewer: mgandham
@@ -13,7 +13,7 @@ ms.reviewer: mgandham
 [!INCLUDE[cc-feature-availability](../../includes/cc-feature-availability.md)]
 
 
-The Queue dashboard gives you a broad overview of the customer service experience in your organization by providing insights into how specific queues are operating.
+The Queue dashboard gives you a broad overview of the customer service experience in your organization by providing insights into how specific queues are operating. Learn how to [access the dashboard](omnichannel-analytics-insights.md#access-the-dashboards).
  
 > [!div class="mx-imgBorder"]
 > ![Queue dashboard historical analytics.](../media/queue-historical-analytics.png "Queue historical analytics dashboard")
@@ -21,12 +21,7 @@ The Queue dashboard gives you a broad overview of the customer service experienc
 By default, the dashboard shows key performance indicators (KPIs) for the past month and for all channels, queues, and customer service representatives (service representatives or representatives) in your system. You can use the data filtering options to select data for specific time periods, channels, queues, service representatives, conversation status, and time zone. To filter data by duration, channel, queue, service representative, conversation status, or time zone, select a value from the respective dropdown list.
 
 > [!NOTE]
-> If you switch to a different dashboard, the filter you specified will persist and be applied to the data on all dashboards.
-
-
-### Access the Queue dashboard
-
-[!INCLUDE[cc-navigation](../../includes/cc-navigation.md)]
+> If you switch to a different dashboard, the filter you specified persists and is applied to the data on all dashboards.
 
 ## Report details
 
@@ -37,9 +32,9 @@ The following KPIs are displayed in the Queue dashboard.
 
 | KPI | Description |
 | ----------------- | ------------------ |
-| Incoming sessions | The total number of sessions initiated by customers. |
+| Incoming sessions | An incoming session is a conversation that is escalated by a chat or voice-enabled agent created in Microsoft Copilot Studio, or routed directly to an available representative. Learn more in [Incoming session](../develop/calculate-session-metrics.md#incoming-session).|
 | Engaged sessions | The number of sessions presented to a service representative that were accepted. |
-| Avg. wait time (sec) | The average time customers waited before connecting to a service representative. It's similar to "speed to answer," but this metric includes the wait time from each session within a conversation. |
+| Avg. wait time (sec) | The average time customers waited before connecting to a service representative. This metric is similar to "speed to answer," but includes the wait time from each session within a conversation. |
 | Avg. session handle time | The total session active time across engaged sessions. |
 | Transfer rate | The percentage of conversations that were transferred to another service representative or queue. |
 | Avg. session sentiment | The average predicted customer sentiment for a given session. |
@@ -52,8 +47,9 @@ The following charts are displayed in the Queue dashboard.
 
 | Title | Description |
 | ---------------- | ------------------ |
-| Incoming session vs engaged session |The total number of sessions initiated by customers versus the number of sessions initiated and accepted by a service representative.|
-| Avg. wait time (sec) | The average time customers waited before connecting to a service representative. It's similar to "speed to answer," but this metric includes wait time from each session within a conversation. |
+| Incoming session vs engaged session | This metric compares the total number of sessions that are escalated from a Microsoft Copilot Service voice or chat agent, or routed directly to an available representative.
+It compares those sessions with the number of sessions that a service representative initiates and accepts. |
+| Avg. wait time (sec) | The average time customers waited before connecting to a service representative. This metric is similar to "speed to answer," but includes wait time from each session within a conversation. |
 | Avg. session active time (min) | The average total session active time across engaged conversations. |
 | Avg. session handle time (min) | The average total session handle time across engaged conversations. |
 | Sessions rejected/timed out rate | The number of sessions presented to a service representative that weren't accepted. |
@@ -63,9 +59,9 @@ The following charts are displayed in the Queue dashboard.
 
 | Session summary | Description |
 | ---------------- | ---------------- |
-| Incoming sessions | The number of sessions initiated by a customer |
+| Incoming sessions | An incoming session is a conversation that is escalated by a chat or voice-enabled agent created in Microsoft Copilot Studio, or routed directly to an available representative. Learn more in [Incoming session](../develop/calculate-session-metrics.md#incoming-session). |
 | Engaged sessions | The number of sessions accepted by a service representative.  |
-| Avg. wait time (sec) | The average time customers waited before connecting to service representatives. This is similar to "speed to answer," but it includes wait time from each session within a conversation. |
+| Avg. wait time (sec) | The average time customers waited before connecting to service representatives. This metric is similar to "speed to answer," but includes wait time from each session within a conversation. |
 | Session rejected/timed out rate | The number of sessions presented to a service representative that weren't accepted. |
 | Transfer rate | The percentage of conversations that were transferred to another service representative or queue. |
 | Avg. session time (min) | The average time, from session start to end, for engaged sessions. |
@@ -85,12 +81,12 @@ The following charts are displayed in the Queue dashboard.
 
 | Consult/ Monitor | Descriptions | 
 | --------------------- | --------------------- |
-| Consult sessions | Number of sessions where the service representative has participated in consult mode. |
+| Consult sessions | Number of sessions where the service representative participated in consult mode. |
 | Avg consult time (min) | Average time a service representative spent during a session in consult mode. |
-| Monitor sessions | Number of sessions where the service representative has participated in monitor mode |
+| Monitor sessions | Number of sessions where the service representative participated in monitor mode |
 | Avg monitor time (min) | Average time a service representative spent on a session in monitoring mode | 
 
-A blue upward triangle next to the value indicates that the percentage has changed in a positive direction. A red downward triangle indicates that the percentage has changed in a negative direction.
+A blue upward triangle next to the value indicates that the percentage changed in a positive direction. A red downward triangle indicates that the percentage changed in a negative direction.
 
 ## Queue hourly details drill-down view
 
@@ -108,7 +104,7 @@ To view the drill-down report, select any single metric value on the required da
 [Dashboard overview](customer-service-analytics-insights-csh.md)  
 [Agent dashboard](agent-dashboard.md)  
 [Bot dashboard](oc-bot-dashboard.md)  
-[Conversation Topics dashboard](oc-conversation-topics-dashboard.md)  
+[Conversation articles dashboard](oc-conversation-topics-dashboard.md)  
 [Manage report bookmarks](manage-bookmarks.md)  
 
 

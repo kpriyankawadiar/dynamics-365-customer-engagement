@@ -2,14 +2,13 @@
 title: "Create a CTI Desktop Manager | MicrosoftDocs"
 description: "Learn about the CTI Desktop Manager component and its objects. Also, understand how to raise search requests to access call data."
 ms.date: 06/27/2024
-ms.topic: article
+ms.topic: how-to
 author: gandhamm
 ms.author: mgandham
 ms.reviewer: mgandham
 search.audienceType: 
   - customizer
   - developer
-ms.custom: evergreen
 ---
 # Create a CTI Desktop Manager in Unified Service Desk
 

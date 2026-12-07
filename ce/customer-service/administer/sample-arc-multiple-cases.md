@@ -6,7 +6,7 @@ ms.author: sdas
 ms.reviewer: sdas
 ms.topic: sample
 ms.collection:
-ms.date: 04/19/2024
+ms.date: 06/26/2026
 ms.custom: bap-template
 search.audienceType:
   - developer

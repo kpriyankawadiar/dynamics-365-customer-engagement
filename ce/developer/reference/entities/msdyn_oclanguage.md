@@ -690,8 +690,10 @@ One-To-Many Relationship: [systemuser user_msdyn_oclanguage](systemuser.md#BKMK_
 These relationships are one-to-many. Listed by **SchemaName**.
 
 - [msdyn_msdyn_oclanguage_msdyn_ocliveworkitem_customerlanguageid](#BKMK_msdyn_msdyn_oclanguage_msdyn_ocliveworkitem_customerlanguageid)
+- [msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid](#BKMK_msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid)
 - [msdyn_msdyn_oclanguage_msdyn_ocrecording_sourcelanguage](#BKMK_msdyn_msdyn_oclanguage_msdyn_ocrecording_sourcelanguage)
 - [msdyn_msdyn_oclanguage_msdyn_ocsystemmessage_defaultlanguage](#BKMK_msdyn_msdyn_oclanguage_msdyn_ocsystemmessage_defaultlanguage)
+- [msdyn_ocdispositioncode_languageid_msdyn_oclanguage](#BKMK_msdyn_ocdispositioncode_languageid_msdyn_oclanguage)
 - [msdyn_oclanguage_AsyncOperations](#BKMK_msdyn_oclanguage_AsyncOperations)
 - [msdyn_oclanguage_BulkDeleteFailures](#BKMK_msdyn_oclanguage_BulkDeleteFailures)
 - [msdyn_oclanguage_DuplicateBaseRecord](#BKMK_msdyn_oclanguage_DuplicateBaseRecord)
@@ -701,6 +703,8 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_oclanguage_PrincipalObjectAttributeAccesses](#BKMK_msdyn_oclanguage_PrincipalObjectAttributeAccesses)
 - [msdyn_oclanguage_ProcessSession](#BKMK_msdyn_oclanguage_ProcessSession)
 - [msdyn_oclanguage_SyncErrors](#BKMK_msdyn_oclanguage_SyncErrors)
+- [msdyn_promptmessagelocale_languageid_msdyn_oclanguage](#BKMK_msdyn_promptmessagelocale_languageid_msdyn_oclanguage)
+- [msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage](#BKMK_msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage)
 
 ### <a name="BKMK_msdyn_msdyn_oclanguage_msdyn_ocliveworkitem_customerlanguageid"></a> msdyn_msdyn_oclanguage_msdyn_ocliveworkitem_customerlanguageid
 
@@ -712,6 +716,18 @@ Many-To-One Relationship: [msdyn_ocliveworkitem msdyn_msdyn_oclanguage_msdyn_ocl
 |ReferencingAttribute|`msdyn_customerlanguageid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_msdyn_oclanguage_msdyn_ocliveworkitem_customerlanguageid`|
 |IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid"></a> msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid
+
+Many-To-One Relationship: [msdyn_ocmessagemaskingrule msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid](msdyn_ocmessagemaskingrule.md#BKMK_msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocmessagemaskingrule`|
+|ReferencingAttribute|`msdyn_oclanguageid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_msdyn_oclanguage_msdyn_ocmessagemaskingrule_oclanguageid`|
+|IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_msdyn_oclanguage_msdyn_ocrecording_sourcelanguage"></a> msdyn_msdyn_oclanguage_msdyn_ocrecording_sourcelanguage
@@ -735,6 +751,18 @@ Many-To-One Relationship: [msdyn_ocsystemmessage msdyn_msdyn_oclanguage_msdyn_oc
 |ReferencingEntity|`msdyn_ocsystemmessage`|
 |ReferencingAttribute|`msdyn_defaultlanguage`|
 |ReferencedEntityNavigationPropertyName|`msdyn_msdyn_oclanguage_msdyn_ocsystemmessage_defaultlanguage`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_ocdispositioncode_languageid_msdyn_oclanguage"></a> msdyn_ocdispositioncode_languageid_msdyn_oclanguage
+
+Many-To-One Relationship: [msdyn_ocdispositioncode msdyn_ocdispositioncode_languageid_msdyn_oclanguage](msdyn_ocdispositioncode.md#BKMK_msdyn_ocdispositioncode_languageid_msdyn_oclanguage)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocdispositioncode`|
+|ReferencingAttribute|`msdyn_languageid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_ocdispositioncode_languageid_msdyn_oclanguage`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -845,6 +873,30 @@ Many-To-One Relationship: [syncerror msdyn_oclanguage_SyncErrors](syncerror.md#B
 |ReferencedEntityNavigationPropertyName|`msdyn_oclanguage_SyncErrors`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_promptmessagelocale_languageid_msdyn_oclanguage"></a> msdyn_promptmessagelocale_languageid_msdyn_oclanguage
+
+Many-To-One Relationship: [msdyn_promptmessagelocale msdyn_promptmessagelocale_languageid_msdyn_oclanguage](msdyn_promptmessagelocale.md#BKMK_msdyn_promptmessagelocale_languageid_msdyn_oclanguage)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_promptmessagelocale`|
+|ReferencingAttribute|`msdyn_languageid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_promptmessagelocale_languageid_msdyn_oclanguage`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage"></a> msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage
+
+Many-To-One Relationship: [msdyn_promptmessagetemplate msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage](msdyn_promptmessagetemplate.md#BKMK_msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_promptmessagetemplate`|
+|ReferencingAttribute|`msdyn_defaultlanguageid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_promptmessagetemplate_defaultlanguageid_msdyn_oclanguage`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 
 

@@ -1,8 +1,8 @@
 ---
 title: "Print quote, invoice, or other records (Dynamics 365 Sales) | MicrosoftDocs"
 description: "Take a printed copy of a quote, invoice, or other records in Dynamics 365 Sales."
-ms.date: 12/3/2024
-ms.topic: article
+ms.date: 05/29/2026
+ms.topic: how-to
 author: lavanyakr01
 ms.author: lavanyakr
 ms.reviewer: lavanyakr

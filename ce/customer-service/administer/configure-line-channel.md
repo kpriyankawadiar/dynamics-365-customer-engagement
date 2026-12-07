@@ -1,7 +1,7 @@
 ---
-title: Configure a LINE channel
-description: Instructions to configure a LINE channel.
-ms.date: 03/03/2025
+title: Configure a LINE channel in Dynamics 365 Contact Center
+description: Learn how to configure a LINE channel in Dynamics 365 Contact Center.
+ms.date: 04/07/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -14,27 +14,23 @@ ms.collection:
 
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
+[!INCLUDE[cc-rebrand-bot-agent](../../includes/cc-rebrand-bot-agent.md)]
+
 Many customers use social messaging channels like LINE for their personal communication needs. Many also prefer using these messaging channels to engage with businesses. The asynchronous nature of these channels gives customers the convenience of getting their issues resolved when they have time. This functionality is different from real-time channels like Chat for Dynamics 365 Customer Service, where the session ends when the chat window is closed.
 
 The LINE channel gives you an opportunity to capitalize on the social media trend and engage with your customers in a seamless and personalized experience.
 
 ## Prerequisites
 
-The prerequisites to configure the LINE channel in Contact Center admin center or Customer Service admin center are as follows:
+The prerequisites to configure the LINE channel in Copilot Service admin center are as follows:
 
-1.	Create a [LINE](https://line.me/en/) handle.
-2.	Create a LINE channel in the LINE Developers console. For more information, refer to [Create a LINE channel](https://developers.line.biz/en/docs/messaging-api/getting-started/#creating-a-channel).
+-	Create a [LINE](https://line.me/en/) handle.
 
-After completing the prerequisites, you can add the LINE channel for your organization by following these steps:
-
-1.	Create a LINE channel.
-2.	Create routing rules.
+-	Create a LINE channel in the LINE Developers console. Learn more in [Create a LINE channel](https://developers.line.biz/en/docs/messaging-api/getting-started/#creating-a-channel).
 
 ## Create a LINE channel
 
-**To configure the LINE channel**
-
-1. In the site map of Contact Center admin center or Customer Service admin center, select **Channels** in **Customer support**. The **Channels** page appears.
+1. In the site map of Copilot Service admin center, select **Channels** in **Customer support**. The **Channels** page appears.
     
 1. Select **Manage** for **Messaging accounts**. The **Accounts and channels** page appears.
    
@@ -47,11 +43,19 @@ After completing the prerequisites, you can add the LINE channel for your organi
    1. On the **Account details** page, enter the following details:
       - **Channel ID:** ID of the LINE application. Go to the [LINE developer portal](https://developers.line.biz/console/) > **Provider** > **Channel** (ensure that it's a Messaging API) > **Basic settings**, and then copy the value in the **Channel ID** box.
       - **Channel secret:** Application secret of the LINE application. Go to the [LINE developer portal](https://developers.line.biz/console/) > **Provider** > **Channel** (ensure that it's a Messaging API) > **Basic settings**, and then copy the value in the **Channel secret** box.
-      - **Channel access token:** Token of the LINE application. Go to the [LINE developer portal](https://developers.line.biz/console/) > **Provider** > **Channel** (ensure that it's a Messaging API) > **Messaging API**, and then copy the value in the **Channel access token (long-lived)** box.
+      - **Channel access token:** Token of the LINE application. Go to the [LINE developer portal](https://developers.line.biz/console/) > **Provider** > **Channel** (make sure that it's a Messaging API) > **Messaging API**, and then copy the value in the **Channel access token (long-lived)** box.
    
-   1. On the **Callback information** page, copy the text in the **Callback URL** box. You use the copied information in the LINE account.
-   1. Select **Done**.
-1. To configure routing and work distribution, you can create a [workstream](create-workstreams.md) or select an existing one.
+   1. On the **Callback information** page, copy the text in the **Callback URL** box, and do as follows:
+      1. Go back to the LINE developer portal > channel messaging API setting, and update the webhook URL with this copied text.
+      1. Make sure that the webhook toggle is turned on.
+      1. Verify that LINE can connect to the webhook URL.
+   1. Save and close.
+
+1. Save the changes.
+
+## Configure routing and work distribution
+
+To configure routing and work distribution, you can create a [workstream](create-workstreams.md) or select an existing one.
 
 1. Select the workstream that you created for the LINE channel and on the workstream page, select **Set up LINE**, and configure the following options:
    1. On the **LINE** page, select an account from **Available LINE accounts**.
@@ -62,7 +66,7 @@ After completing the prerequisites, you can add the LINE channel for your organi
       - [Custom automated messages](configure-automated-message.md)
       - [Post-conversation survey](configure-post-conversation-survey.md)
    
-   1. On the **User features** page, set the toggle for **File attachments** to **On** and select the following checkboxes if you want to allow customer service representatives (service representatives or representatives) and customers to send and receive file attachments. For more information, refer to [Enable file attachments](enable-file-attachments.md).
+   1. On the **User features** page, turn on the toggle for **File attachments**, and select the following checkboxes if you want to allow customer service representatives (service representatives or representatives) and customers to send and receive file attachments. For more information, refer to [Enable file attachments](enable-file-attachments.md).
       - Customers can send file attachments.
       - Service representatives can send file attachments.
    1. Verify the settings on the **Summary** page, and select **Finish**. The LINE channel instance is configured.
@@ -71,13 +75,13 @@ After completing the prerequisites, you can add the LINE channel for your organi
 
 1. Configure work distribution. For more information, refer to [Work distribution settings](create-workstreams.md#configure-work-distribution).
 
-1. Add a bot. For more information, refer to [Configure a bot](create-workstreams.md#add-a-bot-to-a-workstream).
+1. Add an agent. For more information, refer to [Configure an agent](create-workstreams.md#add-an-agent-to-a-workstream).
 
 1. In **Advanced settings**, configure the following options based on your business needs:
    - [Sessions](session-templates.md)
-   - [Agent notifications](notification-templates.md#out-of-the-box-notification-templates)
+   - [Representative notifications](notification-templates.md#out-of-the-box-notification-templates)
    - [Context variables](manage-context-variables.md#add-context-variables)
-   - [Smart assist bots](../develop/smart-assist-bot.md)
+   - [Smart assist agents](../develop/smart-assist-bot.md)
    - [Quick replies](create-quick-replies.md)
 
 ## Customer and representative experiences
@@ -98,7 +102,7 @@ If the system doesn't identify the customer by name, a new contact record can be
 
 ## Privacy notice
 
-If you enable this feature, your data is shared with LINE and flows outside of your organization's compliance and geo boundaries (even if your organization is in a Government Cloud environment). For more information, refer to [Connect an agent to LINE](/azure/bot-service/bot-service-channel-connect-line?view=azure-bot-service-4.0&preserve-view=true).
+If you enable this feature, your data is shared with LINE and flows outside of your organization's compliance and geo boundaries (even if your organization is in a Government Cloud environment). For more information, refer to [Connect a representative to LINE](/azure/bot-service/bot-service-channel-connect-line?view=azure-bot-service-4.0&preserve-view=true).
 
 Customers are solely responsible for using Dynamics 365, this feature, and any associated feature or service in compliance with all applicable laws, such as laws related to monitoring, recording, and storing communications with their end users. This responsibility includes adequately notifying end users that their communications with representatives might be monitored, recorded, or stored and, as required by applicable laws, obtaining consent from end users before using the feature with them. Customers are also encouraged to have a mechanism in place to inform their representatives that their communications with end users may be monitored, recorded, or stored.
 

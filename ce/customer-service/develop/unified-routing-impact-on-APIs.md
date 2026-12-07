@@ -1,8 +1,8 @@
 ---
 title: Understand how unified routing affects queue items and live work items for routed records
-description: Learn how unified routing affects queue items, live work items, and the corresponding APIs.
-ms.date: 02/04/2025
-ms.topic: conceptual
+description: Learn how unified routing affects queue items, live work items, and the corresponding APIs in Dynamics 365 Customer Service and Dynamics 365 Contact Center.
+ms.date: 08/25/2026
+ms.topic: get-started
 author: gandhamm
 ms.author: mgandham
 ms.custom: bap-template
@@ -41,8 +41,12 @@ This section describes how queue items and live work items are updated when you 
 
 You can change the **Queue** field by selecting [**Add to Queue**](/power-apps/developer/data-platform/webapi/reference/addtoqueue) on the record or [**Route To**](/power-apps/developer/data-platform/webapi/reference/routeto) on the queue item.
 
-- When you change the **Queue** field from an advanced queue to another advanced queue, then the queue for the associated live work item ([msdyn_ocliveworkitem](reference/entities/msdyn_ocliveworkitem.md)) is changed to the same queue, and the unified routing services that maintain representative presence and capacity are updated with the corresponding changes.
-
+You can change the queue by selecting [**Add to Queue**](/power-apps/developer/data-platform/webapi/reference/addtoqueue) on the record or [**Route To**](/power-apps/developer/data-platform/webapi/reference/routeto) for the queue item. When you change the queue from one advanced queue to another, unified routing makes the following updates:
+  - Changes the queue for the associated live work item ([`msdyn_ocliveworkitem`](reference/entities/msdyn_ocliveworkitem.md)) to the target queue.
+  - Unassigns the representative from the live work item.
+  - Releases the capacity allocated to the representative for the work item.
+  - Returns the work item to the routing process as unassigned.
+  - Processes the work item based on the workstream type. Learn more in [Create a workstream](../administer/create-workstreams.md#create-a-workstream).
 - When you change the **Queue** field from an advanced queue to a basic queue, then the associated live work item ([msdyn_ocliveworkitem](reference/entities/msdyn_ocliveworkitem.md)) and table record are closed, the queue item is no longer considered for routing by the unified routing engine, and the unified routing services that maintain representative presence and capacity are updated with the corresponding changes.
 
 - When you change the **Queue** field from a basic queue to an advanced queue, then the queue item is no longer considered for routing by the unified routing engine. You must reroute the queue item using **Save & Route** so that the corresponding live work item can be picked up by the unified routing services. 
@@ -57,6 +61,22 @@ You can change the **Worked By** field by selecting [**Route To**](/power-apps/d
 
 > [!CAUTION]
 > If you run a custom script, flow, or action that updates the queue item, live work item, or record at the same time as the automatic assignment, then you might experience assignment errors. We recommend that you run custom scripts or flows before or after the automatic assignment is complete.
+
+### What happens when you use the Assign option (preview)
+
+By default, the feature is disabled out of the box. To enable, contact Microsoft Support.
+
+When you use **Assign** on a case form to assign the case to another representative, the following changes occur:
+
+- The case owner is updated.
+- **Worked By** is set to the assigned representative.
+- The assigned representative capacity is consumed and presence is updated.
+- All routing rules and policies are adhered to.
+
+If the selected representative doesn't have available capacity or doesn't match the required profile, the system:
+- Prompts the supervisor with a confirmation dialog.
+- Allows them to proceed with or cancel the assignment.
+
 
 ## What happens when you delete or deactivate a queue item
 

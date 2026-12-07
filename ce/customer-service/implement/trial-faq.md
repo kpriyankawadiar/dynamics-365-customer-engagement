@@ -1,8 +1,8 @@
 ---
 title: Trial FAQ - Dynamics 365 Customer Service
 description: Solutions to common questions related to Dynamics 365 Customer Service trial setup and management. Learn how to resolve platform and app-specific issues.
-ms.date: 01/07/2025
-ms.topic: conceptual
+ms.date: 02/19/2026
+ms.topic: faq
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
@@ -14,17 +14,15 @@ ms.custom:
 
 # Dynamics 365 Customer Service trial FAQ
 
-[!INCLUDE[cc-use-with-omnichannel](../../includes/cc-use-with-omnichannel.md)]
+[!INCLUDE[cc-rebrand-bot-agent](../../includes/cc-rebrand-bot-agent.md)]
 
-[!INCLUDE[pva-rebrand](../../includes/cc-pva-rebrand.md)]
-
-This article answers your most frequently asked questions about the free product trial of Customer Service and Omnichannel for Customer Service.
+This article answers your most frequently asked questions about the free product trial of Customer Service and Dynamics 365 Contact Center.
 
 [!INCLUDE [trial-platform-faqs](../../shared/trials/trial-faq-platform.md)]
 
 ### Can I convert the trial to a paid license?
 
-Yes, you can purchase licenses through direct, credit card purchase at admin.microsoft.com. Or, you can work with sales to establish a volume licensing or enterprise agreement. Visit our [Pricing page](https://dynamics.microsoft.com/pricing/) for more information on pricing and purchasing.
+Yes, you can purchase licenses through direct, credit card purchase at admin.microsoft.com. Or, you can work with sales to establish a volume licensing or enterprise agreement. Learn about pricing and purchasing in [Dynamics 365 pricing](https://go.microsoft.com/fwlink/?linkid=2309515).
 
 To purchase the license using an existing account, work with the administrator of the account to apply for licenses.
 
@@ -49,18 +47,18 @@ In the trial version, the Copilot Studio copilots are available in the English l
 The environment you receive in trial is a fully functional, Power Platform environment with the following out-of-the-box capabilities:
 
 - Dynamics 365 Customer Service Enterprise
-  - Customer Service workspace with AI-powered case and knowledge suggestions, knowledge search, and agent scripts with macros for common tasks automation
+  - Copilot Service workspace with AI-powered case and knowledge suggestions, knowledge search, and scripts with macros for common tasks automation
   - Case management, knowledge management, email
-- Digital Messaging and Voice Channel for Dynamics 365 Customer Service
+- Digital Messaging and voice channel for Dynamics 365 Customer Service
   - Chat, voice, and other digital messaging channels, and unified routing
     > [!NOTE]
     > The enhanced voice experience isn't available in the trial version.
 - Power Apps
   - To create app profiles, configure templates, customize the solution
 - Copilot Studio
-  - To add Copilot Studio bot to chat and channels
+  - To add Copilot agent to chat and channels
   > [!NOTE]
-  > If you use a personal email ID for the Customer Service trial, you can't customize the Copilot Studio bot. The default Copilot Studio bot that's used in scenarios like voice and chat tour will work with the personal email address. However, you can't access the links to customize the bot using the Copilot Studio designer.
+  > If you use a personal email ID for the Customer Service trial, you can't customize the Copilot agent. The default Copilot agent that's used in scenarios like voice and chat tour will work with the personal email address. However, you can't access the links to customize the agent using the Copilot Studio designer.
 
 - Dynamics 365 Customer Voice
   - To add pre and post-conversation surveys in messaging
@@ -97,14 +95,14 @@ Yes. You can also make outbound calls in a trial org when you bring your own pho
 
 For the list of geographical regions supported in Customer Service, see [Datacenter regions](/power-platform/admin/new-datacenter-regions).
 
-For the list of geographical regions supported in Omnichannel for Customer Service, see [International availability](international-availability.md). Additionally, the new trial experience isn't supported in Brazil, Government Community Cloud, Norway, and South Africa.
+For the list of geographical regions supported in Omnichannel for Customer Service, see [International availability](/dynamics365/contact-center/implement/international-availability). Additionally, the new trial experience isn't supported in Brazil, Government Community Cloud, Norway, and South Africa.
 
 ### Which languages are supported in the trial version of Omnichannel for Customer Service?
 
-For the list of languages supported in Omnichannel for Customer Service, see [Language availability](international-availability.md#language-availability).
+For the list of languages supported in Omnichannel for Customer Service, see [Language availability](/dynamics365/contact-center/implement/international-availability#language-availability).
 
 ### Related information
 
 [Try Customer Service](try-customer-service.md)  
-[Overview of Customer Service workspace](csw-overview.md)  
+[Overview of Copilot Service workspace](csw-overview.md)  
 [Try channels in Omnichannel for Customer Service](try-channels.md)  

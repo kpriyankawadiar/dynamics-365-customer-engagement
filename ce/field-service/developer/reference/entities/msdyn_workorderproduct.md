@@ -2,8 +2,8 @@
 title: "Work Order Product (msdyn_workorderproduct) table/entity reference (Microsoft Dynamics 365 Field Service)"
 description: "Includes schema information and supported messages for the Work Order Product (msdyn_workorderproduct) table/entity with Microsoft Dynamics 365 Field Service."
 ms.topic: generated-reference
-author: m-hartmann
-ms.author: mhart
+author: puneet-singh1
+ms.author: puneetsingh
 search.audienceType: 
   - developer
 ---
@@ -655,7 +655,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Shows the total cost of this product. This is calculated by (Unit Cost * Units) + Additional Cost + Commission Costs.**|
+|Description|**Shows the total cost of this product. This is calculated by (Unit Cost \* Units) \+ Additional Cost \+ Commission Costs.**|
 |DisplayName|**Total Cost**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -1510,6 +1510,8 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_msdyn_workorderproduct_msdyn_rmaproduct_WOProduct](#BKMK_msdyn_msdyn_workorderproduct_msdyn_rmaproduct_WOProduct)
 - [msdyn_msdyn_workorderproduct_msdyn_rtvproduct_WorkOrderProduct](#BKMK_msdyn_msdyn_workorderproduct_msdyn_rtvproduct_WorkOrderProduct)
 - [msdyn_workorderproduct_msdyn_bookingalerts](#BKMK_msdyn_workorderproduct_msdyn_bookingalerts)
+- [msdyn_workorderproduct_msdyn_ocoutboundmessages](#BKMK_msdyn_workorderproduct_msdyn_ocoutboundmessages)
+- [msdyn_workorderproduct_msdyn_ocvoicemails](#BKMK_msdyn_workorderproduct_msdyn_ocvoicemails)
 
 ### <a name="BKMK_msdyn_msdyn_workorderproduct_msdyn_customerasset_WorkOrderProduct"></a> msdyn_msdyn_workorderproduct_msdyn_customerasset_WorkOrderProduct
 
@@ -1568,6 +1570,30 @@ Many-To-One Relationship: [msdyn_bookingalert msdyn_workorderproduct_msdyn_booki
 |ReferencingEntity|`msdyn_bookingalert`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_workorderproduct_msdyn_bookingalerts`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_workorderproduct_msdyn_ocoutboundmessages"></a> msdyn_workorderproduct_msdyn_ocoutboundmessages
+
+Many-To-One Relationship: [msdyn_ocoutboundmessage msdyn_workorderproduct_msdyn_ocoutboundmessages](msdyn_ocoutboundmessage.md#BKMK_msdyn_workorderproduct_msdyn_ocoutboundmessages)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocoutboundmessage`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_workorderproduct_msdyn_ocoutboundmessages`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_workorderproduct_msdyn_ocvoicemails"></a> msdyn_workorderproduct_msdyn_ocvoicemails
+
+Many-To-One Relationship: [msdyn_ocvoicemail msdyn_workorderproduct_msdyn_ocvoicemails](msdyn_ocvoicemail.md#BKMK_msdyn_workorderproduct_msdyn_ocvoicemails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocvoicemail`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_workorderproduct_msdyn_ocvoicemails`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 

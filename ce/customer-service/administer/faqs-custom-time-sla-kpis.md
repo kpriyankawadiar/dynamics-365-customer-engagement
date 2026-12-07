@@ -1,8 +1,8 @@
 ---
 title: FAQ about custom time calculation of SLA KPIs
 description: Learn about the frequently asked questions (FAQ) about custom time calculation of SLA KPIs.
-ms.date: 06/21/2024
-ms.topic: article
+ms.date: 06/26/2026
+ms.topic: concept-article
 author: Soumyasd27
 ms.author: sdas
 ms.reviewer: sdas

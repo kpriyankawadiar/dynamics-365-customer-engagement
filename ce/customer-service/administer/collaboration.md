@@ -5,7 +5,7 @@ author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
 ms.topic: overview
-ms.date: 01/21/2025
+ms.date: 05/28/2026
 
 ---
 
@@ -14,11 +14,9 @@ ms.date: 01/21/2025
 [!INCLUDE[cc-feature-availability](../../includes/cc-feature-availability.md)]
 
 Collaboration features make it easy for customer service representatives (service representatives or representatives) to find the help they need in Microsoft Teams from within the following apps:
-- Dynamics 365 Customer Service admin center
+- Dynamics 365 Copilot Service admin center
 - Dynamics 365 Customer Service Hub
-- Dynamics 365 Customer Service workspace
-- Dynamics 365 Contact Center admin center
-- Dynamics 365 Contact Center workspace
+- Dynamics 365 Copilot Service workspace
 - Your custom apps
 
 Service representatives can use collaboration features to find experts, chat with peers in Teams, and set meetings. Collaboration helps turn your business into a unified and cohesive customer service center.
@@ -38,7 +36,7 @@ Customer support swarming helps representatives quickly resolve issues by bringi
 Representatives can share the record of the chat conversation and let participants view it without navigating away from Teams. They can share any Dynamics 365 record on Teams channels and chat conversations, and share records using search in the app. Learn more in [Share Dynamics 365 records within Microsoft Teams conversations](/dynamics365/sales/teams-integration/share-d365-record-overview?context=/dynamics365/context/customer-service-context)
 
 ### Related information
-[Configure Teams chat](configure-teams-chat.md)<br>
-[Use Teams chat](../use/use-teams-chat.md)<br>
-[Configure customer support swarming](configure-customer-support-swarming.md)<br>
+[Configure Teams chat](configure-teams-chat.md)  
+[Use Teams chat](../use/use-teams-chat.md)  
+[Configure customer support swarming](configure-customer-support-swarming.md)  
 [Use customer support swarming to resolve customer issues](../use/use-customer-support-swarming.md)

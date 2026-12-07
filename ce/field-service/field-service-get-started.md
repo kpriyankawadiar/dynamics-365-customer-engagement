@@ -1,7 +1,7 @@
 ---
 title: Get started
 description: Learn how to get started with Dynamics 365 Field Service.
-ms.date: 10/24/2024
+ms.date: 07/21/2026
 author: jshotts
 ms.author: jasonshotts
 ms.topic: overview
@@ -12,12 +12,14 @@ ms.custom: bap-template
 
 This article guides you through the first steps with the application and the scenario of creating and scheduling a work order to resolve a customer's service request.
 
+In this guide, an administrator installs and configures Field Service, a dispatcher schedules the work, and a technician completes it. You step through each role to experience the end-to-end service process.
+
 :::image type="content" source="media/get-started-page.png" alt-text="Screenshot of the Get Started page in Dynamics 365 Field Service with a highlight on the navigation item.":::
+
+## Install Dynamics 365 Field Service
 
 > [!TIP]
 > You can add users and create the following records quickly from the **Get started** page in the **Service** area of Field Service.
-
-## Install Dynamics 365 Field Service
 
 A system administrator needs to install the Field Service application for your organization. For more information, see [How to install Dynamics 365 Field Service](install-field-service.md).
 
@@ -35,7 +37,7 @@ Review default settings for the Field Service app.
 
 Field Service needs latitude and longitude values for service account records to estimate travel times when scheduling a work order to a resource.
 
-1. Make sure the environment is [connected to the Bing Maps service](field-service-maps-address-locations.md#connect-to-maps).
+1. Make sure the environment is [connected to the map service](field-service-maps-address-locations.md#connect-to-maps).
 
 1. [Enable **Auto Geo Code Addresses**](turn-on-auto-geocoding.md) to let the system help assign coordinates to an address.
 
@@ -59,7 +61,7 @@ Every customer of your company usually has its own account record. It lists thei
 
 ## Configure the work order summary
 
-Define the fields that Copilot uses to generate a summary of a work order. Learn more: [Configure the work order summary](work-order-recap.md#how-to-configure-the-summary).
+Define the fields that Copilot uses to generate a summary of a work order. Learn more: [Configure the work order summary](enable-work-order-recap.md#summary-configuration).
 
 ## Create a work order
 
@@ -86,8 +88,8 @@ Frontline workers use the mobile experience on their phone or tablet.
 
 The **Booking** tab shows the work order you scheduled to the frontline worker. Update the status of the booking and related details to indicate completion of the work order.
 
-## Analyze your operations
+## Next steps
 
-In the Field Service web application, service managers can [analyze day-to-day operations with Power BI reports](reports.md).
+- [Work order lifecycle and system statuses](work-order-status-booking-status.md)
+- [Post a work order and generate an invoice](post-work-order-invoice.md)
 
-Reports appear under **Analytics and Insights**.

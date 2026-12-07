@@ -1,7 +1,7 @@
 ---
-title: Create and manage customer accounts
-description: Learn how to create and use service account and billing accounts in Dynamics 365 Field Service.
-ms.date: 05/08/2024
+title: Create and manage customer accounts in Field Service
+description: Learn how to create and manage service accounts and billing accounts in Dynamics 365 Field Service. Set up accounts before creating work orders.
+ms.date: 06/24/2026
 author: jshotts
 ms.author: jasonshotts
 ms.topic: how-to
@@ -10,13 +10,17 @@ ms.custom: bap-template
 
 # Create and manage customer accounts
 
-An account represents a customer that receives service from a field service organization. There are two main types of accounts:
+Accounts represent the customers your field service organization works with. For account-based service processes, set up accounts to track where service is delivered and who receives invoices before you create work orders or schedule resources. Some work order types allow you to create work orders without a service account for scenarios such as business-to-consumer (B2C) service, internal maintenance, project-centered work, or integrations that provide service context from another source.
+
+Two main types of accounts exist:
 
 - **Service account** is the account that receives the on-site service by a field technician.
 
 - **Billing account** represents the account that receives invoices for the work provided. Usually, it's a shared account for multiple service accounts that belong to a central organization.
 
 For example, a wine producer corporation owns several vineyards. Each vineyard is a service account. The corporation is the billing account.
+
+Service accounts remain important when work orders use account-specific defaults such as service location, billing account, price list, tax settings, service territory, travel charges, work hour template, or work order instructions. If your organization creates work orders without a service account, make sure the relevant **Work Order Type** and business process define how those details are captured. For more information, go to [Configure service account requirements for work orders](configure-service-account-requirements-work-orders.md).
 
 ## Create a service account
 
@@ -30,15 +34,15 @@ For example, a wine producer corporation owns several vineyards. Each vineyard i
 
 1. (Optional) Enter information in the **Summary** tab.
 
-    Adding or updating an account's summary information won't update existing work orders, but will be reflected in future work orders.
+    Adding or updating an account's summary information doesn't update existing work orders, but it is reflected in future work orders.
 
 1. (Optional) Select the **Details** tab and enter the account's company profile information, contact preferences, and billing and shipping defaults.
 
 1. (Optional) Select the **Servicing** tab and enter accounting and service defaults for work orders associated with the account.
 
-    - **Billing Account**: Sets the billing account on the work order when this account is selected as the service account. If no billing account is specified, the service account acts as both the service account and the billing account.
+    - **Billing Account**: Sets the billing account on the work order when a dispatcher selects this account as the service account. If you don't specify a billing account, the service account acts as both the service account and the billing account.
 
-    - **Product Price List**: Sets the [price list](create-price-list.md) for this account. If a billing account is specified, work orders use the price list in the billing account record. If the selected price list doesn't contain products or services, the list price on the product record is used.
+    - **Price List**: Sets the [price list](create-price-list.md) for this account. If you specify a billing account, work orders use the price list in the billing account record. If the selected price list doesn't contain products or services, the list price on the product record is used.
 
     - **Tax Exempt**: Determines whether sales tax is added to the price of work orders. Set to **Yes** to *not* add sales tax. Set to **No** to [specify a sales tax code](set-up-tax-codes.md) for the work order price and invoice.
 
@@ -58,10 +62,12 @@ For example, a wine producer corporation owns several vineyards. Each vineyard i
 
     - **Work Order Instructions**: A text note that populates the **Instructions** field on work orders. Use this note to help technicians follow processes specific to this account.
 
-1. Select **Save**.
+1. Select **Save & Close**.
 
 ## Next steps
 
-[Create a work order to coordinate and schedule resources and activities](create-work-order.md).
+- [Create a work order to coordinate and schedule resources and activities](create-work-order.md).
+- [Set up price lists](create-price-list.md)
+- [Set up service territories](set-up-territories.md)
 
 [!INCLUDE[footer-include](../includes/footer-banner.md)]

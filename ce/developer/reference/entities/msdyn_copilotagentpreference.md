@@ -1,6 +1,6 @@
 ---
-title: "Agent Preference For Copilot (msdyn_copilotagentpreference) table/entity reference (Microsoft Dynamics 365)"
-description: "Includes schema information and supported messages for the Agent Preference For Copilot (msdyn_copilotagentpreference) table/entity with Microsoft Dynamics 365."
+title: "User Preference For Copilot (msdyn_copilotagentpreference) table/entity reference (Microsoft Dynamics 365)"
+description: "Includes schema information and supported messages for the User Preference For Copilot (msdyn_copilotagentpreference) table/entity with Microsoft Dynamics 365."
 ms.topic: generated-reference
 author: JimDaly
 ms.author: jdaly
@@ -8,13 +8,13 @@ search.audienceType:
   - developer
 ---
 
-# Agent Preference For Copilot (msdyn_copilotagentpreference) table/entity reference (Microsoft Dynamics 365)
+# User Preference For Copilot (msdyn_copilotagentpreference) table/entity reference (Microsoft Dynamics 365)
 
 
 
 ## Messages
 
-The following table lists the messages for the Agent Preference For Copilot (msdyn_copilotagentpreference) table.
+The following table lists the messages for the User Preference For Copilot (msdyn_copilotagentpreference) table.
 Messages represent operations that can be performed on the table. They may also be events.
 
 | Name <br />Is Event? |Web API Operation |SDK for .NET |
@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_copilotagentpreferences(*msdyn_copilotagentpreferenceid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_copilotagentpreferences<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -47,12 +46,12 @@ Messages represent operations that can be performed on the table. They may also 
 
 ## Properties
 
-The following table lists selected properties for the Agent Preference For Copilot (msdyn_copilotagentpreference) table.
+The following table lists selected properties for the User Preference For Copilot (msdyn_copilotagentpreference) table.
 
 |Property|Value|
 | --- | --- |
-| **DisplayName** | **Agent Preference For Copilot** |
-| **DisplayCollectionName** | **Agent Preferences For Copilot** |
+| **DisplayName** | **User Preference For Copilot** |
+| **DisplayCollectionName** | **Representative Preferences For Copilot** |
 | **SchemaName** | `msdyn_copilotagentpreference` |
 | **CollectionSchemaName** | `msdyn_copilotagentpreferences` |
 | **EntitySetName** | `msdyn_copilotagentpreferences`|
@@ -68,10 +67,18 @@ The following table lists selected properties for the Agent Preference For Copil
 These columns/attributes return true for either **IsValidForCreate** or **IsValidForUpdate** (usually both). Listed by **SchemaName**.
 
 - [ImportSequenceNumber](#BKMK_ImportSequenceNumber)
+- [msdyn_agentprompts](#BKMK_msdyn_agentprompts)
 - [msdyn_copilotagentpreferenceId](#BKMK_msdyn_copilotagentpreferenceId)
+- [msdyn_copilottoolscope](#BKMK_msdyn_copilottoolscope)
+- [msdyn_enabledefaultexecution](#BKMK_msdyn_enabledefaultexecution)
+- [msdyn_enabledskills](#BKMK_msdyn_enabledskills)
+- [msdyn_isfullpagecopilotenabled](#BKMK_msdyn_isfullpagecopilotenabled)
 - [msdyn_kbfilterscope](#BKMK_msdyn_kbfilterscope)
 - [msdyn_name](#BKMK_msdyn_name)
 - [msdyn_pluginscope](#BKMK_msdyn_pluginscope)
+- [msdyn_prioritizationcolumns](#BKMK_msdyn_prioritizationcolumns)
+- [msdyn_prioritizationfetchxml](#BKMK_msdyn_prioritizationfetchxml)
+- [msdyn_prioritizationprompt](#BKMK_msdyn_prioritizationprompt)
 - [OverriddenCreatedOn](#BKMK_OverriddenCreatedOn)
 - [OwnerId](#BKMK_OwnerId)
 - [OwnerIdType](#BKMK_OwnerIdType)
@@ -94,17 +101,100 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |MaxValue|2147483647|
 |MinValue|-2147483648|
 
+### <a name="BKMK_msdyn_agentprompts"></a> msdyn_agentprompts
+
+|Property|Value|
+|---|---|
+|Description|**Stores prompts based on representative preference**|
+|DisplayName|**Representative prompts**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_agentprompts`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|1048576|
+
 ### <a name="BKMK_msdyn_copilotagentpreferenceId"></a> msdyn_copilotagentpreferenceId
 
 |Property|Value|
 |---|---|
 |Description|**Unique identifier for entity instances**|
-|DisplayName|**Agent Preference For Copilot**|
+|DisplayName|**User Preference For Copilot**|
 |IsValidForForm|False|
 |IsValidForRead|True|
 |LogicalName|`msdyn_copilotagentpreferenceid`|
 |RequiredLevel|SystemRequired|
 |Type|Uniqueidentifier|
+
+### <a name="BKMK_msdyn_copilottoolscope"></a> msdyn_copilottoolscope
+
+|Property|Value|
+|---|---|
+|Description|**Copilot tool scope**|
+|DisplayName|**Copilot tool scope**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_copilottoolscope`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|1048576|
+
+### <a name="BKMK_msdyn_enabledefaultexecution"></a> msdyn_enabledefaultexecution
+
+|Property|Value|
+|---|---|
+|Description|**Enable Default Execution**|
+|DisplayName|**Enable Default Execution**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_enabledefaultexecution`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_copilotagentpreference_msdyn_enabledefaultexecution`|
+|DefaultValue|True|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_enabledskills"></a> msdyn_enabledskills
+
+|Property|Value|
+|---|---|
+|Description|**Enabled skills**|
+|DisplayName|**Enabled skills**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_enabledskills`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|4000|
+
+### <a name="BKMK_msdyn_isfullpagecopilotenabled"></a> msdyn_isfullpagecopilotenabled
+
+|Property|Value|
+|---|---|
+|Description|**Is Full-page Copilot Enabled**|
+|DisplayName|**Is Full-page Copilot Enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isfullpagecopilotenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_copilotagentpreference_msdyn_isfullpagecopilotenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
 
 ### <a name="BKMK_msdyn_kbfilterscope"></a> msdyn_kbfilterscope
 
@@ -149,6 +239,57 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_pluginscope`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|1048576|
+
+### <a name="BKMK_msdyn_prioritizationcolumns"></a> msdyn_prioritizationcolumns
+
+|Property|Value|
+|---|---|
+|Description|**Prioritization Columns (Deprecated)**|
+|DisplayName|**Prioritization Columns (Deprecated)**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_prioritizationcolumns`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|1048576|
+
+### <a name="BKMK_msdyn_prioritizationfetchxml"></a> msdyn_prioritizationfetchxml
+
+|Property|Value|
+|---|---|
+|Description|**Prioritization Fetch Xml (Deprecated)**|
+|DisplayName|**Prioritization Fetch Xml (Deprecated)**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_prioritizationfetchxml`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|1048576|
+
+### <a name="BKMK_msdyn_prioritizationprompt"></a> msdyn_prioritizationprompt
+
+|Property|Value|
+|---|---|
+|Description|**Prioritization Prompt (Deprecated)**|
+|DisplayName|**Prioritization Prompt (Deprecated)**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_prioritizationprompt`|
 |RequiredLevel|None|
 |Type|Memo|
 |Format|Text|
@@ -203,7 +344,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Status of the Agent Preference For Copilot**|
+|Description|**Status of the User Preference For Copilot**|
 |DisplayName|**Status**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -224,7 +365,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Reason for the status of the Agent Preference For Copilot**|
+|Description|**Reason for the status of the User Preference For Copilot**|
 |DisplayName|**Status Reason**|
 |IsValidForForm|True|
 |IsValidForRead|True|

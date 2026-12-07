@@ -2,8 +2,8 @@
 title: "Ship Via (msdyn_shipvia) table/entity reference (Microsoft Dynamics 365 Field Service)"
 description: "Includes schema information and supported messages for the Ship Via (msdyn_shipvia) table/entity with Microsoft Dynamics 365 Field Service."
 ms.topic: generated-reference
-author: m-hartmann
-ms.author: mhart
+author: puneet-singh1
+ms.author: puneetsingh
 search.audienceType: 
   - developer
 ---
@@ -434,6 +434,8 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_msdyn_shipvia_msdyn_rmareceipt_ShipVia](#BKMK_msdyn_msdyn_shipvia_msdyn_rmareceipt_ShipVia)
 - [msdyn_msdyn_shipvia_msdyn_rtv_ShipVia](#BKMK_msdyn_msdyn_shipvia_msdyn_rtv_ShipVia)
 - [msdyn_shipvia_msdyn_bookingalerts](#BKMK_msdyn_shipvia_msdyn_bookingalerts)
+- [msdyn_shipvia_msdyn_ocoutboundmessages](#BKMK_msdyn_shipvia_msdyn_ocoutboundmessages)
+- [msdyn_shipvia_msdyn_ocvoicemails](#BKMK_msdyn_shipvia_msdyn_ocvoicemails)
 
 ### <a name="BKMK_msdyn_msdyn_shipvia_msdyn_purchaseorder_ShipVia"></a> msdyn_msdyn_shipvia_msdyn_purchaseorder_ShipVia
 
@@ -504,6 +506,30 @@ Many-To-One Relationship: [msdyn_bookingalert msdyn_shipvia_msdyn_bookingalerts]
 |ReferencingEntity|`msdyn_bookingalert`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_shipvia_msdyn_bookingalerts`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_shipvia_msdyn_ocoutboundmessages"></a> msdyn_shipvia_msdyn_ocoutboundmessages
+
+Many-To-One Relationship: [msdyn_ocoutboundmessage msdyn_shipvia_msdyn_ocoutboundmessages](msdyn_ocoutboundmessage.md#BKMK_msdyn_shipvia_msdyn_ocoutboundmessages)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocoutboundmessage`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_shipvia_msdyn_ocoutboundmessages`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_shipvia_msdyn_ocvoicemails"></a> msdyn_shipvia_msdyn_ocvoicemails
+
+Many-To-One Relationship: [msdyn_ocvoicemail msdyn_shipvia_msdyn_ocvoicemails](msdyn_ocvoicemail.md#BKMK_msdyn_shipvia_msdyn_ocvoicemails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocvoicemail`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_shipvia_msdyn_ocvoicemails`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 

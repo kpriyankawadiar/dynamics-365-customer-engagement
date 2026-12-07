@@ -76,12 +76,15 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_DefaultBookingCanceledStatus](#BKMK_msdyn_DefaultBookingCanceledStatus)
 - [msdyn_DefaultBookingCommittedStatus](#BKMK_msdyn_DefaultBookingCommittedStatus)
 - [msdyn_DefaultBookingDuration](#BKMK_msdyn_DefaultBookingDuration)
+- [msdyn_DefaultBookingMethodSA](#BKMK_msdyn_DefaultBookingMethodSA)
+- [msdyn_DefaultBookingMethodSB](#BKMK_msdyn_DefaultBookingMethodSB)
 - [msdyn_DefaultRequirementActiveStatus](#BKMK_msdyn_DefaultRequirementActiveStatus)
 - [msdyn_DefaultRequirementCanceledStatus](#BKMK_msdyn_DefaultRequirementCanceledStatus)
 - [msdyn_DefaultRequirementCompletedStatus](#BKMK_msdyn_DefaultRequirementCompletedStatus)
 - [msdyn_DisableRequirementAutoCreation](#BKMK_msdyn_DisableRequirementAutoCreation)
 - [msdyn_enablequickbook](#BKMK_msdyn_enablequickbook)
 - [msdyn_EntityLogicalName](#BKMK_msdyn_EntityLogicalName)
+- [msdyn_IgnoreTimeZoneInScheduleAssistant](#BKMK_msdyn_IgnoreTimeZoneInScheduleAssistant)
 - [msdyn_RequirementRelationshipLogicalName](#BKMK_msdyn_RequirementRelationshipLogicalName)
 - [msdyn_ResourceAvailabilityRetrievalLimit](#BKMK_msdyn_ResourceAvailabilityRetrievalLimit)
 - [msdyn_RetrieveConstraintsQuery](#BKMK_msdyn_RetrieveConstraintsQuery)
@@ -237,6 +240,51 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |MaxValue|2147483647|
 |MinValue|0|
 
+### <a name="BKMK_msdyn_DefaultBookingMethodSA"></a> msdyn_DefaultBookingMethodSA
+
+|Property|Value|
+|---|---|
+|Description|**Default booking method for the Schedule Assistant booking panel.**|
+|DisplayName|**Default Booking Method (Schedule Assistant)**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_defaultbookingmethodsa`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue||
+|GlobalChoiceName|`msdyn_defaultbookingmethodsa`|
+
+#### msdyn_DefaultBookingMethodSA Choices/Options
+
+|Value|Label|
+|---|---|
+|192350010|**Full Requirement**|
+|192350011|**Remaining Requirement**|
+
+### <a name="BKMK_msdyn_DefaultBookingMethodSB"></a> msdyn_DefaultBookingMethodSB
+
+|Property|Value|
+|---|---|
+|Description|**Default booking method for the Schedule Board booking panel.**|
+|DisplayName|**Default Booking Method (Schedule Board)**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_defaultbookingmethodsb`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue||
+|GlobalChoiceName|`msdyn_defaultbookingmethodsb`|
+
+#### msdyn_DefaultBookingMethodSB Choices/Options
+
+|Value|Label|
+|---|---|
+|192350001|**Full Capacity**|
+|192350002|**Remaining Capacity**|
+|192350003|**Evenly Distribute Hours**|
+|192350004|**Percentage Capacity**|
+|192350005|**Front Load Hours**|
+
 ### <a name="BKMK_msdyn_DefaultRequirementActiveStatus"></a> msdyn_DefaultRequirementActiveStatus
 
 |Property|Value|
@@ -324,6 +372,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |IsLocalizable|False|
 |MaxLength|450|
+
+### <a name="BKMK_msdyn_IgnoreTimeZoneInScheduleAssistant"></a> msdyn_IgnoreTimeZoneInScheduleAssistant
+
+|Property|Value|
+|---|---|
+|Description|**Time Zone Agnosticism applies only to single requirement in Schedule Assistant.**|
+|DisplayName|**Ignore Time Zone in Schedule Assistant**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_ignoretimezoneinscheduleassistant`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_bookingsetupmetadata_msdyn_ignoretimezoneinscheduleassistant`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
 
 ### <a name="BKMK_msdyn_RequirementRelationshipLogicalName"></a> msdyn_RequirementRelationshipLogicalName
 
@@ -717,7 +781,7 @@ One-To-Many Relationship: [businessunit business_unit_msdyn_bookingsetupmetadata
 |ReferencingAttribute|`owningbusinessunit`|
 |ReferencingEntityNavigationPropertyName|`owningbusinessunit`|
 |IsHierarchical||
-|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `NoCascade`<br />Delete: `Restrict`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+|CascadeConfiguration|Archive: `Restrict`<br />Assign: `NoCascade`<br />Delete: `Restrict`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
 
 ### <a name="BKMK_lk_msdyn_bookingsetupmetadata_createdby"></a> lk_msdyn_bookingsetupmetadata_createdby
 

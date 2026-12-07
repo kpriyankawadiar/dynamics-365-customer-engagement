@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msfp_surveyinvites(*activityid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msfp_surveyinvites<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -101,6 +100,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msfp_invitestatusreason](#BKMK_msfp_invitestatusreason)
 - [msfp_inviteupdateddate](#BKMK_msfp_inviteupdateddate)
 - [msfp_isincentiveEnabled](#BKMK_msfp_isincentiveEnabled)
+- [msfp_longurl](#BKMK_msfp_longurl)
 - [msfp_otherproperties](#BKMK_msfp_otherproperties)
 - [msfp_respondent](#BKMK_msfp_respondent)
 - [msfp_sourcesurveyidentifier](#BKMK_msfp_sourcesurveyidentifier)
@@ -563,7 +563,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Bounce category details for survey invite**|
+|Description|**Invite bounce category**|
 |DisplayName|**Invite bounce category**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -599,7 +599,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Bounce category details for survey invite**|
+|Description|**Bounce  details for survey invite**|
 |DisplayName|**Invite bounce details**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -761,6 +761,23 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |DefaultValue|False|
 |True Label|Yes|
 |False Label|No|
+
+### <a name="BKMK_msfp_longurl"></a> msfp_longurl
+
+|Property|Value|
+|---|---|
+|Description|**Long URL for survey invitation.**|
+|DisplayName|**Survey invitation Long URL**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msfp_longurl`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Url|
+|FormatName|Url|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|2000|
 
 ### <a name="BKMK_msfp_otherproperties"></a> msfp_otherproperties
 
@@ -999,7 +1016,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |LogicalName|`regardingobjectid`|
 |RequiredLevel|None|
 |Type|Lookup|
-|Targets|account, adx_invitation, bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contact, contract, entitlement, entitlementtemplate, incident, interactionforemail, invoice, knowledgearticle, knowledgebaserecord, lead, msdyn_customerasset, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, mspp_adplacement, mspp_pollplacement, mspp_publishingstatetransitionrule, mspp_redirect, mspp_shortcut, mspp_website, opportunity, quote, salesorder, site|
+|Targets|account, adx_invitation, bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contact, contract, entitlement, entitlementtemplate, incident, interactionforemail, invoice, knowledgearticle, knowledgebaserecord, lead, msdyn_customerasset, msdyn_emailthread, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, mspp_adplacement, mspp_pollplacement, mspp_publishingstatetransitionrule, mspp_redirect, mspp_shortcut, mspp_website, opportunity, quote, salesorder, site|
 
 ### <a name="BKMK_RegardingObjectTypeCode"></a> RegardingObjectTypeCode
 
@@ -1673,6 +1690,7 @@ These relationships are many-to-one. Listed by **SchemaName**.
 - [knowledgebaserecord_msfp_surveyinvites](#BKMK_knowledgebaserecord_msfp_surveyinvites)
 - [lead_msfp_surveyinvites](#BKMK_lead_msfp_surveyinvites)
 - [msdyn_customerasset_msfp_surveyinvites](#BKMK_msdyn_customerasset_msfp_surveyinvites)
+- [msdyn_emailthread_msfp_surveyinvites](#BKMK_msdyn_emailthread_msfp_surveyinvites)
 - [msdyn_postalbum_msfp_surveyinvites](#BKMK_msdyn_postalbum_msfp_surveyinvites)
 - [msdyn_salessuggestion_msfp_surveyinvites](#BKMK_msdyn_salessuggestion_msfp_surveyinvites)
 - [msdyn_swarm_msfp_surveyinvites](#BKMK_msdyn_swarm_msfp_surveyinvites)
@@ -1946,6 +1964,19 @@ One-To-Many Relationship: [msdyn_customerasset msdyn_customerasset_msfp_surveyin
 |ReferencedAttribute|`msdyn_customerassetid`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencingEntityNavigationPropertyName|`regardingobjectid_msdyn_customerasset_msfp_surveyinvite`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
+
+### <a name="BKMK_msdyn_emailthread_msfp_surveyinvites"></a> msdyn_emailthread_msfp_surveyinvites
+
+One-To-Many Relationship: [msdyn_emailthread msdyn_emailthread_msfp_surveyinvites](msdyn_emailthread.md#BKMK_msdyn_emailthread_msfp_surveyinvites)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_emailthread`|
+|ReferencedAttribute|`msdyn_emailthreadid`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencingEntityNavigationPropertyName|`regardingobjectid_msdyn_emailthread_msfp_surveyinvite`|
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
 
@@ -2320,6 +2351,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 
 - [CampaignResponse_msfp_surveyinvites](#BKMK_CampaignResponse_msfp_surveyinvites)
 - [msfp_msfp_surveyinvite_msfp_surveyresponse_surveyinviteid](#BKMK_msfp_msfp_surveyinvite_msfp_surveyresponse_surveyinviteid)
+- [msfp_shorturl_inviteid_msfp_surveyinvite](#BKMK_msfp_shorturl_inviteid_msfp_surveyinvite)
 - [msfp_surveyinvite_ActionCards](#BKMK_msfp_surveyinvite_ActionCards)
 - [msfp_surveyinvite_activity_parties](#BKMK_msfp_surveyinvite_activity_parties)
 - [msfp_surveyinvite_Annotations](#BKMK_msfp_surveyinvite_Annotations)
@@ -2357,6 +2389,18 @@ Many-To-One Relationship: [msfp_surveyresponse msfp_msfp_surveyinvite_msfp_surve
 |ReferencedEntityNavigationPropertyName|`msfp_msfp_surveyinvite_msfp_surveyresponse_surveyinviteid`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msfp_shorturl_inviteid_msfp_surveyinvite"></a> msfp_shorturl_inviteid_msfp_surveyinvite
+
+Many-To-One Relationship: [msfp_shorturl msfp_shorturl_inviteid_msfp_surveyinvite](msfp_shorturl.md#BKMK_msfp_shorturl_inviteid_msfp_surveyinvite)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msfp_shorturl`|
+|ReferencingAttribute|`msfp_inviteid`|
+|ReferencedEntityNavigationPropertyName|`msfp_shorturl_inviteid_msfp_surveyinvite`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msfp_surveyinvite_ActionCards"></a> msfp_surveyinvite_ActionCards
 
@@ -2520,4 +2564,4 @@ Many-To-One Relationship: [syncerror msfp_surveyinvite_SyncErrors](syncerror.md#
 
 [Dataverse table/entity reference](/power-apps/developer/data-platform/reference/about-entity-reference)  
 [Dataverse Web API Reference](/power-apps/developer/data-platform/webapi/reference/about)   
-<xref:Microsoft.Dynamics.CRM.msfp_surveyinvite?displayProperty=fullName>
+

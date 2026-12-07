@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_segments(*msdyn_segmentid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_segments<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -78,6 +77,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_objecttype](#BKMK_msdyn_objecttype)
 - [msdyn_objecttypecode](#BKMK_msdyn_objecttypecode)
 - [msdyn_segmentId](#BKMK_msdyn_segmentId)
+- [msdyn_segmenttype](#BKMK_msdyn_segmenttype)
 - [msdyn_sequence](#BKMK_msdyn_sequence)
 - [msdyn_triggertype](#BKMK_msdyn_triggertype)
 - [OverriddenCreatedOn](#BKMK_OverriddenCreatedOn)
@@ -268,6 +268,27 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |LogicalName|`msdyn_segmentid`|
 |RequiredLevel|SystemRequired|
 |Type|Uniqueidentifier|
+
+### <a name="BKMK_msdyn_segmenttype"></a> msdyn_segmenttype
+
+|Property|Value|
+|---|---|
+|Description|**Defines the type of segment**|
+|DisplayName|**Segment Type**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_segmenttype`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|1|
+|GlobalChoiceName|`msdyn_segment_msdyn_segmenttype`|
+
+#### msdyn_segmenttype Choices/Options
+
+|Value|Label|
+|---|---|
+|1|**WorkAssignment**|
+|2|**Agent**|
 
 ### <a name="BKMK_msdyn_sequence"></a> msdyn_sequence
 

@@ -4,10 +4,10 @@ ms.custom:
 description: How to opt out of data collection on Dynamics 365 mobile app
 ms.date: 12/13/2024
 ms.reviewer: smurkute 
-ms.service: d365ce-op
+ms.service: dynamics-365-ce-op
 ms.suite: 
 ms.tgt_pltfrm: 
-ms.topic: article
+ms.topic: how-to
 applies_to: Dynamics 365 apps
 ms.assetid: 6828238b-1645-4710-a192-0014acb03196
 caps.latest.revision: 1

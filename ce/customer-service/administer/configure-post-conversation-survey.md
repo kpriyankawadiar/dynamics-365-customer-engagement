@@ -1,7 +1,7 @@
 ---
 title: Configure post-conversation survey using Customer Voice
 description: Learn how to configure a post-conversation survey for the channels in your contact center.
-ms.date: 03/03/2025
+ms.date: 05/08/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -46,13 +46,13 @@ For the Live chat channel only, you can configure the survey link or survey ques
 
 ## Prerequisite
 
-The post-conversation survey uses Dynamics 365 Customer Voice to create surveys. Make sure that you have access to create surveys in Dynamics 365 Customer Voice in the same org as Omnichannel for Customer Service, and you created the required survey. The survey that you create is listed as an option to choose for linking to the conversation. Learn more in [Create surveys with Dynamics 365 Customer Voice](/dynamics365/customer-voice/create-survey).
+The post-conversation survey uses Dynamics 365 Customer Voice to create surveys. Make sure that you have access to create surveys in Dynamics 365 Customer Voice in the same org as Dynamics 365 Contact Center, and you created the required survey. The survey that you create is listed as an option to choose for linking to the conversation. Learn more in [Create surveys with Dynamics 365 Customer Voice](/dynamics365/customer-voice/create-survey).
 
 ## Configure the post-conversation survey
 
 You can set up surveys when configuring a channel or update an existing channel instance that is already configured.
 
-1. In the site map of Contact Center admin center or Customer Service admin center, select **Workstreams** in **Customer support**.
+1. In the site map of Copilot Service admin center, select **Workstreams** in **Customer support**.
 1. Select the channel instance, and then select **Edit**.
 1. On the **Behaviors** tab, set the toggle for **Post-conversation survey** to **On**.
 1. In **Dynamics 365 Customer Voice survey**, search for the survey you want to configure, and select it.
@@ -81,7 +81,7 @@ If the post-conversation survey is enabled for a conversation, after the convers
 
 For Live chat conversations, customers can receive survey questions within the same conversation or through a link that takes them to an external site. For SMS and social channels, a survey link is shared.
 
-The surveys that you create and the survey data that's processed isn't hosted or stored in Omnichannel for Customer Service. The survey responses are logged as "Anonymous" and appear as "anonymous-post-conversation@omnichannelengagementhub.com".
+The surveys that you create and the survey data that's processed isn't hosted or stored in Dynamics 365 Contact Center. The survey responses are logged as "Anonymous" and appear as "anonymous-post-conversation@omnichannelengagementhub.com".
 
 ### Related information
 

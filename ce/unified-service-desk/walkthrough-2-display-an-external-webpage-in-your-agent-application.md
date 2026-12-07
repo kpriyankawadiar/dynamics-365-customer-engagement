@@ -2,14 +2,13 @@
 title: "Walkthrough 2: Display webpages and external URLs in your agent application | MicrosoftDocs"
 description: "Use this walkthrough to understand the prerequisites and procedures for displaying web pages and external URLs in your agent application. "
 ms.date: 06/27/2024
-ms.topic: article
+ms.topic: how-to
 author: gandhamm
 ms.author: mgandham
 ms.reviewer: mgandham
 search.audienceType: 
   - customizer
   - developer
-ms.custom: evergreen
 ---
 # Walkthrough 2: Display webpages and external URLs in your agent application
 

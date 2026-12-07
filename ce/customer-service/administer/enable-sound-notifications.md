@@ -1,7 +1,7 @@
 ---
-title: Enable sound notifications for conversations in Omnichannel for Customer Service
-description: How to enable sound notifications for conversations in Omnichannel for Customer Service.
-ms.date: 03/03/2025
+title: Enable sound notifications for conversations in Dynamics 365 Contact Center
+description: How to enable sound notifications for conversations in Dynamics 365 Contact Center.
+ms.date: 05/08/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -14,7 +14,7 @@ ms.collection:
 
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
-Sound notifications for incoming conversation requests, such as live chat, that require immediate response are helpful in making sure the requests are not missed. Administrators can enable the sound notification settings in the configuration settings of Omnichannel for Customer Service. The option to personalize allows customer service representatives (service representatives or representatives) to customize their preferences for sound and volume selections, among other things. The sound notifications are available across all channels and can also be set for messages for ongoing conversations.
+Sound notifications for incoming conversation requests, such as live chat, that require immediate response are helpful in making sure the requests are not missed. Administrators can enable the sound notification settings in the configuration settings of Dynamics 365 Contact Center. The option to personalize allows customer service representatives (service representatives or representatives) to customize their preferences for sound and volume selections, among other things. The sound notifications are available across all channels and can also be set for messages for ongoing conversations.
 
 ## Prerequisite for sound notifications
 
@@ -24,9 +24,9 @@ Make sure the browsers used by service representatives allow sounds to be played
 
 When you enable sound settings, the options to personalize settings are available for all the channels that are provisioned in your environment.
 
-1. In the site map of Customer Service admin center or Contact Center admin center, select **Workspaces** in **Agent experience**.
+1. In the site map of Copilot Service admin center, select **Workspaces** in **Support experience**.
 
-1. On the **Workspaces** page, select **Manage** for **Notification templates**.
+1. On the **Workspaces** page, select **Manage** for **Notifications**.
 
 1. On the **Omnichannel Configuration - Notifications** page, select **Sound notification settings**.
 

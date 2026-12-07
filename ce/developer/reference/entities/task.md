@@ -45,7 +45,7 @@ Changes from [RegardingObjectId (Microsoft Dataverse)](/power-apps/developer/dat
 
 |Property|Value|
 |---|---|
-|Targets|bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contract, entitlement, entitlementtemplate, incident, invoice, lead, msdyn_customerasset, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, opportunity, quote, salesorder, site|
+|Targets|bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contract, entitlement, entitlementtemplate, incident, invoice, lead, msdyn_customerasset, msdyn_emailthread, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, opportunity, quote, salesorder, site|
 
 
 ## Many-to-One relationships
@@ -64,6 +64,7 @@ These relationships are many-to-one. Listed by **SchemaName**.
 - [Invoice_Tasks](#BKMK_Invoice_Tasks)
 - [Lead_Tasks](#BKMK_Lead_Tasks)
 - [msdyn_customerasset_Tasks](#BKMK_msdyn_customerasset_Tasks)
+- [msdyn_emailthread_Tasks](#BKMK_msdyn_emailthread_Tasks)
 - [msdyn_postalbum_Tasks](#BKMK_msdyn_postalbum_Tasks)
 - [msdyn_salessuggestion_Tasks](#BKMK_msdyn_salessuggestion_Tasks)
 - [msdyn_swarm_Tasks](#BKMK_msdyn_swarm_Tasks)
@@ -226,6 +227,19 @@ One-To-Many Relationship: [msdyn_customerasset msdyn_customerasset_Tasks](msdyn_
 |ReferencedAttribute|`msdyn_customerassetid`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencingEntityNavigationPropertyName|`regardingobjectid_msdyn_customerasset_task`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
+
+### <a name="BKMK_msdyn_emailthread_Tasks"></a> msdyn_emailthread_Tasks
+
+One-To-Many Relationship: [msdyn_emailthread msdyn_emailthread_Tasks](msdyn_emailthread.md#BKMK_msdyn_emailthread_Tasks)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_emailthread`|
+|ReferencedAttribute|`msdyn_emailthreadid`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencingEntityNavigationPropertyName|`regardingobjectid_msdyn_emailthread_task`|
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
 

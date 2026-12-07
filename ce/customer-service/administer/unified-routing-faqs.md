@@ -1,15 +1,15 @@
 ---
-title: Frequently asked questions about unified routing
+title: FAQ about unified routing in Customer Service, Dynamics 365 Contact Center
 description: Learn about the frequently asked questions (FAQs) for unified routing.
-ms.date: 02/04/2025
-ms.topic: conceptual
+ms.date: 01/19/2026
+ms.topic: faq
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
 ms.custom: bap-template
 ---
 
-# FAQ about unified routing in Customer Service, Omnichannel for Customer Service
+# FAQ about unified routing in Customer Service, Dynamics 365 Contact Center
 
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
@@ -19,7 +19,7 @@ This article contains the FAQs that you as an administrator, supervisor, or a cu
 
 ### What SKUs must I have to get unified routing?
 
-You must have the Customer Service Enterprise license. [See prerequisites for licensing information](provision-unified-routing.md#prerequisites).
+Specific licensing requirements apply for unified routing. Learn more in [Dynamics 365 Licensing Guide](https://go.microsoft.com/fwlink/?LinkId=866544).
 
 ### Does unified routing support activity routing?
 
@@ -66,11 +66,15 @@ Yes. It's possible to reassign a case to another queue. On the case form, select
 
 ### Why can't I view the **Keep same agent for entire conversation** toggle in my **Work distribution settings** for a workstream related to cases?
 
-A case remains with the service representative that it was initially assigned to and therefore the corresponding workstream for cases doesn't have the agent affinity toggle.
+A case remains with the service representative that it was initially assigned to and therefore the corresponding workstream for cases doesn't have the representative affinity toggle.
 
 ### How are unassigned work items in a queue handled if no matching representative is found?
 
 The unassigned work item remains in the queue until you manually assign it to a representative or route it to another queue. Learn more in [How assignment rulesets work](assignment-methods.md#how-assignment-rulesets-work).
+
+### What happens when a conversation is assigned to a queue that doesn't have any representatives?
+
+The conversation is closed automatically by the system. Records, such as cases, remain in the queue and aren't auto assigned.
 
 ### Can advanced queues be associated with a mailbox?
 
@@ -90,15 +94,22 @@ Yes, you can update the limit. Learn more in [How the limit on offering a work i
 
 The representatives aren't offered the same conversation anymore after they decline it and are removed from priority but can be offered other conversations. However, if they're the only ones eligible, the system offers the same conversation up to three times or the configured limit.
 
-## Route to least-active agent
+### Do assign to and worked by have the same behavior?
+
+Yes, the presence and capacity are updated.
+
+## Route to least-active representative
 
 ### For which channel is the routing to least-active representative feature available?
 
-The feature is available for the voice channel only.
+The feature is available for the voice and messaging channels only.
 
 ### Does the sign-in time affect the calculation of the least active representative? 
 
-The representative's "last capacity release time for a voice call" is the only parameter used by the least-active assignment method and their sign-in times don't affect the capacity release time. 
+The representative's "last capacity release time for voice and messaging queues" is the only parameter used by the least-active assignment method and the representative's sign-in times don't affect the capacity release time.
+
+> [!NOTE]
+> In asynchronous messaging channels, when the active conversation moves into the waiting state, the representative's capacity is released. This transition also updates the representative's "last capacity release time."
 
 ### How is a tie-breaker scenario resolved if two or more representatives have the same capacity release time?
 
@@ -106,7 +117,7 @@ If the last capacity release time is the same for two matching representatives, 
 
 ### How does routing to the least active representative work when a new representative signs in?
 
-When a new representative signs in to the Customer Service workspace app, their "last capacity release time" isn't available in the system. Therefore, the system considers that representative as the least active among the matched others, and assigns the next work item to them.
+When a new representative signs in to the Copilot Service workspace app, their "last capacity release time" isn't available in the system. Therefore, the system considers that representative as the least active among the matched others, and assigns the next work item to them.
 
 ## Intelligent skill finder
 
@@ -129,7 +140,19 @@ Yes. Intelligent skill finder can be enabled for any entity that's enabled for r
 
 If two of the representatives match one each of the required capacity profiles and the third one matches on both the required capacity profiles, then the work item is assigned to the third representative. Learn more in [Use capacity profiles](capacity-profiles.md#how-to-set-multiple-capacity-profiles-in-a-single-workstream).
 
-## Deprecation of diagnostics
+## Conversation diagnostics
+
+### I am using an unmanaged environment for Dynamics 365 Customer Service and Dynamics 365 Contact Center. Can I use these out-of-the-box dashboards?
+
+No. To set up the out-of-the-box dashboards for Application Insights, you need a managed environment. Learn more in [Prerequisites](configure-conversation-diagnostics.md).
+
+### Does my organization need any extra licenses for accessing these dashboards?
+
+Your organization doesn't need any extra licenses for Dynamics 365 Contact Center or Customer Service. However, you need an active Azure Monitor subscription for using the out-of-the-box dashboards. learn more in [Pricing](configure-conversation-diagnostics.md#pricing).
+
+### How often is the data refreshed?
+
+By default, the data in the dashboard isn't auto refreshed. Use the **Refresh** button for a manual refresh.
 
 ### What is diagnostics for unified routing and why is it being deprecated?
 
@@ -137,7 +160,7 @@ Routing diagnostics lend visibility into how routing decisions are made for work
 
 ### What is the alternative to routing diagnostics after it's deprecated?
 
-Customers can use Azure Application Insights, which is our one-stop solution to get a comprehensive view of end-to-end conversation diagnostics.
+Customers can use the [Azure Application Insights embedded dashboards](/dynamics365/contact-center/use/diagnose-dashboard)) that's our one-stop solution to get a comprehensive view of end-to-end conversation diagnostics.
 
 ### Do I need to perform any migration steps to start using Application Insights?
 
@@ -159,9 +182,9 @@ A pay-as-you-go pricing model is associated with Azure Monitor. The Application 
 
 Application Insights is meant for developer, support, and admin personas. Users with these roles and responsibilities can be set up to access Application Insights using Azure role-based access. Learn more in [Assign Azure roles using the Azure portal](/azure/role-based-access-control/role-assignments-portal).
 
-### Not everyone in my organization can write queries. How do they use application insights?	
+### Not everyone in my organization can write queries. How do they use application insights?
 
-We provide sample queries for common questions that customers seek answers to. These samples would be available within the blade in Application Insights for you to run or modify to suit your question.
+You can use the embedded dashboards. We provide sample queries for common questions that customers seek answers to. These samples are available within the blade in Application Insights for you to run or modify to suit your question.
 
 ### Data that I'm looking for isn't available in Application Insights. How do I raise a request for more data events?
 
@@ -170,5 +193,4 @@ We'll iteratively add more data events for diagnostics. Follow the documentation
 ### Related information
 
 [Overview of unified routing](overview-unified-routing.md)  
-[System requirements for Omnichannel for Customer Service](../implement/system-requirements-omnichannel.md)  
 [Set up unified routing for records](set-up-record-routing.md)  

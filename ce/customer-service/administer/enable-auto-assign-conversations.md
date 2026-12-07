@@ -1,7 +1,7 @@
 ---
-title: Enable conversations to be assigned automatically
+title: Enable conversations to be assigned automatically in Dynamics 365 Contact Center
 description: Instructions for enabling autoassign of conversations.
-ms.date: 03/03/2025
+ms.date: 04/15/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -21,7 +21,7 @@ Some customer conversation requests, such as those coming from a Facebook channe
 
 Perform the following steps:
 
-1. In Customer Service admin center, in the site map, go to **Workspaces** under **Agent experience**.
+1. In Copilot Service admin center, in the site map, go to **Workspaces** under **Support experience**.
 
 2. Select **Manage** for **Notification templates**.
 
@@ -35,14 +35,13 @@ Perform the following steps:
 > - We recommend that you don't enable the auto-assign setting in consult notification templates.
 > - Auto-assign isn't supported in Omnichannel for Customer Service on Unified Service Desk.
 
-
 ## Enable voice calls and chats to be accepted automatically
 
 When a representative rejects an incoming conversation, it's routed back to the queue. This impacts customer SLAs, queue wait times, and customer satisfaction. To avoid such scenarios, a representative can automatically accept a conversation, either instantly or after the timer elapses.
 
 Perform the following steps to enable the incoming conversations to be assigned automatically:
 
-1. In Customer Service admin center, in the site map, go to **Workspaces** under **Agent experience**.
+1. In Copilot Service admin center, in the site map, go to **Workspaces** under **Support experience**.
 
 2. Select **Manage** for **Notification templates**.
 

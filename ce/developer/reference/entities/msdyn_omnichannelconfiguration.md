@@ -62,11 +62,16 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 - [ImportSequenceNumber](#BKMK_ImportSequenceNumber)
 - [IsCustomizable](#BKMK_IsCustomizable)
+- [msdyn_consultagentfilterconfig](#BKMK_msdyn_consultagentfilterconfig)
+- [msdyn_consultqueuefilterconfig](#BKMK_msdyn_consultqueuefilterconfig)
+- [msdyn_consulttoqueuemessagingtimeoutvalue](#BKMK_msdyn_consulttoqueuemessagingtimeoutvalue)
+- [msdyn_consulttoqueuevoicetimeoutvalue](#BKMK_msdyn_consulttoqueuevoicetimeoutvalue)
 - [msdyn_defaultAgentInputLanguage](#BKMK_msdyn_defaultAgentInputLanguage)
 - [msdyn_delegated_prioritization_migration](#BKMK_msdyn_delegated_prioritization_migration)
 - [msdyn_dnd_presence_lookup](#BKMK_msdyn_dnd_presence_lookup)
 - [msdyn_enable_advance_entity_routing](#BKMK_msdyn_enable_advance_entity_routing)
 - [msdyn_enable_agent_reject_notifications](#BKMK_msdyn_enable_agent_reject_notifications)
+- [msdyn_enable_conversation_orchestration](#BKMK_msdyn_enable_conversation_orchestration)
 - [msdyn_enable_missed_notifications](#BKMK_msdyn_enable_missed_notifications)
 - [msdyn_enable_new_consult_exp](#BKMK_msdyn_enable_new_consult_exp)
 - [msdyn_enable_preferred_agent_routing](#BKMK_msdyn_enable_preferred_agent_routing)
@@ -80,20 +85,53 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_enablenewconversationform](#BKMK_msdyn_enablenewconversationform)
 - [msdyn_EnableRealTimeTranslation](#BKMK_msdyn_EnableRealTimeTranslation)
 - [msdyn_enablesoundnotifications](#BKMK_msdyn_enablesoundnotifications)
+- [msdyn_encryptmaskedmessages](#BKMK_msdyn_encryptmaskedmessages)
 - [msdyn_inactive_presence_lookup](#BKMK_msdyn_inactive_presence_lookup)
+- [msdyn_isconsultagentfilterenabled](#BKMK_msdyn_isconsultagentfilterenabled)
+- [msdyn_isconsultcapacityblocking](#BKMK_msdyn_isconsultcapacityblocking)
+- [msdyn_isconsultqueuefilterenabled](#BKMK_msdyn_isconsultqueuefilterenabled)
+- [msdyn_isconsulttoagentenabled](#BKMK_msdyn_isconsulttoagentenabled)
+- [msdyn_isconsulttoagentenabledformessaging](#BKMK_msdyn_isconsulttoagentenabledformessaging)
+- [msdyn_isconsulttoagentenabledforvoice](#BKMK_msdyn_isconsulttoagentenabledforvoice)
+- [msdyn_isconsulttoqueueenabled](#BKMK_msdyn_isconsulttoqueueenabled)
+- [msdyn_isconsulttoqueueenabledformessaging](#BKMK_msdyn_isconsulttoqueueenabledformessaging)
+- [msdyn_isconsulttoqueueenabledforvoice](#BKMK_msdyn_isconsulttoqueueenabledforvoice)
+- [msdyn_isconsultwithaiagentenabled](#BKMK_msdyn_isconsultwithaiagentenabled)
 - [msdyn_isdefaultpersonamapped](#BKMK_msdyn_isdefaultpersonamapped)
+- [msdyn_isnextpresenceenabled](#BKMK_msdyn_isnextpresenceenabled)
 - [msdyn_ispersonalizationofsoundenabled](#BKMK_msdyn_ispersonalizationofsoundenabled)
 - [msdyn_isPersonalMessagesEnabled](#BKMK_msdyn_isPersonalMessagesEnabled)
 - [msdyn_ispersonasecurityrolemappingenabled](#BKMK_msdyn_ispersonasecurityrolemappingenabled)
+- [msdyn_isrerouteenabled](#BKMK_msdyn_isrerouteenabled)
+- [msdyn_issetowneridfromqueueoninitenabled](#BKMK_msdyn_issetowneridfromqueueoninitenabled)
 - [msdyn_IsSkillBasedRoutingEnabled](#BKMK_msdyn_IsSkillBasedRoutingEnabled)
+- [msdyn_isteampresencesyncenabled](#BKMK_msdyn_isteampresencesyncenabled)
+- [msdyn_istransferagentfilterenabled](#BKMK_msdyn_istransferagentfilterenabled)
+- [msdyn_istransferqueuefilterenabled](#BKMK_msdyn_istransferqueuefilterenabled)
+- [msdyn_istransfertoagentenabled](#BKMK_msdyn_istransfertoagentenabled)
+- [msdyn_istransfertoagentenabledformessaging](#BKMK_msdyn_istransfertoagentenabledformessaging)
+- [msdyn_istransfertoagentenabledforvoice](#BKMK_msdyn_istransfertoagentenabledforvoice)
+- [msdyn_istransfertoqueueawtdisplayenabled](#BKMK_msdyn_istransfertoqueueawtdisplayenabled)
+- [msdyn_istransfertoqueueenabled](#BKMK_msdyn_istransfertoqueueenabled)
+- [msdyn_istransfertoqueueenabledformessaging](#BKMK_msdyn_istransfertoqueueenabledformessaging)
+- [msdyn_istransfertoqueueenabledforvoice](#BKMK_msdyn_istransfertoqueueenabledforvoice)
 - [msdyn_IsUpdateSkillsEnabled](#BKMK_msdyn_IsUpdateSkillsEnabled)
+- [msdyn_IsWEMShiftBasedRoutingEnabled](#BKMK_msdyn_IsWEMShiftBasedRoutingEnabled)
 - [msdyn_maskforagent](#BKMK_msdyn_maskforagent)
 - [msdyn_maskforcustomer](#BKMK_msdyn_maskforcustomer)
+- [msdyn_maskingpermission](#BKMK_msdyn_maskingpermission)
+- [msdyn_maximumnumberofattemptsforconsulttoqueue](#BKMK_msdyn_maximumnumberofattemptsforconsulttoqueue)
 - [msdyn_name](#BKMK_msdyn_name)
 - [msdyn_number_of_declines_allowed](#BKMK_msdyn_number_of_declines_allowed)
 - [msdyn_omnichannelconfigurationId](#BKMK_msdyn_omnichannelconfigurationId)
 - [msdyn_preferredagentbackupmode](#BKMK_msdyn_preferredagentbackupmode)
+- [msdyn_publickeyurl](#BKMK_msdyn_publickeyurl)
+- [msdyn_removeskillsonreroute](#BKMK_msdyn_removeskillsonreroute)
+- [msdyn_shouldhonourwrapupduringtransfer](#BKMK_msdyn_shouldhonourwrapupduringtransfer)
 - [msdyn_SoundFormControl](#BKMK_msdyn_SoundFormControl)
+- [msdyn_timeoutrulecsroverride](#BKMK_msdyn_timeoutrulecsroverride)
+- [msdyn_transferagentfilterconfig](#BKMK_msdyn_transferagentfilterconfig)
+- [msdyn_transferqueuefilterconfig](#BKMK_msdyn_transferqueuefilterconfig)
 - [msdyn_translationwebresourceurl](#BKMK_msdyn_translationwebresourceurl)
 - [OverriddenCreatedOn](#BKMK_OverriddenCreatedOn)
 - [statecode](#BKMK_statecode)
@@ -126,6 +164,68 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |LogicalName|`iscustomizable`|
 |RequiredLevel|SystemRequired|
 |Type|ManagedProperty|
+
+### <a name="BKMK_msdyn_consultagentfilterconfig"></a> msdyn_consultagentfilterconfig
+
+|Property|Value|
+|---|---|
+|Description|**consult agent filter config**|
+|DisplayName|**consult agent filter config**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_consultagentfilterconfig`|
+|RequiredLevel|None|
+|Type|String|
+|Format|TextArea|
+|FormatName|TextArea|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|4000|
+
+### <a name="BKMK_msdyn_consultqueuefilterconfig"></a> msdyn_consultqueuefilterconfig
+
+|Property|Value|
+|---|---|
+|Description|**consult queue filter config**|
+|DisplayName|**consult queue filter config**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_consultqueuefilterconfig`|
+|RequiredLevel|None|
+|Type|String|
+|Format|TextArea|
+|FormatName|TextArea|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|4000|
+
+### <a name="BKMK_msdyn_consulttoqueuemessagingtimeoutvalue"></a> msdyn_consulttoqueuemessagingtimeoutvalue
+
+|Property|Value|
+|---|---|
+|Description|**Timeout value in seconds for consult to queue for messaging conversations.**|
+|DisplayName|**Consult to queue messaging timeout value**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_consulttoqueuemessagingtimeoutvalue`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|86400|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_consulttoqueuevoicetimeoutvalue"></a> msdyn_consulttoqueuevoicetimeoutvalue
+
+|Property|Value|
+|---|---|
+|Description|**Timeout value in seconds for consult to queue for voice conversations.**|
+|DisplayName|**Consult to queue voice timeout value**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_consulttoqueuevoicetimeoutvalue`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|86400|
+|MinValue|0|
 
 ### <a name="BKMK_msdyn_defaultAgentInputLanguage"></a> msdyn_defaultAgentInputLanguage
 
@@ -247,6 +347,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|None|
 |Type|Boolean|
 |GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_enable_agent_reject_notifications`|
+|DefaultValue|True|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_enable_conversation_orchestration"></a> msdyn_enable_conversation_orchestration
+
+|Property|Value|
+|---|---|
+|Description|**Setting to enable/disable conversation orchestration for an organization.**|
+|DisplayName|**Enable Conversation Orchestration**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_enable_conversation_orchestration`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_enable_conversation_orchestration`|
 |DefaultValue|False|
 |True Label|Yes|
 |False Label|No|
@@ -263,7 +379,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|None|
 |Type|Boolean|
 |GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_enable_missed_notifications`|
-|DefaultValue|False|
+|DefaultValue|True|
 |True Label|Yes|
 |False Label|No|
 
@@ -459,6 +575,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |True Label|Yes|
 |False Label|No|
 
+### <a name="BKMK_msdyn_encryptmaskedmessages"></a> msdyn_encryptmaskedmessages
+
+|Property|Value|
+|---|---|
+|Description|**Encrypt masked messages**|
+|DisplayName|**Encrypt masked messages**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_encryptmaskedmessages`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_encryptmaskedmessages`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
 ### <a name="BKMK_msdyn_inactive_presence_lookup"></a> msdyn_inactive_presence_lookup
 
 |Property|Value|
@@ -471,6 +603,154 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|None|
 |Type|Lookup|
 |Targets|msdyn_presence|
+
+### <a name="BKMK_msdyn_isconsultagentfilterenabled"></a> msdyn_isconsultagentfilterenabled
+
+|Property|Value|
+|---|---|
+|Description|**consult agent filter**|
+|DisplayName|**consult agent filter**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsultagentfilterenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_msdyn_omnichannelconfiguration_msdyn_isconsultagentfilterenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_isconsultcapacityblocking"></a> msdyn_isconsultcapacityblocking
+
+|Property|Value|
+|---|---|
+|Description|**Setting to indicate if consult blocks capacity**|
+|DisplayName|**Is consult capacity blocking**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsultcapacityblocking`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_isconsultcapacityblocking`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_isconsultqueuefilterenabled"></a> msdyn_isconsultqueuefilterenabled
+
+|Property|Value|
+|---|---|
+|Description|**consult queue filter**|
+|DisplayName|**consult queue filter**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsultqueuefilterenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_msdyn_omnichannelconfiguration_msdyn_isconsultqueuefilterenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_isconsulttoagentenabled"></a> msdyn_isconsulttoagentenabled
+
+|Property|Value|
+|---|---|
+|Description|**Consult to agent.**|
+|DisplayName|**Consult to agent**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoagentenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsulttoagentenabledformessaging"></a> msdyn_isconsulttoagentenabledformessaging
+
+|Property|Value|
+|---|---|
+|Description|**Consult to agent for messaging.**|
+|DisplayName|**Consult to agent for messaging**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoagentenabledformessaging`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsulttoagentenabledforvoice"></a> msdyn_isconsulttoagentenabledforvoice
+
+|Property|Value|
+|---|---|
+|Description|**Consult to agent for voice.**|
+|DisplayName|**Consult to agent for voice**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoagentenabledforvoice`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsulttoqueueenabled"></a> msdyn_isconsulttoqueueenabled
+
+|Property|Value|
+|---|---|
+|Description|**Consult to queue.**|
+|DisplayName|**Consult to queue**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoqueueenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsulttoqueueenabledformessaging"></a> msdyn_isconsulttoqueueenabledformessaging
+
+|Property|Value|
+|---|---|
+|Description|**Consult to queue for messsaging.**|
+|DisplayName|**Consult to queue for messaging**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoqueueenabledformessaging`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsulttoqueueenabledforvoice"></a> msdyn_isconsulttoqueueenabledforvoice
+
+|Property|Value|
+|---|---|
+|Description|**Consult to queue for voice.**|
+|DisplayName|**Consult to queue for voice**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsulttoqueueenabledforvoice`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_isconsultwithaiagentenabled"></a> msdyn_isconsultwithaiagentenabled
+
+|Property|Value|
+|---|---|
+|Description|**Setting to enable/disable consult with AI agent**|
+|DisplayName|**Is consult with AI agent enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isconsultwithaiagentenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_isconsultwithaiagentenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
 
 ### <a name="BKMK_msdyn_isdefaultpersonamapped"></a> msdyn_isdefaultpersonamapped
 
@@ -487,6 +767,20 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |DefaultValue|False|
 |True Label|Yes|
 |False Label|No|
+
+### <a name="BKMK_msdyn_isnextpresenceenabled"></a> msdyn_isnextpresenceenabled
+
+|Property|Value|
+|---|---|
+|Description|**Enable or disable next presence feature for the organization**|
+|DisplayName|**Is Next Presence Enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isnextpresenceenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
 
 ### <a name="BKMK_msdyn_ispersonalizationofsoundenabled"></a> msdyn_ispersonalizationofsoundenabled
 
@@ -536,6 +830,38 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |True Label|Yes|
 |False Label|No|
 
+### <a name="BKMK_msdyn_isrerouteenabled"></a> msdyn_isrerouteenabled
+
+|Property|Value|
+|---|---|
+|Description|**Allow agents to reroute conversations to another queue.**|
+|DisplayName|**Enable Reroute**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isrerouteenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_isrerouteenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_issetowneridfromqueueoninitenabled"></a> msdyn_issetowneridfromqueueoninitenabled
+
+|Property|Value|
+|---|---|
+|Description|**Setting to enable/disable setting owner ID from queue on init**|
+|DisplayName|**Is set owner ID from queue on init enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_issetowneridfromqueueoninitenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_issetowneridfromqueueoninitenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
 ### <a name="BKMK_msdyn_IsSkillBasedRoutingEnabled"></a> msdyn_IsSkillBasedRoutingEnabled
 
 |Property|Value|
@@ -552,6 +878,152 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |True Label|Yes|
 |False Label|No|
 
+### <a name="BKMK_msdyn_isteampresencesyncenabled"></a> msdyn_isteampresencesyncenabled
+
+|Property|Value|
+|---|---|
+|Description|**Enable or disable team presence sync feature for the organization**|
+|DisplayName|**Is Team Presence Sync Enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_isteampresencesyncenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransferagentfilterenabled"></a> msdyn_istransferagentfilterenabled
+
+|Property|Value|
+|---|---|
+|Description|**transfer agent filter**|
+|DisplayName|**transfer agent filter**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransferagentfilterenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_msdyn_omnichannelconfiguration_msdyn_istransferagentfilterenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_istransferqueuefilterenabled"></a> msdyn_istransferqueuefilterenabled
+
+|Property|Value|
+|---|---|
+|Description|**transfer queue filter**|
+|DisplayName|**transfer queue filter**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransferqueuefilterenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_msdyn_omnichannelconfiguration_msdyn_istransferqueuefilterenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_istransfertoagentenabled"></a> msdyn_istransfertoagentenabled
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to agent.**|
+|DisplayName|**Transfer to agent**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoagentenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransfertoagentenabledformessaging"></a> msdyn_istransfertoagentenabledformessaging
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to agent for messaging.**|
+|DisplayName|**Transfer to agent for messaging**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoagentenabledformessaging`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransfertoagentenabledforvoice"></a> msdyn_istransfertoagentenabledforvoice
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to agent for voice.**|
+|DisplayName|**Transfer to agent for voice**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoagentenabledforvoice`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransfertoqueueawtdisplayenabled"></a> msdyn_istransfertoqueueawtdisplayenabled
+
+|Property|Value|
+|---|---|
+|Description|**Setting to enable/disable AWT display for transfer to queue**|
+|DisplayName|**Is transfer to queue AWT display enabled**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoqueueawtdisplayenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_istransfertoqueueawtdisplayenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_istransfertoqueueenabled"></a> msdyn_istransfertoqueueenabled
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to queue.**|
+|DisplayName|**Transfer to queue**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoqueueenabled`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransfertoqueueenabledformessaging"></a> msdyn_istransfertoqueueenabledformessaging
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to queue for messaging.**|
+|DisplayName|**Transfer to queue for messaging**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoqueueenabledformessaging`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_istransfertoqueueenabledforvoice"></a> msdyn_istransfertoqueueenabledforvoice
+
+|Property|Value|
+|---|---|
+|Description|**Transfer to queue for voice.**|
+|DisplayName|**Transfer to queue for voice**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_istransfertoqueueenabledforvoice`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|1|
+|MinValue|0|
+
 ### <a name="BKMK_msdyn_IsUpdateSkillsEnabled"></a> msdyn_IsUpdateSkillsEnabled
 
 |Property|Value|
@@ -564,6 +1036,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|None|
 |Type|Boolean|
 |GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_msdyn_isupdateskillsenabled`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_IsWEMShiftBasedRoutingEnabled"></a> msdyn_IsWEMShiftBasedRoutingEnabled
+
+|Property|Value|
+|---|---|
+|Description|**Enable Shift Based Routing for Agents & Supervisors**|
+|DisplayName|**Enable Shift Based Routing**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_iswemshiftbasedroutingenabled`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_iswemshiftbasedroutingenabled`|
 |DefaultValue|False|
 |True Label|Yes|
 |False Label|No|
@@ -599,6 +1087,36 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |DefaultValue|True|
 |True Label|Yes|
 |False Label|No|
+
+### <a name="BKMK_msdyn_maskingpermission"></a> msdyn_maskingpermission
+
+|Property|Value|
+|---|---|
+|Description|**Enable Customer Service Representatives with masking permission to hide messages**|
+|DisplayName|**Masking permission**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_maskingpermission`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_maskingpermission`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_maximumnumberofattemptsforconsulttoqueue"></a> msdyn_maximumnumberofattemptsforconsulttoqueue
+
+|Property|Value|
+|---|---|
+|Description|**Maximum consult attempts.**|
+|DisplayName|**Maximum consult attempts**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_maximumnumberofattemptsforconsulttoqueue`|
+|RequiredLevel|SystemRequired|
+|Type|Integer|
+|MaxValue|2147483647|
+|MinValue|1|
 
 ### <a name="BKMK_msdyn_name"></a> msdyn_name
 
@@ -664,6 +1182,55 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |192350000|**NoAssignment**|
 |192350001|**NextBestAssignment**|
 
+### <a name="BKMK_msdyn_publickeyurl"></a> msdyn_publickeyurl
+
+|Property|Value|
+|---|---|
+|Description|**Public Key URL**|
+|DisplayName|**Public Key URL**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_publickeyurl`|
+|RequiredLevel|ApplicationRequired|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|100|
+
+### <a name="BKMK_msdyn_removeskillsonreroute"></a> msdyn_removeskillsonreroute
+
+|Property|Value|
+|---|---|
+|Description|**Remove the agent skills that no longer apply when a conversation is rerouted.**|
+|DisplayName|**Remove skills on reroute**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_removeskillsonreroute`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_removeskillsonreroute`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_shouldhonourwrapupduringtransfer"></a> msdyn_shouldhonourwrapupduringtransfer
+
+|Property|Value|
+|---|---|
+|Description|**Setting to indicate if WrapUp should be honoured during transfer**|
+|DisplayName|**Should honour wrapup during transfer**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_shouldhonourwrapupduringtransfer`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_shouldhonourwrapupduringtransfer`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
 ### <a name="BKMK_msdyn_SoundFormControl"></a> msdyn_SoundFormControl
 
 |Property|Value|
@@ -680,6 +1247,56 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |IsLocalizable|False|
 |MaxLength|100|
+
+### <a name="BKMK_msdyn_timeoutrulecsroverride"></a> msdyn_timeoutrulecsroverride
+
+|Property|Value|
+|---|---|
+|Description|**Allow Customer Service Representatives to override timeout rules**|
+|DisplayName|**Timeout rule CSR override**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_timeoutrulecsroverride`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_omnichannelconfiguration_msdyn_timeoutrulecsroverride`|
+|DefaultValue|True|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msdyn_transferagentfilterconfig"></a> msdyn_transferagentfilterconfig
+
+|Property|Value|
+|---|---|
+|Description||
+|DisplayName|**transfer agent filter config**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_transferagentfilterconfig`|
+|RequiredLevel|None|
+|Type|String|
+|Format|TextArea|
+|FormatName|TextArea|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|4000|
+
+### <a name="BKMK_msdyn_transferqueuefilterconfig"></a> msdyn_transferqueuefilterconfig
+
+|Property|Value|
+|---|---|
+|Description||
+|DisplayName|**transfer queue filter config**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_transferqueuefilterconfig`|
+|RequiredLevel|None|
+|Type|String|
+|Format|TextArea|
+|FormatName|TextArea|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|4000|
 
 ### <a name="BKMK_msdyn_translationwebresourceurl"></a> msdyn_translationwebresourceurl
 

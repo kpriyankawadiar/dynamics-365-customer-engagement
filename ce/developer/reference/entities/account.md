@@ -437,14 +437,24 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_account_msdyn_salesroutingrun_targetobject](#BKMK_msdyn_account_msdyn_salesroutingrun_targetobject)
 - [msdyn_account_msdyn_warranty_WarrantyHolder](#BKMK_msdyn_account_msdyn_warranty_WarrantyHolder)
 - [msdyn_account_msdyn_warranty_WarrantyProvider](#BKMK_msdyn_account_msdyn_warranty_WarrantyProvider)
+- [msdyn_contactprofilerresult_account](#BKMK_msdyn_contactprofilerresult_account)
+- [msdyn_dcaengageagentresult_regarding_account](#BKMK_msdyn_dcaengageagentresult_regarding_account)
 - [msdyn_msdyn_conversationparticipantinsights_account_msdyn_User](#BKMK_msdyn_msdyn_conversationparticipantinsights_account_msdyn_User)
+- [msdyn_msdyn_lastagent_account_msdyn_recordId](#BKMK_msdyn_msdyn_lastagent_account_msdyn_recordId)
 - [msdyn_msdyn_preferredagent_account_msdyn_recordId](#BKMK_msdyn_msdyn_preferredagent_account_msdyn_recordId)
 - [msdyn_msdyn_salescopilotinsight_account_msdyn_targetentityid](#BKMK_msdyn_msdyn_salescopilotinsight_account_msdyn_targetentityid)
+- [msdyn_OpportunityAccountResearchResult_Account_AccountId](#BKMK_msdyn_OpportunityAccountResearchResult_Account_AccountId)
+- [msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId](#BKMK_msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId)
+- [msdyn_prioritizedactioncatalogue_account](#BKMK_msdyn_prioritizedactioncatalogue_account)
+- [msdyn_rawactioncatalogue_account_msdyn_TargetentityId](#BKMK_msdyn_rawactioncatalogue_account_msdyn_TargetentityId)
+- [msdyn_recommendedactionderivedinsight_account](#BKMK_msdyn_recommendedactionderivedinsight_account)
 - [msdyn_sabackupdiagnostic_account_msdyn_target](#BKMK_msdyn_sabackupdiagnostic_account_msdyn_target)
 - [msdyn_salesaccelerationinsights_account](#BKMK_msdyn_salesaccelerationinsights_account)
+- [msdyn_salesagentrun_account](#BKMK_msdyn_salesagentrun_account)
 - [msdyn_salesroutingdiagnostic_account_msdyn_target](#BKMK_msdyn_salesroutingdiagnostic_account_msdyn_target)
 - [msdyn_salessuggestion_account](#BKMK_msdyn_salessuggestion_account)
 - [msdyn_sequencetarget_account_msdyn_target](#BKMK_msdyn_sequencetarget_account_msdyn_target)
+- [msdyn_stakeholderresearchoutput_Account_account](#BKMK_msdyn_stakeholderresearchoutput_Account_account)
 - [msdyn_swarm_account](#BKMK_msdyn_swarm_account)
 - [opportunity_customer_accounts](#BKMK_opportunity_customer_accounts)
 - [opportunity_parent_account](#BKMK_opportunity_parent_account)
@@ -774,7 +784,7 @@ Many-To-One Relationship: [msdyn_dailyaccountkpiitem msdyn_account_dailyaccountk
 |ReferencingAttribute|`msdyn_entityid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_account_dailyaccountkpiitem_entityid`|
 |IsCustomizable|`True`|
-|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_account_msdyn_accountkpiitem_accountid"></a> msdyn_account_msdyn_accountkpiitem_accountid
 
@@ -896,6 +906,30 @@ Many-To-One Relationship: [msdyn_warranty msdyn_account_msdyn_warranty_WarrantyP
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: Warranties Provided<br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_msdyn_contactprofilerresult_account"></a> msdyn_contactprofilerresult_account
+
+Many-To-One Relationship: [msdyn_contactprofilerresult msdyn_contactprofilerresult_account](msdyn_contactprofilerresult.md#BKMK_msdyn_contactprofilerresult_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_contactprofilerresult`|
+|ReferencingAttribute|`msdyn_regarding`|
+|ReferencedEntityNavigationPropertyName|`msdyn_contactprofilerresult_account`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_dcaengageagentresult_regarding_account"></a> msdyn_dcaengageagentresult_regarding_account
+
+Many-To-One Relationship: [msdyn_dcaengageagentresult msdyn_dcaengageagentresult_regarding_account](msdyn_dcaengageagentresult.md#BKMK_msdyn_dcaengageagentresult_regarding_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_dcaengageagentresult`|
+|ReferencingAttribute|`msdyn_regarding`|
+|ReferencedEntityNavigationPropertyName|`msdyn_dcaengageagentresult_regarding_account`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_msdyn_msdyn_conversationparticipantinsights_account_msdyn_User"></a> msdyn_msdyn_conversationparticipantinsights_account_msdyn_User
 
 Many-To-One Relationship: [msdyn_conversationparticipantinsights msdyn_msdyn_conversationparticipantinsights_account_msdyn_User](msdyn_conversationparticipantinsights.md#BKMK_msdyn_msdyn_conversationparticipantinsights_account_msdyn_User)
@@ -907,6 +941,18 @@ Many-To-One Relationship: [msdyn_conversationparticipantinsights msdyn_msdyn_con
 |ReferencedEntityNavigationPropertyName|`msdyn_msdyn_conversationparticipantinsights_account_msdyn_user`|
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_msdyn_lastagent_account_msdyn_recordId"></a> msdyn_msdyn_lastagent_account_msdyn_recordId
+
+Many-To-One Relationship: [msdyn_lastagent msdyn_msdyn_lastagent_account_msdyn_recordId](msdyn_lastagent.md#BKMK_msdyn_msdyn_lastagent_account_msdyn_recordId)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_lastagent`|
+|ReferencingAttribute|`msdyn_recordid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_msdyn_lastagent_account_msdyn_recordId`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_msdyn_preferredagent_account_msdyn_recordId"></a> msdyn_msdyn_preferredagent_account_msdyn_recordId
 
@@ -932,6 +978,66 @@ Many-To-One Relationship: [msdyn_salescopilotinsight msdyn_msdyn_salescopilotins
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_msdyn_OpportunityAccountResearchResult_Account_AccountId"></a> msdyn_OpportunityAccountResearchResult_Account_AccountId
+
+Many-To-One Relationship: [msdyn_opportunityaccountresearchresult msdyn_OpportunityAccountResearchResult_Account_AccountId](msdyn_opportunityaccountresearchresult.md#BKMK_msdyn_OpportunityAccountResearchResult_Account_AccountId)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_opportunityaccountresearchresult`|
+|ReferencingAttribute|`msdyn_accountid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_OpportunityAccountResearchResult_Account_AccountId`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId"></a> msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId
+
+Many-To-One Relationship: [msdyn_opportunitycompetitorresearchresultcache msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId](msdyn_opportunitycompetitorresearchresultcache.md#BKMK_msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_opportunitycompetitorresearchresultcache`|
+|ReferencingAttribute|`msdyn_accountid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_OpportunityCompetitorResearchResultCache_Account_AccountId`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_prioritizedactioncatalogue_account"></a> msdyn_prioritizedactioncatalogue_account
+
+Many-To-One Relationship: [msdyn_prioritizedactioncatalogue msdyn_prioritizedactioncatalogue_account](msdyn_prioritizedactioncatalogue.md#BKMK_msdyn_prioritizedactioncatalogue_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_prioritizedactioncatalogue`|
+|ReferencingAttribute|`msdyn_targetentity`|
+|ReferencedEntityNavigationPropertyName|`msdyn_prioritizedactioncatalogue_account`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_rawactioncatalogue_account_msdyn_TargetentityId"></a> msdyn_rawactioncatalogue_account_msdyn_TargetentityId
+
+Many-To-One Relationship: [msdyn_rawactioncatalogue msdyn_rawactioncatalogue_account_msdyn_TargetentityId](msdyn_rawactioncatalogue.md#BKMK_msdyn_rawactioncatalogue_account_msdyn_TargetentityId)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_rawactioncatalogue`|
+|ReferencingAttribute|`msdyn_targetentityid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_rawactioncatalogue_account_msdyn_TargetentityId`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_recommendedactionderivedinsight_account"></a> msdyn_recommendedactionderivedinsight_account
+
+Many-To-One Relationship: [msdyn_recommendedactionderivedinsight msdyn_recommendedactionderivedinsight_account](msdyn_recommendedactionderivedinsight.md#BKMK_msdyn_recommendedactionderivedinsight_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_recommendedactionderivedinsight`|
+|ReferencingAttribute|`msdyn_regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_recommendedactionderivedinsight_account`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_msdyn_sabackupdiagnostic_account_msdyn_target"></a> msdyn_sabackupdiagnostic_account_msdyn_target
 
 Many-To-One Relationship: [msdyn_sabackupdiagnostic msdyn_sabackupdiagnostic_account_msdyn_target](msdyn_sabackupdiagnostic.md#BKMK_msdyn_sabackupdiagnostic_account_msdyn_target)
@@ -953,6 +1059,18 @@ Many-To-One Relationship: [msdyn_salesaccelerationinsight msdyn_salesacceleratio
 |ReferencingEntity|`msdyn_salesaccelerationinsight`|
 |ReferencingAttribute|`msdyn_relatedrecord`|
 |ReferencedEntityNavigationPropertyName|`msdyn_salesaccelerationinsights_account`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_salesagentrun_account"></a> msdyn_salesagentrun_account
+
+Many-To-One Relationship: [msdyn_salesagentrun msdyn_salesagentrun_account](msdyn_salesagentrun.md#BKMK_msdyn_salesagentrun_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_salesagentrun`|
+|ReferencingAttribute|`msdyn_regardingid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_salesagentrun_account`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -991,6 +1109,18 @@ Many-To-One Relationship: [msdyn_sequencetarget msdyn_sequencetarget_account_msd
 |ReferencedEntityNavigationPropertyName|`msdyn_sequencetarget_account_msdyn_target`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_stakeholderresearchoutput_Account_account"></a> msdyn_stakeholderresearchoutput_Account_account
+
+Many-To-One Relationship: [msdyn_stakeholderresearchoutput msdyn_stakeholderresearchoutput_Account_account](msdyn_stakeholderresearchoutput.md#BKMK_msdyn_stakeholderresearchoutput_Account_account)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_stakeholderresearchoutput`|
+|ReferencingAttribute|`msdyn_account`|
+|ReferencedEntityNavigationPropertyName|`msdyn_stakeholderresearchoutput_Account_account`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_swarm_account"></a> msdyn_swarm_account
 

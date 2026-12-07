@@ -27,7 +27,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `Disassociate`<br />Event: True |[Disassociate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Disassociate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-disassociate-method-or-disassociaterequest)|
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_customerfeedbacksurveys(*msdyn_customerfeedbacksurveyid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_customerfeedbacksurveys<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -62,12 +61,15 @@ The following table lists selected properties for the Customer feedback survey (
 These columns/attributes return true for either **IsValidForCreate** or **IsValidForUpdate** (usually both). Listed by **SchemaName**.
 
 - [ImportSequenceNumber](#BKMK_ImportSequenceNumber)
+- [IsCustomizable](#BKMK_IsCustomizable)
+- [msdyn_customconfig](#BKMK_msdyn_customconfig)
 - [msdyn_customerfeedbackbotstatus](#BKMK_msdyn_customerfeedbackbotstatus)
 - [msdyn_customerfeedbacksurveyId](#BKMK_msdyn_customerfeedbacksurveyId)
 - [msdyn_customerfeedbacksurveyname](#BKMK_msdyn_customerfeedbacksurveyname)
 - [msdyn_customerfeedbacksurveyprovider](#BKMK_msdyn_customerfeedbacksurveyprovider)
 - [msdyn_customerfeedbacksurveyurl](#BKMK_msdyn_customerfeedbacksurveyurl)
 - [msdyn_customhosturl](#BKMK_msdyn_customhosturl)
+- [msdyn_directsave](#BKMK_msdyn_directsave)
 - [msdyn_microsoftcopilotstudiobot](#BKMK_msdyn_microsoftcopilotstudiobot)
 - [OverriddenCreatedOn](#BKMK_OverriddenCreatedOn)
 - [statecode](#BKMK_statecode)
@@ -88,6 +90,35 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Type|Integer|
 |MaxValue|2147483647|
 |MinValue|-2147483648|
+
+### <a name="BKMK_IsCustomizable"></a> IsCustomizable
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Is Customizable**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`iscustomizable`|
+|RequiredLevel|SystemRequired|
+|Type|ManagedProperty|
+
+### <a name="BKMK_msdyn_customconfig"></a> msdyn_customconfig
+
+|Property|Value|
+|---|---|
+|Description|**This attribute is used to store the custom configuration for the surveys. e.g. Skip Validation value to support cross org Surveys**|
+|DisplayName|**Custom Config**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_customconfig`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|5000|
 
 ### <a name="BKMK_msdyn_customerfeedbackbotstatus"></a> msdyn_customerfeedbackbotstatus
 
@@ -195,6 +226,22 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |IsLocalizable|False|
 |MaxLength|500|
 
+### <a name="BKMK_msdyn_directsave"></a> msdyn_directsave
+
+|Property|Value|
+|---|---|
+|Description|**Indicates whether the survey response should be saved directly without queuing.**|
+|DisplayName|**Direct Save**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_directsave`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msdyn_customerfeedbacksurvey_msdyn_directsave`|
+|DefaultValue|False|
+|True Label||
+|False Label||
+
 ### <a name="BKMK_msdyn_microsoftcopilotstudiobot"></a> msdyn_microsoftcopilotstudiobot
 
 |Property|Value|
@@ -300,14 +347,55 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 These columns/attributes return false for both **IsValidForCreate** and **IsValidForUpdate**. Listed by **SchemaName**.
 
+- [ComponentIdUnique](#BKMK_ComponentIdUnique)
+- [ComponentState](#BKMK_ComponentState)
 - [CreatedBy](#BKMK_CreatedBy)
 - [CreatedOn](#BKMK_CreatedOn)
 - [CreatedOnBehalfBy](#BKMK_CreatedOnBehalfBy)
+- [IsManaged](#BKMK_IsManaged)
 - [ModifiedBy](#BKMK_ModifiedBy)
 - [ModifiedOn](#BKMK_ModifiedOn)
 - [ModifiedOnBehalfBy](#BKMK_ModifiedOnBehalfBy)
 - [OrganizationId](#BKMK_OrganizationId)
+- [OverwriteTime](#BKMK_OverwriteTime)
+- [SolutionId](#BKMK_SolutionId)
+- [SupportingSolutionId](#BKMK_SupportingSolutionId)
 - [VersionNumber](#BKMK_VersionNumber)
+
+### <a name="BKMK_ComponentIdUnique"></a> ComponentIdUnique
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Row id unique**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`componentidunique`|
+|RequiredLevel|SystemRequired|
+|Type|Uniqueidentifier|
+
+### <a name="BKMK_ComponentState"></a> ComponentState
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Component State**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`componentstate`|
+|RequiredLevel|SystemRequired|
+|Type|Picklist|
+|DefaultFormValue||
+|GlobalChoiceName|`componentstate`|
+
+#### ComponentState Choices/Options
+
+|Value|Label|
+|---|---|
+|0|**Published**|
+|1|**Unpublished**|
+|2|**Deleted**|
+|3|**Deleted Unpublished**|
 
 ### <a name="BKMK_CreatedBy"></a> CreatedBy
 
@@ -351,6 +439,22 @@ These columns/attributes return false for both **IsValidForCreate** and **IsVali
 |RequiredLevel|None|
 |Type|Lookup|
 |Targets|systemuser|
+
+### <a name="BKMK_IsManaged"></a> IsManaged
+
+|Property|Value|
+|---|---|
+|Description|**Indicates whether the solution component is part of a managed solution.**|
+|DisplayName|**Is Managed**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`ismanaged`|
+|RequiredLevel|SystemRequired|
+|Type|Boolean|
+|GlobalChoiceName|`ismanaged`|
+|DefaultValue|False|
+|True Label|Managed|
+|False Label|Unmanaged|
 
 ### <a name="BKMK_ModifiedBy"></a> ModifiedBy
 
@@ -407,6 +511,47 @@ These columns/attributes return false for both **IsValidForCreate** and **IsVali
 |RequiredLevel|None|
 |Type|Lookup|
 |Targets|organization|
+
+### <a name="BKMK_OverwriteTime"></a> OverwriteTime
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Record Overwrite Time**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`overwritetime`|
+|RequiredLevel|SystemRequired|
+|Type|DateTime|
+|CanChangeDateTimeBehavior|False|
+|DateTimeBehavior|UserLocal|
+|Format|DateAndTime|
+|ImeMode|Inactive|
+|SourceTypeMask|0|
+
+### <a name="BKMK_SolutionId"></a> SolutionId
+
+|Property|Value|
+|---|---|
+|Description|**Unique identifier of the associated solution.**|
+|DisplayName|**Solution**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`solutionid`|
+|RequiredLevel|SystemRequired|
+|Type|Uniqueidentifier|
+
+### <a name="BKMK_SupportingSolutionId"></a> SupportingSolutionId
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Solution**|
+|IsValidForForm|False|
+|IsValidForRead|False|
+|LogicalName|`supportingsolutionid`|
+|RequiredLevel|None|
+|Type|Uniqueidentifier|
 
 ### <a name="BKMK_VersionNumber"></a> VersionNumber
 
@@ -516,6 +661,7 @@ One-To-Many Relationship: [organization organization_msdyn_customerfeedbacksurve
 
 These relationships are one-to-many. Listed by **SchemaName**.
 
+- [msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey](#BKMK_msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey)
 - [msdyn_customerfeedbacksurvey_AsyncOperations](#BKMK_msdyn_customerfeedbacksurvey_AsyncOperations)
 - [msdyn_customerfeedbacksurvey_BulkDeleteFailures](#BKMK_msdyn_customerfeedbacksurvey_BulkDeleteFailures)
 - [msdyn_customerfeedbacksurvey_DuplicateBaseRecord](#BKMK_msdyn_customerfeedbacksurvey_DuplicateBaseRecord)
@@ -527,6 +673,18 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_customerfeedbacksurvey_PrincipalObjectAttributeAccesses](#BKMK_msdyn_customerfeedbacksurvey_PrincipalObjectAttributeAccesses)
 - [msdyn_customerfeedbacksurvey_ProcessSession](#BKMK_msdyn_customerfeedbacksurvey_ProcessSession)
 - [msdyn_customerfeedbacksurvey_SyncErrors](#BKMK_msdyn_customerfeedbacksurvey_SyncErrors)
+
+### <a name="BKMK_msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey"></a> msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey
+
+Many-To-One Relationship: [msdyn_channelprofilesurveyconfig msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey](msdyn_channelprofilesurveyconfig.md#BKMK_msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_channelprofilesurveyconfig`|
+|ReferencingAttribute|`msdyn_botsurveyid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_channelprofilesurveyconfig_msdyn_botsurveyid_msdyn_customerfeedbacksurvey`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_customerfeedbacksurvey_AsyncOperations"></a> msdyn_customerfeedbacksurvey_AsyncOperations
 

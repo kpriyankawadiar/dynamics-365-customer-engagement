@@ -1,8 +1,9 @@
 ---
 title: Configure service representative forecasting for conversations
-description: Learn how to configure customer service representative forecasting for conversations in Dynamics 365 Customer Service and Dynamics 365 Customer Service workspace.
-ms.date: 03/03/2025
-ms.topic: article
+description: Learn how to configure customer service representative forecasting for conversations in Dynamics 365 Customer Service and Dynamics 365 Copilot Service workspace.
+ms.date: 05/28/2026
+ms.update-cycle: 180-days
+ms.topic: how-to
 author: lalexms
 ms.author: laalexan
 ms.reviewer: laalexan
@@ -19,13 +20,16 @@ ms.custom:
 
 [!INCLUDE[cc-feature-availability](../../includes/cc-feature-availability.md)]
 
+> [!IMPORTANT]
+> Effective October 30, 2026, forecasting for customer service representatives for conversations is deprecated in Dynamics 365 Customer Service and Dynamics 365 Contact Center. Support ends on October 30, 2026, after which the feature will be removed. We recommend that you use [forecast scenarios in workforce engagement management](/dynamics365/contact-center/use/workforce-management-forecast-scenarios), which provides more advanced forecasting along with capacity planning, scheduling, and intraday management.
+
 [!INCLUDE[cc-rebrand-bot-agent](../../includes/cc-rebrand-bot-agent.md)]
 
 
 This article describes how to set up customer service representative (service representative or representative) forecasting for conversation in your organization.
 
 > [!IMPORTANT]
-> This feature is intended to help customer service managers or supervisors enhance their team's performance and improve customer satisfaction. This feature is not intended for use in making, and should not be used to make, decisions that affect the employment of an employee or group of employees, including compensation, rewards, seniority, or other rights or entitlements. Customers are solely responsible for using Dynamics 365 Customer Service, this feature, and any associated feature or service in compliance with all applicable laws, including laws relating to accessing individual employee analytics and monitoring, recording, and storing communications with end users. This also includes adequately notifying end users that their communications with customer service representatives may be monitored, recorded, or stored and, as required by applicable laws, obtaining consent from end users before using the feature with them. Customers are also encouraged to have a mechanism in place to inform their customer service representatives that their communications with end users may be monitored, recorded, or stored.
+> This feature is intended to help customer service managers or supervisors enhance their team's performance and improve customer satisfaction. This feature isn't intended for use in making, and shouldn't be used to make, decisions that affect the employment of an employee or group of employees, including compensation, rewards, seniority, or other rights or entitlements. Customers are solely responsible for using Dynamics 365 Customer Service, this feature, and any associated feature or service in compliance with all applicable laws, including laws that relate to accessing individual employee analytics and monitoring, recording, and storing communications with end users. Customers are also responsible for adequately notifying end users that their communications with customer service representatives might be monitored, recorded, or stored and, as required by applicable laws, obtaining consent from end users before they use the feature with them. Customers are also encouraged to have a mechanism in place to inform their customer service representatives that their communications with end users might be monitored, recorded, or stored.
 
 ## Overview
 
@@ -50,11 +54,11 @@ Supervisors can use the Agent forecasting for conversation report in the followi
 - Automatically detect seasonality from historical traffic with the settings option to import your holiday calendar. This automatic detection helps the forecasting model to accurately predict case or conversation volume during special, seasonal events.
 
 > [!NOTE]
-> Be aware of the following when using the Forecast report:
+> Be aware of the following functionality when using the Forecast report:
 >
 > - Forecasts might misstate volume estimates for many reasons, including unanticipated trends or business developments.
 >
-> - The Agent forecasting for conversation report is currently available in certain geographical locations. Learn more in [Supported regions and languages for analytics and insights](cs-region-availability-service-limits.md#supported-regions-and-languages-for-analytics-and-insights).
+> - The Agent forecasting for conversation report is currently available in certain geographical locations. Learn more in [Supported regions and languages for analytics and insights](cs-region-availability-service-limits.md).
 
 ## How agent forecasting for conversation works
 
@@ -93,7 +97,7 @@ To be able to access the forecast reports, users in your organization must have 
 
 ## Enable the Agent forecasting for conversation reports
 
-1. In the Customer Service admin center app, in **Operations**, select **Insights**. The **Insights** page appears.
+1. In the Copilot Service admin center app, in **Operations**, select **Insights**. The **Insights** page appears.
 
 1. Under the **Report settings** section, next to **Agent forecasting for conversation**, select **Manage**. The **Agent forecasting for conversation** page appears.
 

@@ -28,9 +28,9 @@
         - name: Extend transformer logic on templates
           href: extend-transformer-logic-template.md
         - name: Transform, map external source data to knowledge fields
-          href: create-a-conversion-plugin.md  
+          href: int-search-metadata-schema.md#transform-map-external-source-data-to-knowledge-fields
         - name: Configure the faceted search results web template from your portal
-          href: configure-faceted-search-results.md          
+          href: configure-faceted-search-results.md        
       - name: Chat
         items:  
         - name: Develop a custom live chat widget
@@ -70,26 +70,160 @@
           - name: Test the custom messaging channel
             href: test-custom-channel-sample-html.md
           - name: Markdown formats in custom channels that use Direct Line
-            href: markdown-formats-dev.md   
+            href: bring-your-own-channel.md#markdown-formats-in-custom-channels
+        - name: Custom channel using messaging APIs (preview)
+          items:
+          - name: Overview of messaging APIs
+            href: /dynamics365/contact-center/extend/intro-messaging-apis?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml      
+          - name: Configure a custom messaging channel using messaging APIs
+            href: /dynamics365/contact-center/extend/configure-custom-messaging-channel?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml      
+          - name: API endpoints
+            items:
+            - name: "/consumer/conversations/create"
+              href: /dynamics365/contact-center/extend/api/api-conversation-create?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml          
+            - name: "/conversation/{id}"
+              href: /dynamics365/contact-center/extend/api/api-conversation-endpoint?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml          
+            - name: "/conversations"
+              href: /dynamics365/contact-center/extend/api/api-conversation?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml          
+            - name: "/conversation/{conversationId}/messages"
+              href: /dynamics365/contact-center/extend/api/api-conversation-messages?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml          
+            - name: "/conversation/{conversationId}/contexts"
+              href: /dynamics365/contact-center/extend/api/api-conversation-context?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml           
+            - name: Use webhook to receive messages and events
+              href: /dynamics365/contact-center/extend/api/api-conversation-webhook?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml          
+          - name: Error handling
+            href: /dynamics365/contact-center/extend/error-handling?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml
+      - name: Voice
+        items:
+        - name: Download call recordings in bulk
+          href: /dynamics365/contact-center/extend/download-call-recordings-bulk?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml      
       - name: Copilot in Customer Service
         items:  
         - name: Download Copilot transcripts and interaction data
-          href: download-copilot-transcript-data.md               
-      - name: Agent productivity tools
+          href: download-copilot-transcript-data.md       
+      - name: Service Agent
         items: 
-        - name: Build a smart assist bot
+        - name: Overview of Dynamics 365 Customer Service MCP tools
+          href: mcp-tools-overview.md
+        - name: Privilege reference for Customer Service Copilot tools
+          href: customer-service-tool-privilege-reference.md
+      - name: Dynamics 365 CX MCP Server - Service
+        items:    
+        - name: Tools
+          href: ../../developer/reference/mcp-tools/toc.yml
+        - name: Connect Dynamics 365 CX MCP Server - Service through Agent 365 Tooling Gateway  
+          href: connect-agent-model-context-protocol.md
+      - name: Dynamics 365 CX MCP Server - Workforce Engagement Management
+        items:    
+        - name: Introduction
+          href: workforce-mcp-tools-overview-service-agent.md
+        - name: Tools
+          items:
+          - name: "Agent configuration capabilities"
+            href: ../../developer/reference/mcp-tools/get_agent_config_capabilities.md
+          - name: "Approve or reject time-off requests"
+            href: ../../developer/reference/mcp-tools/decide_wem_time_off_request.md
+          - name: "Configure agent layout"
+            href: ../../developer/reference/mcp-tools/save_agent_config.md
+          - name: "Configure profile layout"
+            href: ../../developer/reference/mcp-tools/save_profile_config.md
+          - name: "Delete external MCP registration"
+            href: ../../developer/reference/mcp-tools/delete_mcp_registration.md
+          - name: "Delete MCS agent registration"
+            href: ../../developer/reference/mcp-tools/delete_copilot_studio_registration.md
+          - name: "Delete my preference"
+            href: ../../developer/reference/mcp-tools/delete_user_prefs.md
+          - name: "Delete tool description overrides"
+            href: ../../developer/reference/mcp-tools/delete_tool_description.md
+          - name: "Disconnect environment"
+            href: ../../developer/reference/mcp-tools/disconnect_environment.md
+          - name: "Exit configuration mode"
+            href: ../../developer/reference/mcp-tools/maker_exit.md
+          - name: "Get active environment"
+            href: ../../developer/reference/mcp-tools/get_environment.md
+          - name: "Getting started with agent configuration"
+            href: ../../developer/reference/mcp-tools/browse_agent_config_options.md
+          - name: "Grant foreign namespace"
+            href: ../../developer/reference/mcp-tools/save_cross_namespace_grant.md
+          - name: "Grant foreign tools"
+            href: ../../developer/reference/mcp-tools/save_cross_namespace_tools.md
+          - name: "List agent configurations"
+            href: ../../developer/reference/mcp-tools/list_agent_configs.md
+          - name: "List available MCS bots"
+            href: ../../developer/reference/mcp-tools/list_copilot_studio_registration_bots.md
+          - name: "List cross-namespace grants"
+            href: ../../developer/reference/mcp-tools/list_cross_namespace_grants.md
+          - name: "List environments"
+            href: ../../developer/reference/mcp-tools/list_environments.md
+          - name: "List my preferences"
+            href: ../../developer/reference/mcp-tools/list_user_prefs.md
+          - name: "List profile configurations"
+            href: ../../developer/reference/mcp-tools/list_profile_configs.md
+          - name: "List tool description overrides"
+            href: ../../developer/reference/mcp-tools/list_tool_description.md
+          - name: "List tool visibility"
+            href: ../../developer/reference/mcp-tools/list_tool_selection.md
+          - name: "Manage Copilot Studio agents"
+            href: ../../developer/reference/mcp-tools/manage_copilot_studio_registration.md
+          - name: "Manage external MCP tool servers"
+            href: ../../developer/reference/mcp-tools/manage_mcp_registration.md
+          - name: "Remove agent configuration"
+            href: ../../developer/reference/mcp-tools/delete_agent_config.md
+          - name: "Remove profile configuration"
+            href: ../../developer/reference/mcp-tools/delete_profile_config.md
+          - name: "Reset cross-namespace grants"
+            href: ../../developer/reference/mcp-tools/delete_cross_namespace_grants.md
+          - name: "Reset tool visibility"
+            href: ../../developer/reference/mcp-tools/delete_tool_selection.md
+          - name: "Save external MCP registration"
+            href: ../../developer/reference/mcp-tools/save_mcp_registration.md
+          - name: "Save MCS agent registration"
+            href: ../../developer/reference/mcp-tools/save_copilot_studio_registration.md
+          - name: "Save my preference"
+            href: ../../developer/reference/mcp-tools/save_user_prefs.md
+          - name: "Save tool description override"
+            href: ../../developer/reference/mcp-tools/save_tool_description.md
+          - name: "Select environment"
+            href: ../../developer/reference/mcp-tools/select_environment.md
+          - name: "Set tool visibility"
+            href: ../../developer/reference/mcp-tools/save_tool_selection.md
+          - name: "Test external MCP connection"
+            href: ../../developer/reference/mcp-tools/test_mcp_registration_connection.md
+          - name: "Test MCS agent connection"
+            href: ../../developer/reference/mcp-tools/test_copilot_studio_registration_connection.md
+          - name: "Review a Workforce Engagement Management request"
+            href: ../../developer/reference/mcp-tools/get_wem_request_details.md
+          - name: "View Workforce Engagement Management requests"
+            href: ../../developer/reference/mcp-tools/list_wem_requests.md
+      - name: Quality management
+        items:
+        - name: Add governance validation to a custom email Send command
+          href: configure-governance-email-send.md
+      - name: Autonomous service agents
+        items: 
+        - name: Integrate Case Management Agent with custom Copilot Studio agents 
+          href: case-management-agent-integration.md
+        - name: Use the email classification custom action
+          href: use-email-classification-custom-action.md
+        - name: Use case field prediction API 
+          href: use-case-field-prediction-api.md
+        - name: Use msdyn_invokeCaseProcessingAgent to invoke Case Management Agent
+          href: use-case-processing-agent.md           
+      - name: Representative productivity tools
+        items: 
+        - name: Build a smart assist agent
           href: smart-assist-bot.md
         - name: Implement custom scenario
           href: smart-assist-scenario.md
         - name: Retrieve and format rich messages
           href: reference/methods/message-object.md  
-      - name: Bots
+      - name: AI agents
         items:
-        - name: Configure bot context
+        - name: Configure AI agent context
           items:
-          - name: Configure bot context
+          - name: Configure AI agent context
             href: enable-bot-context.md
-          - name: Azure bots
+          - name: Azure agents
             items:
             - name: Enable bot context for Azure bots
               href: enable-bot-context-azure.md
@@ -97,20 +231,32 @@
               href: parse-activity-json-to-get-bot-context.md
           - name: Copilot Studio
             items:
-            - name: Enable bot context for Copilot Studio bots
+            - name: Enable bot context for Copilot agents
               href: enable-bot-context-pva.md   
           - name: Code samples for parsing activity JSON 
             href: bot-context-json-samples.md
-        - name: Configure Azure bots to escalate and end conversations
+        - name: Configure Azure agents to escalate and end conversations
           href: bot-escalate-end-conversation.md
-        - name: Download file attachments from Azure bot
+        - name: Download file attachments from Azure agents
           href: download-attachments-bot.md
-        - name: Get Microsoft Teams user details from Azure bot
+        - name: Get Microsoft Teams user details from Azure agents
           href: user-details-teams-azure-bot.md
         - name: Display suggested actions in a vertical layout
           href: suggested-actions.md
         - name: Pass authentication token to bot during single sign-on in live chat
           href: pass-auth-token-sso-live-chat.md
+      - name: Metrics and queries
+        items:
+        - name: Calculate conversation metrics
+          href: calculate-conversation-metrics.md
+        - name: Calculate session metrics
+          href: calculate-session-metrics.md
+        - name: Calculate representative metrics
+          href: calculate-representative-metrics.md
+        - name: Set idle time threshold
+          href: set-idle-time-threshold.md
+      - name: Dataverse tables used in historical and real-time analytics
+        href: dataverse-entities.md
       - name: Extend Customer Service
         items: 
         - name: Extend Omnichannel for Customer Service
@@ -225,6 +371,8 @@
                 href: reference/methods/createSession.md
               - name: canCreateSession
                 href: reference/methods/canCreateSession.md
+              - name: whenSessionRestoreCompleted (preview)
+                href: reference/methods/whenSessionRestoreCompleted.md
               - name: close
                 href: reference/methods/close.md
               - name: focus
@@ -282,13 +430,17 @@
               - name: ON_SESSION_SWITCH
                 href: reference/events/on_session_switch.md  
               - name: ON_SESSION_CLOSED
-                href: reference/events/on_session_closed.md     
+                href: reference/events/on_session_closed.md 
+              - name: ON_TAB_SWITCH    
+                href: reference/events/on_tab_switch.md
             - name: Methods
               items: 
                - name: getEventPublisherTopic
                  href: reference/methods/getEventPublisherTopic.md       
           - name: Readme
             href: https://go.microsoft.com/fwlink/p/?linkid=2141982
+        - name: Session closure reasons
+          href: /dynamics365/contact-center/extend/closure-reasons-descriptions?toc=/dynamics365/customer-service/develop/toc.json&bc=../../breadcrumb/toc.yml  
     - name: Responsible AI
       items:
       - name: Overview
@@ -317,3 +469,5 @@
       href: ../../unified-service-desk/unified-service-desk.md?toc=/dynamics365/unified-service-desk/toc.json&bc=../../breadcrumb/toc.yml
     - name: Dynamics 365 Contact Center documentation
       href: /dynamics365/contact-center/
+    - name: Contribute to documentation
+      href: /dynamics365/get-started/contribute?context=/dynamics365/context/customer-service-develop-context

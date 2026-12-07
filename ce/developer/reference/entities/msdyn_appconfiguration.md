@@ -748,12 +748,15 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_appconfiguration_DuplicateBaseRecord](#BKMK_msdyn_appconfiguration_DuplicateBaseRecord)
 - [msdyn_appconfiguration_DuplicateMatchingRecord](#BKMK_msdyn_appconfiguration_DuplicateMatchingRecord)
 - [msdyn_appconfiguration_MailboxTrackingFolders](#BKMK_msdyn_appconfiguration_MailboxTrackingFolders)
+- [msdyn_appconfiguration_msdyn_agentassistbotconfig](#BKMK_msdyn_appconfiguration_msdyn_agentassistbotconfig)
+- [msdyn_appconfiguration_msdyn_agentassistconfiguration](#BKMK_msdyn_appconfiguration_msdyn_agentassistconfiguration)
 - [msdyn_appconfiguration_msdyn_appprofilerolemapping](#BKMK_msdyn_appconfiguration_msdyn_appprofilerolemapping)
 - [msdyn_appconfiguration_msdyn_inboxconfiguration](#BKMK_msdyn_appconfiguration_msdyn_inboxconfiguration)
 - [msdyn_appconfiguration_PrincipalObjectAttributeAccesses](#BKMK_msdyn_appconfiguration_PrincipalObjectAttributeAccesses)
 - [msdyn_appconfiguration_ProcessSession](#BKMK_msdyn_appconfiguration_ProcessSession)
 - [msdyn_appconfiguration_SyncErrors](#BKMK_msdyn_appconfiguration_SyncErrors)
 - [msdyn_appcopilotconfig_msdyn_appconfig](#BKMK_msdyn_appcopilotconfig_msdyn_appconfig)
+- [msdyn_chtappcopilotconfig_msdyn_appconfig](#BKMK_msdyn_chtappcopilotconfig_msdyn_appconfig)
 
 ### <a name="BKMK_msdyn_appconfiguration_AsyncOperations"></a> msdyn_appconfiguration_AsyncOperations
 
@@ -814,6 +817,30 @@ Many-To-One Relationship: [mailboxtrackingfolder msdyn_appconfiguration_MailboxT
 |ReferencedEntityNavigationPropertyName|`msdyn_appconfiguration_MailboxTrackingFolders`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_appconfiguration_msdyn_agentassistbotconfig"></a> msdyn_appconfiguration_msdyn_agentassistbotconfig
+
+Many-To-One Relationship: [msdyn_agentassistbotconfig msdyn_appconfiguration_msdyn_agentassistbotconfig](msdyn_agentassistbotconfig.md#BKMK_msdyn_appconfiguration_msdyn_agentassistbotconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_agentassistbotconfig`|
+|ReferencingAttribute|`msdyn_appconfigurationid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_appconfiguration_msdyn_agentassistbotconfig`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_appconfiguration_msdyn_agentassistconfiguration"></a> msdyn_appconfiguration_msdyn_agentassistconfiguration
+
+Many-To-One Relationship: [msdyn_agentassistconfiguration msdyn_appconfiguration_msdyn_agentassistconfiguration](msdyn_agentassistconfiguration.md#BKMK_msdyn_appconfiguration_msdyn_agentassistconfiguration)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_agentassistconfiguration`|
+|ReferencingAttribute|`msdyn_appconfigurationid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_appconfiguration_msdyn_agentassistconfiguration`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_appconfiguration_msdyn_appprofilerolemapping"></a> msdyn_appconfiguration_msdyn_appprofilerolemapping
 
@@ -884,6 +911,18 @@ Many-To-One Relationship: [msdyn_appcopilotconfiguration msdyn_appcopilotconfig_
 |ReferencingEntity|`msdyn_appcopilotconfiguration`|
 |ReferencingAttribute|`msdyn_appconfigurationid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_appcopilotconfig_msdyn_appconfig`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_chtappcopilotconfig_msdyn_appconfig"></a> msdyn_chtappcopilotconfig_msdyn_appconfig
+
+Many-To-One Relationship: [msdyn_chtprofileconfiguration msdyn_chtappcopilotconfig_msdyn_appconfig](msdyn_chtprofileconfiguration.md#BKMK_msdyn_chtappcopilotconfig_msdyn_appconfig)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_chtprofileconfiguration`|
+|ReferencingAttribute|`msdyn_appconfigurationid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_chtappcopilotconfig_msdyn_appconfig`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 

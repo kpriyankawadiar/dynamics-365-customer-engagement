@@ -1,8 +1,8 @@
----
+﻿---
 title: Configure Link to conversation button in model-driven app entity form
 description: Learn how to configure Link to conversation button in model-driven app form for service representatives.
-ms.date: 01/13/2025
-ms.topic: article
+ms.date: 05/27/2026
+ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
@@ -12,14 +12,14 @@ ms.reviewer: nenellim
 
 This topic describes how you, as a system customizer, can configure the **Link to conversation** button in the model-driven app entity form.
 
-When a customer service representative (service representative or representative) accepts a conversation request, and there's no record in Customer Service workspace linked to this conversation, the service representative wants to search for a contact or account record and link the record to the conversation. As a system customizer, you need to configure the **Link to conversation** button in the model-driven app entity (contact, account or case) form so that the service representatives can link a record to the current conversation. After you link a record to the conversation, the **Active Conversation** page loads and displays the record that you linked.
+When a customer service representative (service representative or representative) accepts a conversation request, and there's no record in Copilot Service workspace linked to this conversation, the service representative wants to search for a contact or account record and link the record to the conversation. As a system customizer, you need to configure the **Link to conversation** button in the model-driven app entity (contact, account or case) form so that the service representatives can link a record to the current conversation. After you link a record to the conversation, the **Active Conversation** page loads and displays the record that you linked.
 
 > [!NOTE]
 > The Link to conversation button appears only in a session (context of a conversation) and not on the main forms.
 
 To add the **Link to conversation** button in the model-driven app entity form, as a system customizer, you need to customize the ribbon (`<RibbonDiffXml>`) definition. The customization change definitions that you specify are applied at runtime when the ribbon is displayed in the application.
 
-With latest release of Omnichannel for Customer Service base solutions, you get the web resources to add the **Link to conversation** button.
+With latest release of Dynamics 365 Contact Center base solutions, you get the web resources to add the **Link to conversation** button.
 
 ## Customize the entity ribbon to add Link to conversation button
 
@@ -305,3 +305,4 @@ To learn more, see [Import the ribbon](/powerapps/developer/model-driven-apps/ex
 
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]
+

@@ -27,7 +27,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `Disassociate`<br />Event: True |[Disassociate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Disassociate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-disassociate-method-or-disassociaterequest)|
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_copilotinteractions(*msdyn_copilotinteractionid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_copilotinteractions<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -218,6 +217,14 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |100230313|**ViewHistory**|
 |100230314|**ExpandTile**|
 |100230315|**RequestSolution**|
+|100230316|**KeepIt**|
+|100230317|**Discard**|
+|100230318|**ChooseDifferentTemplate**|
+|100230319|**TemplateSelection**|
+|100230325|**TemplateRecommended**|
+|100230326|**CheckSources**|
+|100230327|**TemplateInstantiation**|
+|100230328|**AboutThisSuggestion**|
 
 ### <a name="BKMK_msdyn_name"></a> msdyn_name
 
@@ -287,6 +294,10 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |100230214|**knowledge harvest**|
 |100230215|**Resolution notes**|
 |100230216|**Chat Assist**|
+|100230217|**Teams collaboration summary**|
+|100230218|**Autonomous Case Create and Update**|
+|100230219|**Proactive Insights**|
+|100230220|**Quality Evaluation**|
 
 ### <a name="BKMK_OverriddenCreatedOn"></a> OverriddenCreatedOn
 

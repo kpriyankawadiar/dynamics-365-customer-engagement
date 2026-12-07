@@ -2,8 +2,8 @@
 title: "Field Service Setting (msdyn_fieldservicesetting) table/entity reference (Microsoft Dynamics 365 Field Service)"
 description: "Includes schema information and supported messages for the Field Service Setting (msdyn_fieldservicesetting) table/entity with Microsoft Dynamics 365 Field Service."
 ms.topic: generated-reference
-author: m-hartmann
-ms.author: mhart
+author: puneet-singh1
+ms.author: puneetsingh
 search.audienceType: 
   - developer
 ---
@@ -723,9 +723,9 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Value|Label|
 |---|---|
-|192350000|**Cascade and Accept Cascade Completely \(Not Recommended\)**|
+|192350000|**Cascade and Accept Cascade Completely (Not Recommended)**|
 |192350001|**Crew Leader Management**|
-|192350002|**Crew Member Self\-Management**|
+|192350002|**Crew Member Self-Management**|
 
 ### <a name="BKMK_msdyn_DefaultRadiusUnit"></a> msdyn_DefaultRadiusUnit
 
@@ -1786,7 +1786,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Value|Label|
 |---|---|
 |192355200|**Manual**|
-|192355201|**Auto\-Generate from Booking Timestamps**|
+|192355201|**Auto-Generate from Booking Timestamps**|
 
 ### <a name="BKMK_msdyn_TimestampFrequency"></a> msdyn_TimestampFrequency
 
@@ -2414,6 +2414,10 @@ One-To-Many Relationship: [product msdyn_product_msdyn_fieldservicesetting](prod
 
 These relationships are one-to-many. Listed by **SchemaName**.
 
+- [msdyn_fieldservicesetting_msdyn_bookingalerts](#BKMK_msdyn_fieldservicesetting_msdyn_bookingalerts)
+- [msdyn_fieldservicesetting_msdyn_ocoutboundmessages](#BKMK_msdyn_fieldservicesetting_msdyn_ocoutboundmessages)
+- [msdyn_fieldservicesetting_msdyn_ocvoicemails](#BKMK_msdyn_fieldservicesetting_msdyn_ocvoicemails)
+
 ### <a name="BKMK_msdyn_fieldservicesetting_msdyn_bookingalerts"></a> msdyn_fieldservicesetting_msdyn_bookingalerts
 
 Many-To-One Relationship: [msdyn_bookingalert msdyn_fieldservicesetting_msdyn_bookingalerts](msdyn_bookingalert.md#BKMK_msdyn_fieldservicesetting_msdyn_bookingalerts)
@@ -2423,6 +2427,30 @@ Many-To-One Relationship: [msdyn_bookingalert msdyn_fieldservicesetting_msdyn_bo
 |ReferencingEntity|`msdyn_bookingalert`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_fieldservicesetting_msdyn_bookingalerts`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_fieldservicesetting_msdyn_ocoutboundmessages"></a> msdyn_fieldservicesetting_msdyn_ocoutboundmessages
+
+Many-To-One Relationship: [msdyn_ocoutboundmessage msdyn_fieldservicesetting_msdyn_ocoutboundmessages](msdyn_ocoutboundmessage.md#BKMK_msdyn_fieldservicesetting_msdyn_ocoutboundmessages)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocoutboundmessage`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_fieldservicesetting_msdyn_ocoutboundmessages`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_fieldservicesetting_msdyn_ocvoicemails"></a> msdyn_fieldservicesetting_msdyn_ocvoicemails
+
+Many-To-One Relationship: [msdyn_ocvoicemail msdyn_fieldservicesetting_msdyn_ocvoicemails](msdyn_ocvoicemail.md#BKMK_msdyn_fieldservicesetting_msdyn_ocvoicemails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocvoicemail`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_fieldservicesetting_msdyn_ocvoicemails`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 

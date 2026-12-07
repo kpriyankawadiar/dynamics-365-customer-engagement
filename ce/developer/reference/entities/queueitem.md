@@ -51,7 +51,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**This attribute is used by Unified Routing system to decide whether to Skip Sync Call to Omnichannel Service or not.**|
-|DisplayName|**msdyn_skipursync**|
+|DisplayName|**msdyn\_skipursync**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_skipursync`|
@@ -62,6 +62,24 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |True Label|Yes|
 |False Label|No|
 
+
+## Read-only columns/attributes
+
+These columns/attributes return false for both **IsValidForCreate** and **IsValidForUpdate**. Listed by **SchemaName**.
+
+### <a name="BKMK_InheritedParentClusterMode"></a> InheritedParentClusterMode
+
+|Property|Value|
+|---|---|
+|Description|**Cluster Mode of the parent entity record.**|
+|DisplayName|**Inherited parent Cluster Mode**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`inheritedparentclustermode`|
+|RequiredLevel|None|
+|Type|Integer|
+|MaxValue|2147483647|
+|MinValue|0|
 
 ## Customized columns/attributes
 
@@ -92,15 +110,19 @@ Changes from [ObjectTypeCode (Microsoft Dataverse)](/power-apps/developer/data-p
 |4401|**Campaign Response**|
 |4402|**Campaign Activity**|
 |4406|**Quick Campaign**|
-|10428|**IoT Alert**|
-|10628|**Customer Voice alert**|
-|10638|**Customer Voice survey invite**|
-|10640|**Customer Voice survey response**|
-|10690|**Overflow Action Config**|
-|10714|**Ongoing conversation (Deprecated)**|
-|10726|**Conversation**|
-|10743|**Session**|
-|10931|**Copilot Transcript**|
+|10270|**Teams chat**|
+|10286|**Knowledge Article Template**|
+|10442|**Invite Redemption**|
+|10443|**Portal Comment**|
+|10544|**IoT Alert**|
+|10758|**Customer Voice alert**|
+|10773|**Customer Voice survey invite**|
+|10776|**Customer Voice survey response**|
+|10847|**Overflow Action Config**|
+|10871|**Ongoing conversation (Deprecated)**|
+|10883|**Conversation**|
+|10900|**Session**|
+|11252|**Copilot Transcript**|
 
 ## Many-to-One relationships
 

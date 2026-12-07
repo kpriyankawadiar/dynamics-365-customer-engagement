@@ -2,8 +2,8 @@
 title: "Agreement (msdyn_agreement) table/entity reference (Microsoft Dynamics 365 Field Service)"
 description: "Includes schema information and supported messages for the Agreement (msdyn_agreement) table/entity with Microsoft Dynamics 365 Field Service."
 ms.topic: generated-reference
-author: m-hartmann
-ms.author: mhart
+author: puneet-singh1
+ms.author: puneetsingh
 search.audienceType: 
   - developer
 ---
@@ -165,7 +165,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Internal field used to generate the next name upon entity creation. It is optionally copied to the msdyn_name field.**|
+|Description|**Internal field used to generate the next name upon entity creation. It is optionally copied to the msdyn\_name field.**|
 |DisplayName|**Auto-Numbering**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -877,6 +877,8 @@ One-To-Many Relationship: [territory msdyn_territory_msdyn_agreement_ServiceTerr
 These relationships are one-to-many. Listed by **SchemaName**.
 
 - [msdyn_agreement_msdyn_bookingalerts](#BKMK_msdyn_agreement_msdyn_bookingalerts)
+- [msdyn_agreement_msdyn_ocoutboundmessages](#BKMK_msdyn_agreement_msdyn_ocoutboundmessages)
+- [msdyn_agreement_msdyn_ocvoicemails](#BKMK_msdyn_agreement_msdyn_ocvoicemails)
 - [msdyn_msdyn_agreement_msdyn_actual_Agreement](#BKMK_msdyn_msdyn_agreement_msdyn_actual_Agreement)
 - [msdyn_msdyn_agreement_msdyn_agreement_OriginatingAgreement](#BKMK_msdyn_msdyn_agreement_msdyn_agreement_OriginatingAgreement-one-to-many)
 - [msdyn_msdyn_agreement_msdyn_agreementbookingdate_Agreement](#BKMK_msdyn_msdyn_agreement_msdyn_agreementbookingdate_Agreement)
@@ -899,6 +901,30 @@ Many-To-One Relationship: [msdyn_bookingalert msdyn_agreement_msdyn_bookingalert
 |ReferencingEntity|`msdyn_bookingalert`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_agreement_msdyn_bookingalerts`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_agreement_msdyn_ocoutboundmessages"></a> msdyn_agreement_msdyn_ocoutboundmessages
+
+Many-To-One Relationship: [msdyn_ocoutboundmessage msdyn_agreement_msdyn_ocoutboundmessages](msdyn_ocoutboundmessage.md#BKMK_msdyn_agreement_msdyn_ocoutboundmessages)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocoutboundmessage`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_agreement_msdyn_ocoutboundmessages`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_agreement_msdyn_ocvoicemails"></a> msdyn_agreement_msdyn_ocvoicemails
+
+Many-To-One Relationship: [msdyn_ocvoicemail msdyn_agreement_msdyn_ocvoicemails](msdyn_ocvoicemail.md#BKMK_msdyn_agreement_msdyn_ocvoicemails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocvoicemail`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_agreement_msdyn_ocvoicemails`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 

@@ -1,8 +1,8 @@
 ---
 title: Manage historical analytics reports in Customer Service
-description: Learn how to configure Customer Service historical analytics reports in Omnichannel for Customer Service.
-ms.date: 10/08/2024
-ms.topic: article
+description: Learn how to configure Customer Service historical analytics reports.
+ms.date: 09/30/2026
+ms.topic: how-to
 author: Soumyasd27
 ms.author: sdas
 ms.reviewer: sdas
@@ -25,17 +25,19 @@ The historical reports include:
 - [Summary report](../use/summary-dashboard-cs.md)
 - [Agent report](../use/agent-dashboard-cs.md)
 - [Topics report](../use/case-topics-dashboard-cs.md)
-- [Unified routing](../use/cs-historical-analytics-unified-routing.md)
 
 After you enable the reports, you can access them in one of the following ways:
 
-- In Customer Service workspace, select the hamburger menu, and then select **Customer Service historical analytics** in the site map.
+- In Copilot Service workspace, select the hamburger menu, and then select **Customer Service historical analytics** in the site map.
 
 - In Customer Service Hub, in **Service**, in the site map, select **Customer Service historical analytics**.
 
+> [!NOTE]
+> The reports retain their current state even when you switch session tabs. However, if you customized the Copilot Service workspace app, complete the steps provided [here](analytics_overview.md#keep-the-report-state-when-you-switch-session-tabs) to keep the report state.
+
 ## Manage Customer Service historical analytics reports
 
-Use the Customer Service admin center app to enable or disable the reports.
+Use the Copilot Service admin center app to enable or disable the reports.
 
 1. In the site map, select **Insights** in **Operations**. The **Insights** page appears.
      
@@ -47,27 +49,11 @@ Use the Customer Service admin center app to enable or disable the reports.
 
    This configuration also enables AI-discovered topics from cases with default settings.
 
-## Enable historical analytics for unified routing
-
-Use the Customer Service admin center app to enable or disable the reports. The metrics are available in the report after 24 hours.
-
-> [!IMPORTANT]
->
-> Unified routing must be enabled to enable historical analytics for unified routing. More information: [Provision unified routing for Customer Service](provision-unified-routing.md)
-
-1. In the site map, select **Insights** in **Operations**. The **Insights** page appears.
-     
-1. For **Customer Service historical analytics**, select **Manage**. The **Customer Service historical analytics** page is displayed. 
-
-1. Select the **Add historical analytics for unified routing** check box.  
-
-1. Select **Save and Close**.
-
 ## View Customer Service historical analytics reports
 
-If you customized the Customer Service workspace app, you must complete the following steps to be able to view the reports.
+If you customized the Copilot Service workspace app, you must complete the following steps to be able to view the reports.
 
-1. On the Customer Service workspace app tile, select the ellipsis for **More Options**, and then select **Open in App Designer**.
+1. On the Copilot Service workspace app tile, select the ellipsis for **More Options**, and then select **Open in App Designer**.
 1. Select **New**.
 1. On the **New page** dialog, select **Dataverse Table** for Customer Service historical analytics, and then select **Next**.
 1. To add a Dataverse table, select the **Select existing table** option, and then select **Customer Service historical analytics**.
@@ -88,7 +74,6 @@ If you customized the Customer Service workspace app, you must complete the foll
 [Introduction to Customer Service analytics and insights](../implement/introduction-customer-service-analytics.md)  
 [Dashboard overview](../use/customer-service-analytics-insights-csh.md)  
 [Knowledge search analytics](../use/knowledge-search-analytics-cs.md)  
-[Historical analytics for unified routing in Customer Service](../use/cs-historical-analytics-unified-routing.md)   
 [Configure user security to resources in an environment](/power-platform/admin/database-security)  
 [How access to a record is determined](/power-platform/admin/how-record-access-determined)  
 

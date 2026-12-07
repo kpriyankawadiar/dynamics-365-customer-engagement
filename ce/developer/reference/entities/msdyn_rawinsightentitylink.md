@@ -27,7 +27,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `Disassociate`<br />Event: True |[Disassociate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Disassociate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-disassociate-method-or-disassociaterequest)|
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_rawinsightentitylinks(*msdyn_rawinsightentitylinkid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_rawinsightentitylinks<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -64,7 +63,11 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [ImportSequenceNumber](#BKMK_ImportSequenceNumber)
 - [msdyn_crmactivityid](#BKMK_msdyn_crmactivityid)
 - [msdyn_externalcrmorgid](#BKMK_msdyn_externalcrmorgid)
+- [msdyn_insightindex](#BKMK_msdyn_insightindex)
+- [msdyn_insightname](#BKMK_msdyn_insightname)
 - [msdyn_name](#BKMK_msdyn_name)
+- [msdyn_processingretrycount](#BKMK_msdyn_processingretrycount)
+- [msdyn_processingstatus](#BKMK_msdyn_processingstatus)
 - [msdyn_rawinsightentitylinkconfirmedby](#BKMK_msdyn_rawinsightentitylinkconfirmedby)
 - [msdyn_rawinsightentitylinkId](#BKMK_msdyn_rawinsightentitylinkId)
 - [msdyn_rawinsightsourcegroupid](#BKMK_msdyn_rawinsightsourcegroupid)
@@ -98,7 +101,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Unique identifier for the corresponding CRM activity**|
-|DisplayName|**msdyn_crmactivityid**|
+|DisplayName|**msdyn\_crmactivityid**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_crmactivityid`|
@@ -115,7 +118,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Unique identifier of External CRM organization.**|
-|DisplayName|**msdyn_externalcrmorgid**|
+|DisplayName|**msdyn\_externalcrmorgid**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_externalcrmorgid`|
@@ -126,6 +129,40 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |IsLocalizable|False|
 |MaxLength|2000|
+
+### <a name="BKMK_msdyn_insightindex"></a> msdyn_insightindex
+
+|Property|Value|
+|---|---|
+|Description|**Index of the RawInsight Item**|
+|DisplayName|**InsightIndex**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_insightindex`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|2000|
+
+### <a name="BKMK_msdyn_insightname"></a> msdyn_insightname
+
+|Property|Value|
+|---|---|
+|Description|**Name of the RawInsight**|
+|DisplayName|**InsightName**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_insightname`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|200|
 
 ### <a name="BKMK_msdyn_name"></a> msdyn_name
 
@@ -144,12 +181,43 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |IsLocalizable|False|
 |MaxLength|100|
 
+### <a name="BKMK_msdyn_processingretrycount"></a> msdyn_processingretrycount
+
+|Property|Value|
+|---|---|
+|Description|**Retry count**|
+|DisplayName|**msdyn\_processingretrycount**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_processingretrycount`|
+|RequiredLevel|None|
+|Type|Integer|
+|MaxValue|2147483647|
+|MinValue|0|
+
+### <a name="BKMK_msdyn_processingstatus"></a> msdyn_processingstatus
+
+|Property|Value|
+|---|---|
+|Description|**Raw insight link status**|
+|DisplayName|**msdyn\_processingstatus**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_processingstatus`|
+|RequiredLevel|ApplicationRequired|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|2000|
+
 ### <a name="BKMK_msdyn_rawinsightentitylinkconfirmedby"></a> msdyn_rawinsightentitylinkconfirmedby
 
 |Property|Value|
 |---|---|
 |Description|**Identifier of the source that confirmed the matched link**|
-|DisplayName|**msdyn_rawinsightentitylinkconfirmedby**|
+|DisplayName|**msdyn\_rawinsightentitylinkconfirmedby**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_rawinsightentitylinkconfirmedby`|
@@ -166,7 +234,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Unique identifier for entity instances**|
-|DisplayName|**msdyn_rawinsightentitylinkid**|
+|DisplayName|**msdyn\_rawinsightentitylinkid**|
 |IsValidForForm|False|
 |IsValidForRead|True|
 |LogicalName|`msdyn_rawinsightentitylinkid`|
@@ -178,7 +246,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Unique id of the source group (e.g: Email thread id) used to generate rawinsight**|
-|DisplayName|**msdyn_rawinsightsourcegroupid**|
+|DisplayName|**msdyn\_rawinsightsourcegroupid**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_rawinsightsourcegroupid`|
@@ -195,7 +263,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**unique identifier of the rawinsight source**|
-|DisplayName|**msdyn_rawinsightsourceid**|
+|DisplayName|**msdyn\_rawinsightsourceid**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_rawinsightsourceid`|
@@ -212,7 +280,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Type of the source used to generate rawinsight**|
-|DisplayName|**msdyn_rawinsightsourcetype**|
+|DisplayName|**msdyn\_rawinsightsourcetype**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_rawinsightsourcetype`|

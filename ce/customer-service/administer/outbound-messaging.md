@@ -1,7 +1,7 @@
 ---
-title: Configure outbound messaging in Omnichannel for Customer Service
-description: Learn about how to configure outbound messaging in Omnichannel for Customer Service.
-ms.date: 03/07/2025
+title: Configure outbound messaging in Dynamics 365 Contact Center
+description: Learn about how to configure outbound messaging in Dynamics 365 Contact Center.
+ms.date: 07/28/2026
 ms.topic: how-to
 author: gandhamm
 ms.author: mgandham
@@ -33,7 +33,7 @@ As an administrator, you can do the following tasks:
 
 Set up templates to send outbound messages. To create a template, consider the scenarios that require your organization to send outbound messages.
 
-1. Sign in to the Customer Service admin center or Contact Center admin center app.
+1. Sign in to the Copilot Service admin center.
 
 2. Create a template for your outbound message.
 
@@ -45,23 +45,23 @@ Set up templates to send outbound messages. To create a template, consider the s
     >
     > Before April 1, 2025, we recommend that you complete the following actions to avoid service disruptions:
     > - Migrate your existing WhatsApp templates to the [Content Template Builder in Twilio](https://go.microsoft.com/fwlink/?linkid=2306633).
-    > - In either the Dynamics 365 Contact Center or Customer Service admin center app, update your [WhatsApp message templates](configure-whatsapp-channel.md#configure-whatsapp-message-templates) to use **Content Template SID** instead of **Template Name**.
+    > - In Copilot Service admin center app, update your [WhatsApp message templates](configure-whatsapp-channel.md#configure-whatsapp-message-templates) to use **Content Template SID** instead of **Template Name**.
     > - If you're using an active outbound flow, [update your previously created template](#update-a-previously-created-twilio-template).<br>
     >
     > Currently, each content template set can have one language only. If you want to use the same template in multiple languages, you must create a separate content template for each language. For more information, refer to [Create a content template](https://www.twilio.com/docs/content/create-templates-with-the-content-template-builder).
 
 ## Set up outbound configuration
 
-You can set up the outbound configuration in the Customer Service admin center or Contact Center admin center app.
+You can set up the outbound configuration in the Copilot Service admin center app.
 
 1. In the site map, select **Customer Settings** in **Customer support**. The **Customer settings** page displays.
-1. In the **Outbound** section, select **Manage**. The **Active Outbound Configurations** page displays.
+1. In the **Outbound** section, select **Manage**. The **Active Outbound Configurations** page appears.
 1. Select **New**, and then on the **New Outbound Configuration** page, enter the details for the settings mentioned in the following table.
 
     | Field               | Description| Sample value                       |
     |---------------------|------------|--------------------------|
     | Name                | Name of the outbound configuration| Examples:<br>**Case created** <br> **Case updated** <br> **User added**   |
-    | Show in timeline    | The **Show in timeline** field displays the outbound message in the customer's timeline and activities. Set the toggle to **Yes** for event-based messages that apply to the support journey of a specific set of customers. For bulk messages that need to be sent to a high volume of customers, we recommend that you leave this setting at **No** to conserve resources in your Omnichannel for Customer Service environment and storage.  | **Yes**                                  |
+    | Show in timeline    | The **Show in timeline** field displays the outbound message in the customer's timeline and activities. Set the toggle to **Yes** for event-based messages that apply to the support journey of a specific set of customers. For bulk messages that need to be sent to a high volume of customers, we recommend that you leave this setting at **No** to conserve resources in your Dynamics 365 Contact Center environment and storage.  | **Yes**                                  |
     | Channel type        | Name of the channel for which the configuration is being set up. | **SMS** or **WhatsApp**      |
     | Channel             | Channel number | For SMS, this setting is ***the preconfigured channel number***.<br> For WhatsApp, this setting is ***the preconfigured phone number***. |
     | Message template    | Name of the template | ***Your previously created template***   |
@@ -75,7 +75,7 @@ You can set up the outbound configuration in the Customer Service admin center o
 
 ## Set up a Power Automate flow
 
-Power Automate provides a low-code platform for workflow and process automation. Outbound messaging in Omnichannel for Customer Service relies on flow-based business logic. Learn more in [Power Automate documentation](/power-automate/). You can download and import the following sample flows to get started:
+Power Automate provides a low-code platform for workflow and process automation. Outbound messaging in Dynamics 365 Contact Center relies on flow-based business logic. Learn more in [Power Automate documentation](/power-automate/). You can download and import the following sample flows to get started:
 
 - [Case Creation flow - SMS](https://download.microsoft.com/download/734a7e82-366c-4ba7-8f27-ce0686889cbc/CaseCreation%20flow%20template%20.zip) (.zip file): This template sends an automatic outbound message when a case is created.
 
@@ -83,7 +83,7 @@ Power Automate provides a low-code platform for workflow and process automation.
 
 **To set up a Power Automate flow**
 
-1. In the site map of Customer Service admin center or Contact Center admin center, select **Productivity** in **Agent experience**. The **Productivity** page displays.
+1. In the site map of Copilot Service admin center, select **Productivity** in **Support experience**. The **Productivity** page appears.
 2. In the **Message templates** section, select **Manage**. The **Message template view** page displays.
 
 3. Select **Flow** at the top of the screen, and then select **Create a flow**.
@@ -104,7 +104,7 @@ Power Automate provides a low-code platform for workflow and process automation.
 
  5. Initialize an *OutboundConfigurationId* variable, and then set it to the outbound message configuration ID that you generated.
 
- 6. Initialize an *ActivityRelationship* variable, and then set it to the relationship name of the entity that the activity will be linked to. For example, *incident_msdyn_ocoutboundmessages*. This action enables outbound activity tracking and reporting in Omnichannel for Customer Service.
+ 6. Initialize an *ActivityRelationship* variable, and then set it to the relationship name of the entity that the activity will be linked to. For example, *incident_msdyn_ocoutboundmessages*. This action enables outbound activity tracking and reporting in Dynamics 365 Contact Center.
  
  7. Initialize a ContactList array variable, which is used to store contact information and other parameters that the system uses to send the outbound notifications.
  8. Get the required customer contact records that contain phone numbers and other contact details, which can be used as slugs in outbound messaging.
@@ -161,7 +161,7 @@ Sample JSON for SMS:
 
  10. Add a **Perform an unbound action**, select **msdyn_InvokeOutboundAPI** as the action name, and then set the **msdyn_ocoutboundconfigurationitem/OutboundSettingsRecord/msdyn_ocoutboundconfigurationid** property to the **OutboundConfigurationId** you previously defined. Also add the output from the compose action.
 
-When the customer responds back to the outbound messages, the customer's message is treated like any other incoming conversation that exists today in Omnichannel for Customer Service. The conversation is routed and assigned to a customer service representative, who can then respond back to the customer.
+When the customer responds back to the outbound messages, the customer's message is treated like any other incoming conversation that exists today in Dynamics 365 Contact Center. The conversation is routed and assigned to a customer service representative, who can then respond back to the customer.
 
 > [!NOTE]
 > Outbound messaging imposes limits of 100 contacts per request and 30,000 requests per org per hour. Where higher loads are expected, we recommend that you implement batch processing logic in flows to limit contacts per request to 100.
@@ -170,7 +170,7 @@ When the customer responds back to the outbound messages, the customer's message
 
 Before you begin, make sure that you [migrated your templates to the Content Template Builder in Twilio](https://go.microsoft.com/fwlink/?linkid=2306633).
 
-1. In the site map of Customer Service admin center or Contact Center admin center, select **Workstreams**, and then go to your WhatsApp Twilio workstream.
+1. In the site map of Copilot Service admin center, select **Workstreams**, and then go to your WhatsApp Twilio workstream.
 1. Select **Edit**. The WhatsApp workstream page displays.
 1. Select the **Behaviors** tab, and then under **WhatsApp-approved message templates**, select the template you created previously, and then select **Edit**. The **Edit message template** page displays.
 1. In **Name**, replace the name with the **Content Template SID** in Twilio Content Template Builder. The **Content Template SID** is the unique identifier for the template in Twilio.
@@ -180,7 +180,7 @@ Before you begin, make sure that you [migrated your templates to the Content Tem
 ### Related information
 
 [Create message templates](create-message-templates.md)<br>
-[Channels in Omnichannel for Customer Service](../use/channels.md) <br> 
+[Channels in Dynamics 365 Contact Center](../use/channels.md) <br> 
 [Configure an SMS channel for Twilio](Configure-sms-channel-twilio.md)<br>
 [SMS FAQ](faqs.md#sms)
 

@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_agentcapacityupdatehistories(*msdyn_agentcapacityupdatehistoryid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_agentcapacityupdatehistories<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -75,6 +74,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_capacityprofileid](#BKMK_msdyn_capacityprofileid)
 - [msdyn_defaultmaxunits](#BKMK_msdyn_defaultmaxunits)
 - [msdyn_endtime](#BKMK_msdyn_endtime)
+- [msdyn_eventid](#BKMK_msdyn_eventid)
 - [msdyn_isforceassignment](#BKMK_msdyn_isforceassignment)
 - [msdyn_isunitbased](#BKMK_msdyn_isunitbased)
 - [msdyn_name](#BKMK_msdyn_name)
@@ -163,7 +163,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Lookup to msdyn_capacityprofile entity**|
+|Description|**Lookup to msdyn\_capacityprofile entity**|
 |DisplayName|**Capacity profile id**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -202,6 +202,18 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Format|DateOnly|
 |ImeMode|Auto|
 |SourceTypeMask|0|
+
+### <a name="BKMK_msdyn_eventid"></a> msdyn_eventid
+
+|Property|Value|
+|---|---|
+|Description|**A distinct identifier associated with the event that introduced modifications in the agent’s presence and capacity**|
+|DisplayName|**Event Id**|
+|IsValidForForm|False|
+|IsValidForRead|True|
+|LogicalName|`msdyn_eventid`|
+|RequiredLevel|None|
+|Type|Uniqueidentifier|
 
 ### <a name="BKMK_msdyn_isforceassignment"></a> msdyn_isforceassignment
 

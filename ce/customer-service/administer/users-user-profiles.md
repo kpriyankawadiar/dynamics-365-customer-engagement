@@ -1,7 +1,7 @@
 ---
 title: Create and manage users and user profiles
-description: This article provides steps that you can perform to manage users in Omnichannel for Customer Service.
-ms.date: 03/03/2025
+description: This article provides steps that you can perform to manage users in Dynamics 365 Contact Center and Customer Service.
+ms.date: 10/23/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -15,29 +15,24 @@ ms.custom: bap-template
 
 [!INCLUDE[cc-rebrand-bot-agent](../../includes/cc-rebrand-bot-agent.md)]
 
-
-Use the information in this article to manage your customer service representative (service representative or representative) users for Customer Service. The enhanced user management experience is a simplified UI that eases the complexity of configuring the various settings required for your service representative users to provide customer service optimally.
+Use the information in this article to manage your service representatives in Customer Service. The enhanced user management experience is a simplified UI that eases the complexity of configuring the various settings required for your representatives to provide customer service optimally.
 
 You can manage the following settings for the users in bulk:
 
 - Skills
 - Queues
 - Capacity profiles
-- Swarming
 
-On the user management page, the following three views are available:
+On the **User management** page, the following views are available:
 
 - **Contact center users**: Lists users who are assigned the representative, supervisor, or admin persona.
 - **All users**: Lists all the Customer Service users.
-- **Swarm experts**: Lists users who are assigned to be swarm experts.
-
-The enhanced user management experience is available in Customer Service admin center only.
 
 ## Manage contact center users
 
 The attributes that you want to add must be configured in the system. You can update up to 200 users in a single step. For the selected users, you can update up to five attributes in a single step. If you need to update more than five attributes for the selected users, you can save the changes and then update the next set of attributes.
 
-1. Sign in to Dynamics 365, and go to the Customer Service admin center app.
+1. Sign in to Dynamics 365, and go to the Copilot Service admin center app.
 
 1. Select **User management** under **Customer support** in the site map.
 
@@ -54,11 +49,10 @@ The attributes that you want to add must be configured in the system. You can up
 
    - **Update queues**: On the dialog box that appears, in the **Queues** box, select the queues to add or remove, and then select **Add to all** or **Remove from all**. Save your changes.
 
-   - **Update capacity**: On the dialog box that appears, in the **Capacity profiles** box, select the profiles that you want to add or remove, and then select **Add to all** or **Remove from all**. Save your changes.
-
-1. To add users as swarm experts, select **Swarming** and then select **Add as swarm expert**.
-
-1. If you want to see the list of swarm experts, select the **Swarm experts** view. More information: [Configure customer support swarming](configure-customer-support-swarming.md)
+   - **Update capacity profiles**: On the dialog box that appears, in the **Capacity profiles** box, select the profiles that you want to add or remove, and then select **Add to all** or **Remove from all**. Save your changes.
+   - **Update conversation limit**: Enter a value between 1 and 100, select **Update to all**. The new value is applied to the selected representative. You can update the limit in bulk by selecting multiple representatives. Save your changes.
+      > [!TIP]
+      > Start by setting the active conversation limit equal to the capacity value. For example, capacity 4 and limit 4. This setting introduces no operational risk because it mirrors current behavior. When ready to strengthen affinity, raise the active conversation limit above capacity for a selected number of representatives and monitor the impact before scaling.
 
 The users and their updated attributes will be displayed in the **Contact center users** view.
 
@@ -81,7 +75,7 @@ Users should be configured as a bookable resource so that they can be assigned w
     | Section | Field | Description | Example value |
     |---------------|---------------------|---------------------|-------------------------------------------------|
     | User Details | Capacity | If capacity units is configured, allocate a value that indicates the capacity of the representative. Learn more in [Capacity](#capacity). | 100 |
-    | User Details | Default Presence | Assign a default presence status for a representative. This is the status that the representative is logged in with, in the Omnichannel for Customer Service app. | Available |
+    | User Details | Default Presence | Assign a default presence status for a representative. This is the status that the representative is logged in with, in the Copilot Service workspace app. | Available |
 
 1. Select **New Bookable Resource** under the **Skills Configuration** section. The **New Bookable Resource** page appears.
 
@@ -113,13 +107,13 @@ Users should be configured as a bookable resource so that they can be assigned w
 1. Add the user to the required queue that's configured for unified routing. Learn more in [Configure queues for unified routing](queues-omnichannel.md).
 
    > [!NOTE]
-   > AI agents in a queue are modeled as a bookable resource and therefore will be considered for assignment. However, we recommend that you don't add AI agents to queues that are used for routing records.
+   > Agents in a queue are modeled as a bookable resource and therefore will be considered for assignment. However, we recommend that you don't add agents to queues that are used for routing records.
 
-All users who are assigned the **Omnichannel administrator**, **Omnichannel supervisor**, or **Omnichannel agent** security role can use Omnichannel for Customer Service.
+All users who are assigned the **Omnichannel administrator**, **Omnichannel supervisor**, or **Omnichannel agent** security role can use Dynamics 365 Contact Center.
 
-Learn more about how to create users and assign security roles in [Assign roles and enable users for Omnichannel for Customer Service](../implement/add-users-assign-roles.md).
+Learn more about how to create users and assign security roles in [Assign roles and enable users for Dynamics 365 Contact Center](../implement/add-users-assign-roles.md).
 
-For users to access the Omnichannel for Customer Service experiences, the roles that you map to personas in role persona mapping must be assigned to the users directly and not through team memberships. Learn more about role persona mapping in [Role persona mapping](role-persona-mapping.md).
+To access the Dynamics 365 Contact Center experiences, users need roles that you map to personas in role persona mapping. Assign these roles directly to users or through team memberships. Learn more about role persona mapping in [Role persona mapping](role-persona-mapping.md).
 
 ### Capacity
 
@@ -129,7 +123,7 @@ For example, if the capacity unit is 1 for a workstream and you want a represent
 
 ### Related information
 
-[Work with queues in Omnichannel for Customer Service](queues-omnichannel.md)  
+[Work with queues in Dynamics 365 Contact Center](queues-omnichannel.md)  
 [Configure and manage presence status](presence-custom-presence.md)  
 [Role personas for unified routing](role-persona-mapping.md)  
 [Configure custom limits in capacity profiles](capacity-profiles.md#custom-limits)  

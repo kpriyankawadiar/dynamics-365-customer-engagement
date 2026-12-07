@@ -2,7 +2,7 @@
 title: Add LinkedIn Sales Navigator controls to forms
 description: Learn how to add LinkedIn Sales Navigator controls to a form. This page walks you through an example which can be followed in the same way on other entities.
 ms.date: 01/31/2025
-ms.topic: article
+ms.topic: how-to
 author: lavanyakr01
 ms.author: lavanyakr
 keywords: custom control, sales navigator, linkedin, integration, customization
@@ -15,9 +15,6 @@ search.audienceType:
 # Add LinkedIn Sales Navigator controls to forms
 
 [!INCLUDE[pn-linkedin](../../includes/pn-linkedin.md)] Sales Navigator controls are custom controls that you can add to forms in [!INCLUDE[pn-dynamics-365](../../includes/pn-dynamics-365.md)] to show information about a [!INCLUDE[pn-linkedin](../../includes/pn-linkedin.md)] member profile or company profile.
-
-> [!NOTE]
-> For Dynamics 365 Sales Professional, the lead and contact forms must be treated as custom forms and add the controls to these forms.
 
 ## Prerequisites
 

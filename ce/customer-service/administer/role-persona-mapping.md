@@ -1,7 +1,7 @@
 ---
 title: Manage personas and custom security roles
-description: Get information about how custom security roles can be mapped to personas in Customer Service and Omnichannel for Customer Service.
-ms.date: 03/03/2025
+description: Get information about how custom security roles can be mapped to personas in Customer Service and Dynamics 365 Contact Center.
+ms.date: 10/23/2026
 ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
@@ -14,9 +14,9 @@ ms.custom: bap-template
 
 [!INCLUDE[cc-feature-availability-embedded-yes](../../includes/cc-feature-availability-embedded-yes.md)]
 
-You can map security roles to personas to define user permissions for unified routing. Persona mapping gives your organization the option to add custom security roles alongside existing security roles in Customer Service and Omnichannel for Customer Service. The admin, supervisor, and agent personas are user archetypes that security roles can be mapped to. By mapping custom security roles to these personas, you can fine-tune data access and security across users and business units.
+You can map security roles to personas to define user permissions for unified routing. Persona mapping gives your organization the option to add custom security roles alongside existing security roles in Customer Service and Dynamics 365 Contact Center. The admin, supervisor, and agent personas are user archetypes that security roles can be mapped to. By mapping custom security roles to these personas, you can fine-tune data access and security across users and business units.
 
-You can create and assign custom security roles in the Microsoft Dynamics 365 admin center. Persona mapping settings are available in the Customer Service admin center > **User Management** section.
+You can create and assign custom security roles in the Microsoft Dynamics 365 admin center. Persona mapping settings are available in the Copilot Service admin center > **User management** section.
 
 For the custom security roles to be functional, perform the following steps:
 
@@ -67,7 +67,7 @@ The agent persona can manage the work items that're assigned to them through cus
 
 ## Create custom security roles
 
-Custom security roles can be created at an organizational or business unit level, and you can edit access level for records and tasks. The addition of custom security roles is optional. To ensure persona mapping works, perform the following steps:
+Create custom security roles at the organizational or business unit level. You can edit the access level for records and tasks. Make sure that you assign the prvAgent, prvSupervisor, or prvAdmin privilege to the custom security role as required. Custom security roles are optional. To ensure persona mapping works, complete the following steps:
 
 1. Identify the tasks that a user will perform.
 
@@ -87,27 +87,26 @@ For example, if your organization is expecting a large seasonal increase in chat
 
 ## Map roles to personas
 
-After you enable persona mapping, the system automatically assigns default roles depending on the Dynamics 365 services that're enabled for your environment. For an environment with Customer Service Enterprise license, the default mapping includes Customer Service Representative and CSR manager roles. For an environment with Omnichannel for Customer Service, the three primary security roles are mapped to personas. If both services are enabled, both sets of default mappings are included. The following table contains the mapping information for the roles in Customer Service and Omnichannel for Customer Service.
+After you enable persona mapping, the system automatically assigns default roles depending on the Dynamics 365 services that're enabled for your environment. For an environment with Customer Service Enterprise, the default mapping includes Customer Service Representative and CSR manager roles. For an environment with Dynamics 365 Contact Center, the three primary security roles are mapped to personas. If both services are enabled, both sets of default mappings are included. The following table contains the mapping information for the roles in Customer Service and Dynamics 365 Contact Center.
 
 | Service | Admin persona default mapping | Supervisor persona default mapping | Agent persona default mapping |
 | ------------- | ---------------- | ------------------- | --------------- |
 | Customer Service Enterprise | CSR Manager | CSR Manager | Customer Service Representative |
-| Omnichannel for Customer Service | Omnichannel Administrator | Omnichannel supervisor | Omnichannel agent |  
-| Customer Service Enterprise + Omnichannel for Customer Service | CSR Manager + Omnichannel Administrator | CSR Manager + Omnichannel supervisor | Customer Service Representative + Omnichannel agent |
+| Dynamics 365 Contact Center | Omnichannel Administrator | Omnichannel supervisor | Omnichannel agent |  
+| Customer Service Enterprise + Dynamics 365 Contact Center | CSR Manager + Omnichannel Administrator | CSR Manager + Omnichannel supervisor | Customer Service Representative + Omnichannel agent |
 
 > [!NOTE]
 >
 > - Customized mappings aren't reset if one of the services is added later.
-> - Make sure that the roles you want to map to personas are assigned to the users directly and not through team memberships.
 > - To access the Omnichannel Agent dashboard from Power Apps with custom roles, you'll need to update the agent persona with the appropriate role.
  
 ### Manage personas
 
-You can customize the roles to persona mapping in the Customer Service admin center app.
+You can customize the roles to persona mapping in the Copilot Service admin center app.
 
 **To customize the role to persona mapping**
 
-1. In the site map of Customer Service admin center, select **User management** in **Customer support**. The **User management** page appears.    
+1. In the site map of Copilot Service admin center, select **User management** in **Customer support**. The **User management** page appears.    
 
 2. Select **Manage** for **Role persona mapping**.
 

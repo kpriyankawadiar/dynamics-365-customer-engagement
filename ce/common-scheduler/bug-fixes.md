@@ -1,12 +1,11 @@
 ---
 title: Version history for Universal Resource Scheduling
 description: See what's new and changed in the Universal Resource Scheduling solution.
-ms.date: 06/06/2024
-ms.reviewer: mhart
+ms.date: 01/09/2026
 ms.subservice: common-scheduler
-ms.topic: conceptual
-author: m-hartmann
-ms.author: mhart
+ms.topic: release-notes
+author: mkelleher-msft
+ms.author: mkelleher
 ---
 
 # Version history for Universal Resource Scheduling

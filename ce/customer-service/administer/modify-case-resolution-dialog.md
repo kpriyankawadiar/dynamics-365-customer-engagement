@@ -1,8 +1,8 @@
 ---
 title: Customize the case resolution dialog
 description: Add custom fields and values to the case resolution dialog to improve case management and organization.
-ms.date: 06/21/2024
-ms.topic: article
+ms.date: 05/08/2026
+ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
@@ -37,7 +37,7 @@ If you have custom security roles, you must update the roles to use the modified
 
 You can set the case resolution dialog that customer service representatives see when they resolve the case. By default, the field is set to **Standard dialog**. Perform the following steps to set the resolve case dialog to a customizable case resolution dialog. This enables you to modify the case resolution dialog to add or remove fields and values.
 
-1. In the site map of Customer Service admin center, select **Case Settings** in **Customer Support**. The **Case Settings** page appears.
+1. In the site map of Copilot Service admin center, select **Case Settings** in **Customer Support**. The **Case Settings** page appears.
      
 1. Select **Manage** for **Other Settings**.
 
@@ -52,7 +52,7 @@ You can modify the custom case resolution dialog to add and remove a field.
 For example, you must add the **Billable Time** field to the case resolution dialog.
 
 > [!NOTE]
-> - Ensure that the **Total Time** field is  added to the case resolution dialog, for the **Billable Time** field to display the amount of time a representative worked on a case automatically. 
+> - Ensure that the **Total Time** field is added to the case resolution dialog, for the **Billable Time** field to display the amount of time a representative worked on a case automatically. 
 > - Case resolution isn't supported if **Regarding** field is added to **Case resolution dialog**.
 
 1. In [Power Apps](https://make.powerapps.com/), select your environment.

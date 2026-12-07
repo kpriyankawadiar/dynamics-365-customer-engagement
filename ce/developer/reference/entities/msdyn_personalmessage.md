@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_personalmessages(*msdyn_personalmessageid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_personalmessages<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -141,11 +140,15 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |1054|**th-TH**|
 |1055|**tr-TR**|
 |1057|**id-ID**|
+|1058|**uk-UA**|
+|1060|**sl-SI**|
 |1061|**et-EE**|
 |1062|**lv-LV**|
 |1063|**lt-LT**|
+|1066|**vi-VN**|
 |1069|**eu-ES**|
 |1081|**hi-IN**|
+|1086|**ms-MY**|
 |1087|**kk-KZ**|
 |1110|**gl-ES**|
 |2052|**zh-CN**|
@@ -153,6 +156,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |2074|**sr-Latn-CS**|
 |3076|**zh-HK**|
 |3082|**es-ES**|
+|3098|**sr-Cyrl-CS**|
 
 ### <a name="BKMK_msdyn_message"></a> msdyn_message
 

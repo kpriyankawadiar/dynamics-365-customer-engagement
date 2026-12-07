@@ -1,12 +1,12 @@
 ---
 title: Configure assignment rules to automatically assign insights
 description: Learn how to create assignment rules to assign insights to sellers, so that the insights that are displayed to the sellers are relevant to them.
-author: udaykirang
-ms.author: udag
-ms.reviewer: udag
+author: lavanyakr01
+ms.author: lavanyakr
+ms.reviewer: lavanyakr
 ms.topic: how-to 
 ms.collection: 
-ms.date: 06/09/2023
+ms.date: 04/30/2026
 ms.custom: bap-template 
 ---
 
@@ -14,28 +14,28 @@ ms.custom: bap-template
 
 [!INCLUDE [cc-beta-prerelease-disclaimer](../includes/cc-beta-prerelease-disclaimer.md)]
 
-Create assignment rules to assign insights to sellers. In this way, you ensure that the insights that are displayed to the sellers are relevant to them. These rules also prevent every insight from being displayed to every seller.
+Create assignment rules to assign insights to sellers. By using this method, you ensure that the insights displayed to the sellers are relevant to them. These rules also prevent every insight from being displayed to every seller.
 
-For the **Seller insights** option to appear in assignment rules, the **Insights** record type and the **Insights** form must be added to the sales accelerator workspace. [Learn how to add a record type and form.](enable-configure-sales-accelerator.md#choose-content-and-layout)
+For the **Seller insights** option to appear in assignment rules, add the **Insights** record type and the **Insights** form to the sales accelerator workspace. [Learn how to add a record type and form.](enable-configure-sales-accelerator.md#choose-content-and-layout)
 
 > [!NOTE]
-> To learn more about assignment rules, go to [Manage assignment rules for routing](create-manage-assignment-rules.md).
+> To learn more about assignment rules, see [Manage assignment rules for routing](create-manage-assignment-rules.md).
 
 ## Configure an assignment rule
 
 1. Sign in to your sales app.
 1. In the lower-left corner of the page, go to **Change area** \> **Sales Insights settings**.
-1. Under **Sales accelerator**, select **Assignment rules**.
-1. On the **Assignment rules** page, in the **Select type** list, select **Insights (preview)**.
-1. Select **\+ New rule**.
-1. In the **Create assignment rule** dialog box, enter the following information:
+1. Under **Sales accelerator**, select **Work assignment**. 
+1. On the **Work assignment** page, in the **Record type** list, select **Insights (preview)**.
+1. Select the **Add assignment rule**.
+1. In the **Add assignment rule** pane, enter the following information:
 
-    - Under **Rule name**, enter a name for the rule.
-    - Under **Select eligible assign insights to a seller or a team for this rule**, in the **Choose segment** list, select a segment to group the insights.
+    - **Rule name**: Enter a name for the rule.
+    - **Eligible insights for this rule**: Select the segment for which this rule will apply.
 
-        If a segment doesn't exist, select **\+ New segment** in the **Choose segment** list. When you create segments for insights, select **Insights** as the record type to help when you select the attributes that are related to the `msdyn_salessuggestion` entity. [Learn more about how to create segments.](create-and-activate-a-segment.md)
+        If a segment doesn't exist, select **\+ New segment** in the list. When you create segments for insights, select **Insights** as the record type to help when you select the attributes that are related to the `msdyn_salessuggestion` entity. [Learn more about how to create segments.](create-and-activate-a-segment.md)
 
-    - Under **Assign insights to a seller or a team**, select the ownership type and sellers to assign the insights to.
+    - Under **Assign these insights to a seller or a team**, select the ownership type and sellers to assign the insights to.
 
         | Ownership type | Description |
         |----------------|-------------|
@@ -59,7 +59,7 @@ For the **Seller insights** option to appear in assignment rules, the **Insights
         - In the account team, secondary owners can view the insights but can't work on them until the primary owner assigns them.
         - You can add multiple secondary owners to the rule, or you can assign a security role as the secondary owner.
 
-1. Select **Create rule**. The rule is created, and appropriate insights are displayed to the appropriate sellers or team.
+1. Select **Save**. The rule is created, and appropriate insights are displayed to the appropriate sellers or team.
 
 ## Examples
 

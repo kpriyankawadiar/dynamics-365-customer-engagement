@@ -27,7 +27,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `Disassociate`<br />Event: True |[Disassociate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Disassociate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-disassociate-method-or-disassociaterequest)|
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_teamsdialeradminsettingset(*msdyn_teamsdialeradminsettingsid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_teamsdialeradminsettingset<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -100,7 +99,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Control if Add Particiapnt featrue is enabled or not**|
-|DisplayName|**msdyn_addparticipantenabled**|
+|DisplayName|**msdyn\_addparticipantenabled**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_addparticipantenabled`|
@@ -251,7 +250,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**In Teams dialer settings page, were all security roles selected or not**|
-|DisplayName|**msdyn_SecurityRolesAllSelected**|
+|DisplayName|**msdyn\_SecurityRolesAllSelected**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_securityrolesallselected`|
@@ -280,7 +279,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Control if Calls Transfer featrue is enabled or not (controlled by admin in Teams calls settings page)**|
-|DisplayName|**msdyn_transfercallsenabled**|
+|DisplayName|**msdyn\_transfercallsenabled**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_transfercallsenabled`|
@@ -296,8 +295,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**json to store all msdyn_teamsdialeradminsettings fields, to avoid changing this file when adding a field**|
-|DisplayName|**msdyn_valuesjson**|
+|Description|**json to store all msdyn\_teamsdialeradminsettings fields, to avoid changing this file when adding a field**|
+|DisplayName|**msdyn\_valuesjson**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_valuesjson`|

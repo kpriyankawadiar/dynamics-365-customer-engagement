@@ -4,9 +4,9 @@ description: Understand how automatic record creation rules work in customer sce
 author: Soumyasd27
 ms.author: sdas
 ms.reviewer: sdas
-ms.topic: conceptual
+ms.topic: concept-article
 ms.collection:
-ms.date: 12/13/2024
+ms.date: 07/29/2026
 ms.custom:
   - bap-template
   - ai-gen-docs-bap

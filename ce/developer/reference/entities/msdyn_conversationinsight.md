@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_conversationinsights(*msdyn_conversationinsightid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_conversationinsights<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -79,6 +78,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_conversationinsighttarget](#BKMK_msdyn_conversationinsighttarget)
 - [msdyn_conversationinsighttargetIdType](#BKMK_msdyn_conversationinsighttargetIdType)
 - [msdyn_copilotsummary](#BKMK_msdyn_copilotsummary)
+- [msdyn_copilotsummaryrequestcontext](#BKMK_msdyn_copilotsummaryrequestcontext)
 - [msdyn_name](#BKMK_msdyn_name)
 - [msdyn_summary](#BKMK_msdyn_summary)
 - [OverriddenCreatedOn](#BKMK_OverriddenCreatedOn)
@@ -264,6 +264,23 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_copilotsummary`|
+|RequiredLevel|None|
+|Type|Memo|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|102400|
+
+### <a name="BKMK_msdyn_copilotsummaryrequestcontext"></a> msdyn_copilotsummaryrequestcontext
+
+|Property|Value|
+|---|---|
+|Description|**Defines the Copilot summary request context**|
+|DisplayName|**Copilot Summary Request Context**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_copilotsummaryrequestcontext`|
 |RequiredLevel|None|
 |Type|Memo|
 |Format|Text|

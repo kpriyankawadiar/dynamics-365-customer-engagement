@@ -1,8 +1,8 @@
 ---
 title: Share and act on Dynamics 365 records within Microsoft Teams conversations
 description: Learn about enabling teams to share and act on Dynamics 365 records within Microsoft Teams conversations.
-ms.date: 06/28/2024
-ms.topic: article
+ms.date: 07/09/2025
+ms.topic: how-to
 ms.service: dynamics-365-sales
 author: sbmjais
 ms.author: shjais
@@ -57,7 +57,6 @@ It's important to become familiar with the feature to understand the nuances of 
 
 5. [View and update record details](view-update-dynamics-records.md)
 
-6. [Add chat messages to Dynamics 365 as notes or tasks](add-chat-d365.md)
 
 
 ## How is the information displayed in the interactive card?

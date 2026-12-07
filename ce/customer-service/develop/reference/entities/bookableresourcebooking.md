@@ -36,13 +36,17 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_Latitude](#BKMK_msdyn_Latitude)
 - [msdyn_Longitude](#BKMK_msdyn_Longitude)
 - [msdyn_MilesTraveled](#BKMK_msdyn_MilesTraveled)
+- [msdyn_OptimizationRank](#BKMK_msdyn_OptimizationRank)
 - [msdyn_requirementgroupid](#BKMK_msdyn_requirementgroupid)
 - [msdyn_requirementgroupset](#BKMK_msdyn_requirementgroupset)
 - [msdyn_ResourceGroup](#BKMK_msdyn_ResourceGroup)
 - [msdyn_ResourceRequirement](#BKMK_msdyn_ResourceRequirement)
+- [msdyn_RestrictTo](#BKMK_msdyn_RestrictTo)
 - [msdyn_serviceappointment](#BKMK_msdyn_serviceappointment)
 - [msdyn_TimeGroupDetailSelected](#BKMK_msdyn_TimeGroupDetailSelected)
 - [msdyn_TravelTimeCalculationType](#BKMK_msdyn_TravelTimeCalculationType)
+- [msdyn_TzaEndTime](#BKMK_msdyn_TzaEndTime)
+- [msdyn_TzaStartTime](#BKMK_msdyn_TzaStartTime)
 - [msdyn_URSInternalFlags](#BKMK_msdyn_URSInternalFlags)
 - [msdyn_WorkLocation](#BKMK_msdyn_WorkLocation)
 
@@ -280,10 +284,34 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |LogicalName|`msdyn_milestraveled`|
 |RequiredLevel|None|
 |Type|Double|
-|ImeMode|Auto|
+|ImeMode|Disabled|
 |MaxValue|1000000000|
 |MinValue|0|
 |Precision|2|
+
+### <a name="BKMK_msdyn_OptimizationRank"></a> msdyn_OptimizationRank
+
+|Property|Value|
+|---|---|
+|Description|**Sets how the scheduling optimizer handles this booking (Ignore, Optimize, Schedule if feasible, or Do not move).**|
+|DisplayName|**Optimization Rank**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_optimizationrank`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|772020004|
+|GlobalChoiceName|`msdyn_optimizationrank`|
+
+#### msdyn_OptimizationRank Choices/Options
+
+|Value|Label|
+|---|---|
+|772020000|**Ignore**|
+|772020001|**Optimize**|
+|772020002|**Schedule if feasible**|
+|772020003|**Do not move**|
+|772020004|**Use booking status (default)**|
 
 ### <a name="BKMK_msdyn_requirementgroupid"></a> msdyn_requirementgroupid
 
@@ -341,6 +369,30 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Type|Lookup|
 |Targets|msdyn_resourcerequirement|
 
+### <a name="BKMK_msdyn_RestrictTo"></a> msdyn_RestrictTo
+
+|Property|Value|
+|---|---|
+|Description|**Additional scheduling constraints to apply to this booking during optimization (e.g., lock to arrival time, shift, or resource).**|
+|DisplayName|**Restrictions**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_restrictto`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|772020000|
+|GlobalChoiceName|`msdyn_restrictto`|
+
+#### msdyn_RestrictTo Choices/Options
+
+|Value|Label|
+|---|---|
+|772020000|**None**|
+|772020001|**Arrival time**|
+|772020002|**Shift**|
+|772020003|**Resource**|
+|772020004|**Resource \+ Arrival time**|
+
 ### <a name="BKMK_msdyn_serviceappointment"></a> msdyn_serviceappointment
 
 |Property|Value|
@@ -389,6 +441,40 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |192350001|**Bing Maps with historical traffic**|
 |192350002|**Custom Map Provider**|
 |192350003|**Approximate**|
+
+### <a name="BKMK_msdyn_TzaEndTime"></a> msdyn_TzaEndTime
+
+|Property|Value|
+|---|---|
+|Description|**End date and time of the booking in time zone independent format**|
+|DisplayName|**End Date Time Zone Independent**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_tzaendtime`|
+|RequiredLevel|None|
+|Type|DateTime|
+|CanChangeDateTimeBehavior|False|
+|DateTimeBehavior|TimeZoneIndependent|
+|Format|DateAndTime|
+|ImeMode|Inactive|
+|SourceTypeMask|0|
+
+### <a name="BKMK_msdyn_TzaStartTime"></a> msdyn_TzaStartTime
+
+|Property|Value|
+|---|---|
+|Description|**Start date and time of the booking in time zone independent format**|
+|DisplayName|**Start Date Time Zone Independent**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_tzastarttime`|
+|RequiredLevel|None|
+|Type|DateTime|
+|CanChangeDateTimeBehavior|False|
+|DateTimeBehavior|TimeZoneIndependent|
+|Format|DateAndTime|
+|ImeMode|Inactive|
+|SourceTypeMask|0|
 
 ### <a name="BKMK_msdyn_URSInternalFlags"></a> msdyn_URSInternalFlags
 
@@ -538,6 +624,10 @@ One-To-Many Relationship: [serviceappointment msdyn_serviceappointment_bookabler
 
 These relationships are one-to-many. Listed by **SchemaName**.
 
+- [bookableresourcebooking_msdyn_bookingalerts](#BKMK_bookableresourcebooking_msdyn_bookingalerts)
+- [bookableresourcebooking_msdyn_ocoutboundmessages](#BKMK_bookableresourcebooking_msdyn_ocoutboundmessages)
+- [bookableresourcebooking_msdyn_ocvoicemails](#BKMK_bookableresourcebooking_msdyn_ocvoicemails)
+
 ### <a name="BKMK_bookableresourcebooking_msdyn_bookingalerts"></a> bookableresourcebooking_msdyn_bookingalerts
 
 Many-To-One Relationship: [msdyn_bookingalert bookableresourcebooking_msdyn_bookingalerts](msdyn_bookingalert.md#BKMK_bookableresourcebooking_msdyn_bookingalerts)
@@ -547,6 +637,30 @@ Many-To-One Relationship: [msdyn_bookingalert bookableresourcebooking_msdyn_book
 |ReferencingEntity|`msdyn_bookingalert`|
 |ReferencingAttribute|`regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`bookableresourcebooking_msdyn_bookingalerts`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `7f15e2bb-305a-468f-9af7-be865755a984`|
+
+### <a name="BKMK_bookableresourcebooking_msdyn_ocoutboundmessages"></a> bookableresourcebooking_msdyn_ocoutboundmessages
+
+Many-To-One Relationship: [msdyn_ocoutboundmessage bookableresourcebooking_msdyn_ocoutboundmessages](msdyn_ocoutboundmessage.md#BKMK_bookableresourcebooking_msdyn_ocoutboundmessages)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocoutboundmessage`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`bookableresourcebooking_msdyn_ocoutboundmessages`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `7f15e2bb-305a-468f-9af7-be865755a984`|
+
+### <a name="BKMK_bookableresourcebooking_msdyn_ocvoicemails"></a> bookableresourcebooking_msdyn_ocvoicemails
+
+Many-To-One Relationship: [msdyn_ocvoicemail bookableresourcebooking_msdyn_ocvoicemails](msdyn_ocvoicemail.md#BKMK_bookableresourcebooking_msdyn_ocvoicemails)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocvoicemail`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`bookableresourcebooking_msdyn_ocvoicemails`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `7f15e2bb-305a-468f-9af7-be865755a984`|
 

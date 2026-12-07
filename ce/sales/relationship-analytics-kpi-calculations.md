@@ -4,14 +4,14 @@ description: Learn how relationship analytics KPIs are calculated in Dynamics 36
 author: lavanyakr01
 ms.author: lavanyakr
 ms.reviewer: lavanyakr
-ms.topic: conceptual 
-ms.date: 07/25/2024
+ms.topic: concept-article 
+ms.date: 09/10/2025
 ms.custom: bap-template
 ---
 
 # Relationship analytics KPI calculations
 
-Relationship analytics values are derived from an analysis of the related people, activities, companies, appointments, and emails stored in Dynamics 365 Sales and, for Sales Premium customers, Exchange servers. [View relationship analytics and KPIs](relationship-analytics.md).
+Relationship analytics values are derived from an analysis of the related people, activities, companies, appointments, and emails stored in Dynamics 365 Sales and Exchange servers. [View relationship analytics and KPIs](relationship-analytics.md).
 
 The following diagram summarizes the process for finding and calculating relationship scores:
 

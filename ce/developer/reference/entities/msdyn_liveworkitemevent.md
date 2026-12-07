@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_liveworkitemevents(*msdyn_liveworkitemeventid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_liveworkitemevents<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -101,7 +100,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**The time at which the event is triggered.**|
-|DisplayName|**msdyn_eventtime**|
+|DisplayName|**msdyn\_eventtime**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_eventtime`|
@@ -118,7 +117,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Types of events identified.**|
-|DisplayName|**msdyn_liveworkitemevent**|
+|DisplayName|**msdyn\_liveworkitemevent**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_liveworkitemevent`|
@@ -142,7 +141,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Contains detailed information for the event for corresponding event type.**|
-|DisplayName|**msdyn_liveworkitemeventdata**|
+|DisplayName|**msdyn\_liveworkitemeventdata**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_liveworkitemeventdata`|
@@ -159,7 +158,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Unique identifier for entity instances**|
-|DisplayName|**msdyn_liveworkitemevent**|
+|DisplayName|**msdyn\_liveworkitemevent**|
 |IsValidForForm|False|
 |IsValidForRead|True|
 |LogicalName|`msdyn_liveworkitemeventid`|
@@ -171,7 +170,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**The unique identifier from live work item with which the current event is associated.**|
-|DisplayName|**msdyn_liveworkitemid**|
+|DisplayName|**msdyn\_liveworkitemid**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_liveworkitemid`|
@@ -242,7 +241,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Status of the msdyn_liveworkitemevent**|
+|Description|**Status of the msdyn\_liveworkitemevent**|
 |DisplayName|**Status**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -263,7 +262,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Reason for the status of the msdyn_liveworkitemevent**|
+|Description|**Reason for the status of the msdyn\_liveworkitemevent**|
 |DisplayName|**Status Reason**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -589,7 +588,7 @@ One-To-Many Relationship: [msdyn_ocliveworkitem msdyn_ocliveworkitem_msdyn_livew
 |ReferencingAttribute|`msdyn_liveworkitemid`|
 |ReferencingEntityNavigationPropertyName|`msdyn_liveworkitemid`|
 |IsHierarchical||
-|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `NoCascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
 
 ### <a name="BKMK_owner_msdyn_liveworkitemevent"></a> owner_msdyn_liveworkitemevent
 

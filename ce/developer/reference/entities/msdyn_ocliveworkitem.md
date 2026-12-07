@@ -22,6 +22,14 @@ Messages represent operations that can be performed on the table. They may also 
 | `Assign`<br />Event: True |`PATCH` /msdyn_ocliveworkitems(*activityid*)<br />[Update](/powerapps/developer/data-platform/webapi/update-delete-entities-using-web-api#basic-update) the `ownerid` property. |<xref:Microsoft.Crm.Sdk.Messages.AssignRequest>|
 | `Associate`<br />Event: True |[Associate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Associate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-associate-method-or-associaterequest)|
 | `BulkRetain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.BulkRetain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_AddChannelToConversation`<br />Event: False |**CCaaS_AddChannelToConversation action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_CancelConsult`<br />Event: False |**CCaaS_CancelConsult action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_GuidedAgentGroupTransferConsult`<br />Event: False |**CCaaS_GuidedAgentGroupTransferConsult function** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_InitiateAgentGroupAssignment`<br />Event: False |**CCaaS_InitiateAgentGroupAssignment action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_InitiateAgentGroupConsult`<br />Event: False |**CCaaS_InitiateAgentGroupConsult action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_InitiateAgentGroupTransfer`<br />Event: False |**CCaaS_InitiateAgentGroupTransfer action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_InitiateQueueConsult`<br />Event: False |**CCaaS_InitiateQueueConsult action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
+| `CCaaS_InitiateReroute`<br />Event: False |**CCaaS_InitiateReroute action** |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Create`<br />Event: True |`POST` /msdyn_ocliveworkitems<br />See [Create](/powerapps/developer/data-platform/webapi/create-entity-web-api) |[Create records](/power-apps/developer/data-platform/org-service/entity-operations-create#basic-create)|
 | `CreateMultiple`<br />Event: True |<xref:Microsoft.Dynamics.CRM.CreateMultiple?displayProperty=nameWithType /> |<xref:Microsoft.Xrm.Sdk.Messages.CreateMultipleRequest>|
 | `Delete`<br />Event: True |`DELETE` /msdyn_ocliveworkitems(*activityid*)<br />See [Delete](/powerapps/developer/data-platform/webapi/update-delete-entities-using-web-api#basic-delete) |[Delete records](/power-apps/developer/data-platform/org-service/entity-operations-update-delete#basic-delete)|
@@ -30,7 +38,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_ocliveworkitems(*activityid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_ocliveworkitems<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -75,6 +82,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [BCC](#BKMK_BCC)
 - [CC](#BKMK_CC)
 - [Community](#BKMK_Community)
+- [conversationprofileid](#BKMK_conversationprofileid)
 - [Customers](#BKMK_Customers)
 - [DeliveryPriorityCode](#BKMK_DeliveryPriorityCode)
 - [Description](#BKMK_Description)
@@ -109,8 +117,10 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_conversationfirstwaittimeinseconds](#BKMK_msdyn_conversationfirstwaittimeinseconds)
 - [msdyn_conversationhandletimeinseconds](#BKMK_msdyn_conversationhandletimeinseconds)
 - [msdyn_conversationholdtimeinseconds](#BKMK_msdyn_conversationholdtimeinseconds)
+- [msdyn_conversationsubtype](#BKMK_msdyn_conversationsubtype)
 - [msdyn_ConversationSummaryField](#BKMK_msdyn_ConversationSummaryField)
 - [msdyn_conversationtalktimeinseconds](#BKMK_msdyn_conversationtalktimeinseconds)
+- [msdyn_conversationtype](#BKMK_msdyn_conversationtype)
 - [msdyn_conversationwrapuptimeinseconds](#BKMK_msdyn_conversationwrapuptimeinseconds)
 - [msdyn_copilotengaged](#BKMK_msdyn_copilotengaged)
 - [msdyn_createdon](#BKMK_msdyn_createdon)
@@ -120,7 +130,10 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_customerlocale](#BKMK_msdyn_customerlocale)
 - [msdyn_customersentimentlabel](#BKMK_msdyn_customersentimentlabel)
 - [msdyn_dailytopicid](#BKMK_msdyn_dailytopicid)
+- [msdyn_directcallbackstatus](#BKMK_msdyn_directcallbackstatus)
+- [msdyn_dispositioncodecontroldata](#BKMK_msdyn_dispositioncodecontroldata)
 - [msdyn_effortpredictionresult](#BKMK_msdyn_effortpredictionresult)
+- [msdyn_engagementprofileid](#BKMK_msdyn_engagementprofileid)
 - [msdyn_escalationcount](#BKMK_msdyn_escalationcount)
 - [msdyn_externalcontext](#BKMK_msdyn_externalcontext)
 - [msdyn_firstresponsetimeinmsadjforoh](#BKMK_msdyn_firstresponsetimeinmsadjforoh)
@@ -134,12 +147,15 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msdyn_isoutbound](#BKMK_msdyn_isoutbound)
 - [msdyn_IssueId](#BKMK_msdyn_IssueId)
 - [msdyn_languageid](#BKMK_msdyn_languageid)
+- [msdyn_lastactiveownerid](#BKMK_msdyn_lastactiveownerid)
 - [msdyn_lastsessionid](#BKMK_msdyn_lastsessionid)
 - [msdyn_liveworkstreamid](#BKMK_msdyn_liveworkstreamid)
 - [msdyn_liveworkstreamnotificationdata](#BKMK_msdyn_liveworkstreamnotificationdata)
 - [msdyn_modifiedon](#BKMK_msdyn_modifiedon)
+- [msdyn_ocliveworkitemextensionid](#BKMK_msdyn_ocliveworkitemextensionid)
 - [msdyn_ocliveworkitemid](#BKMK_msdyn_ocliveworkitemid)
 - [msdyn_overflowtransfercount](#BKMK_msdyn_overflowtransfercount)
+- [msdyn_priorityscore](#BKMK_msdyn_priorityscore)
 - [msdyn_queueid](#BKMK_msdyn_queueid)
 - [msdyn_queueitemid](#BKMK_msdyn_queueitemid)
 - [msdyn_regionid](#BKMK_msdyn_regionid)
@@ -329,6 +345,19 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |15|**WhatsApp**|
 |16|**Apple Messages For Business**|
 |17|**Google's Business Messages**|
+
+### <a name="BKMK_conversationprofileid"></a> conversationprofileid
+
+|Property|Value|
+|---|---|
+|Description|**Live Work Item Associated with the Conversation Profile**|
+|DisplayName|**Conversation Profile Id**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`conversationprofileid`|
+|RequiredLevel|None|
+|Type|Lookup|
+|Targets|msdyn_conversationprofile|
 
 ### <a name="BKMK_Customers"></a> Customers
 
@@ -771,8 +800,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Active Chat Time In Seconds**|
+|Description|**Conversation active chat time in seconds**|
+|DisplayName|**Conversation Active Chat Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationactivechattimeinseconds`|
@@ -785,8 +814,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Active Wrap Up Time In Seconds**|
+|Description|**Conversation active wrap up time in seconds**|
+|DisplayName|**Conversation Active Wrap Up Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationactivewrapuptimeinseconds`|
@@ -823,7 +852,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Time in seconds conversation spend to be accepted**|
-|DisplayName|**Conversation First Wait Time In Seconds**|
+|DisplayName|**Conversation First Wait Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationfirstwaittimeinseconds`|
@@ -836,8 +865,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Handle Time In Seconds**|
+|Description|**Conversation Handle Time In Seconds**|
+|DisplayName|**Conversation Handle Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationhandletimeinseconds`|
@@ -850,8 +879,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Hold Time In Seconds**|
+|Description|**Conversation hold time in seconds**|
+|DisplayName|**Conversation Hold Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationholdtimeinseconds`|
@@ -859,6 +888,27 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Type|Integer|
 |MaxValue|2147483647|
 |MinValue|0|
+
+### <a name="BKMK_msdyn_conversationsubtype"></a> msdyn_conversationsubtype
+
+|Property|Value|
+|---|---|
+|Description|**Conversation subtype indicating the direct callback flow version**|
+|DisplayName|**Conversation Subtype**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_conversationsubtype`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|-1|
+|GlobalChoiceName|`msdyn_ocliveworkitem_msdyn_conversationsubtype`|
+
+#### msdyn_conversationsubtype Choices/Options
+
+|Value|Label|
+|---|---|
+|0|**DirectCallBackV1**|
+|1|**DirectCallBackV2**|
 
 ### <a name="BKMK_msdyn_ConversationSummaryField"></a> msdyn_ConversationSummaryField
 
@@ -881,8 +931,8 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Talk Time In Seconds**|
+|Description|**Conversation talk time in seconds**|
+|DisplayName|**Conversation Talk Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationtalktimeinseconds`|
@@ -891,12 +941,36 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |MaxValue|2147483647|
 |MinValue|0|
 
+### <a name="BKMK_msdyn_conversationtype"></a> msdyn_conversationtype
+
+|Property|Value|
+|---|---|
+|Description|**Conversation type to indicate if liveworkitem is inbound or outbound**|
+|DisplayName|**Conversation type**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_conversationtype`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|-1|
+|GlobalChoiceName|`msdyn_ocliveworkitem_msdyn_conversationtype`|
+
+#### msdyn_conversationtype Choices/Options
+
+|Value|Label|
+|---|---|
+|0|**Inbound**|
+|1|**Inbound\_DID**|
+|2|**Inbound\_Callback**|
+|3|**Outbound\_AgentInitiated**|
+|4|**Outbound\_PESInitiated**|
+
 ### <a name="BKMK_msdyn_conversationwrapuptimeinseconds"></a> msdyn_conversationwrapuptimeinseconds
 
 |Property|Value|
 |---|---|
-|Description||
-|DisplayName|**Conversation Wrap Up Time In Seconds**|
+|Description|**Conversation Wrap Up Time In Seconds**|
+|DisplayName|**Conversation Wrap Up Time**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_conversationwrapuptimeinseconds`|
@@ -1033,6 +1107,44 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Type|Lookup|
 |Targets|msdyn_ocsentimentdailytopic|
 
+### <a name="BKMK_msdyn_directcallbackstatus"></a> msdyn_directcallbackstatus
+
+|Property|Value|
+|---|---|
+|Description|**Status of direct callback dispatch for the live work item**|
+|DisplayName|**Direct Callback Status**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_directcallbackstatus`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|-1|
+|GlobalChoiceName|`msdyn_ocliveworkitem_msdyn_directcallbackstatus`|
+
+#### msdyn_directcallbackstatus Choices/Options
+
+|Value|Label|
+|---|---|
+|0|**Awaiting\_Dispatch**|
+|1|**Dispatched**|
+
+### <a name="BKMK_msdyn_dispositioncodecontroldata"></a> msdyn_dispositioncodecontroldata
+
+|Property|Value|
+|---|---|
+|Description||
+|DisplayName|**Disposition Code Control Field**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_dispositioncodecontroldata`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|100|
+
 ### <a name="BKMK_msdyn_effortpredictionresult"></a> msdyn_effortpredictionresult
 
 |Property|Value|
@@ -1045,6 +1157,19 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|None|
 |Type|Lookup|
 |Targets|msdyn_effortpredictionresult|
+
+### <a name="BKMK_msdyn_engagementprofileid"></a> msdyn_engagementprofileid
+
+|Property|Value|
+|---|---|
+|Description|**Engagement Profile (Channel Profile) associated with the Live Work Item**|
+|DisplayName|**Engagement Profile**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_engagementprofileid`|
+|RequiredLevel|None|
+|Type|Lookup|
+|Targets|msdyn_channelprofile|
 
 ### <a name="BKMK_msdyn_escalationcount"></a> msdyn_escalationcount
 
@@ -1248,6 +1373,19 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Type|Lookup|
 |Targets|msdyn_language|
 
+### <a name="BKMK_msdyn_lastactiveownerid"></a> msdyn_lastactiveownerid
+
+|Property|Value|
+|---|---|
+|Description|**Last active owner id**|
+|DisplayName|**LastActiveOwnerID**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_lastactiveownerid`|
+|RequiredLevel|None|
+|Type|Lookup|
+|Targets|systemuser|
+
 ### <a name="BKMK_msdyn_lastsessionid"></a> msdyn_lastsessionid
 
 |Property|Value|
@@ -1308,6 +1446,19 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |SourceTypeMask|0|
 
+### <a name="BKMK_msdyn_ocliveworkitemextensionid"></a> msdyn_ocliveworkitemextensionid
+
+|Property|Value|
+|---|---|
+|Description|**Conversation Extension details**|
+|DisplayName|**Conversation Extension**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_ocliveworkitemextensionid`|
+|RequiredLevel|None|
+|Type|Lookup|
+|Targets|msdyn_ocliveworkitemextension|
+
 ### <a name="BKMK_msdyn_ocliveworkitemid"></a> msdyn_ocliveworkitemid
 
 |Property|Value|
@@ -1339,11 +1490,25 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |MaxValue|2147483647|
 |MinValue|0|
 
+### <a name="BKMK_msdyn_priorityscore"></a> msdyn_priorityscore
+
+|Property|Value|
+|---|---|
+|Description|**Priority score for the conversation**|
+|DisplayName|**Priority Score**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_priorityscore`|
+|RequiredLevel|None|
+|Type|Integer|
+|MaxValue|2147483647|
+|MinValue|0|
+
 ### <a name="BKMK_msdyn_queueid"></a> msdyn_queueid
 
 |Property|Value|
 |---|---|
-|Description|**Unique identifier for msdyn_omnichannelqueue associated with Conversation**|
+|Description|**Unique identifier for msdyn\_omnichannelqueue associated with Conversation**|
 |DisplayName|**Queue**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -1476,7 +1641,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Reason for conversation for being in the current state**|
-|DisplayName|**State Reason**|
+|DisplayName|**(Deprecated) State Reason**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msdyn_statereason`|
@@ -1523,6 +1688,9 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |192350015|**ForceClosedBySupervisor**|
 |192350016|**ClosedInDataverseDirectlyByAdmin**|
 |192350017|**AssignedBySupervisor**|
+|192350018|**InExternalConversation**|
+|192350019|**ConversationEndedByExternalTransfer**|
+|192350020|**ScheduledCallbackCreated**|
 
 ### <a name="BKMK_msdyn_statusupdatedon"></a> msdyn_statusupdatedon
 
@@ -1844,7 +2012,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |LogicalName|`regardingobjectid`|
 |RequiredLevel|None|
 |Type|Lookup|
-|Targets|account, adx_invitation, bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contact, contract, entitlement, entitlementtemplate, incident, interactionforemail, invoice, knowledgearticle, knowledgebaserecord, lead, msdyn_customerasset, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, mspp_adplacement, mspp_pollplacement, mspp_publishingstatetransitionrule, mspp_redirect, mspp_shortcut, mspp_website, opportunity, quote, salesorder, site|
+|Targets|account, adx_invitation, bookableresourcebooking, bookableresourcebookingheader, bulkoperation, campaign, campaignactivity, contact, contract, entitlement, entitlementtemplate, incident, interactionforemail, invoice, knowledgearticle, knowledgebaserecord, lead, msdyn_customerasset, msdyn_emailthread, msdyn_playbookinstance, msdyn_postalbum, msdyn_salessuggestion, msdyn_swarm, mspp_adplacement, mspp_pollplacement, mspp_publishingstatetransitionrule, mspp_redirect, mspp_shortcut, mspp_website, opportunity, quote, salesorder, site|
 
 ### <a name="BKMK_RegardingObjectTypeCode"></a> RegardingObjectTypeCode
 
@@ -2560,6 +2728,7 @@ These relationships are many-to-one. Listed by **SchemaName**.
 - [msdyn_account_msdyn_ocliveworkitem_Customer](#BKMK_msdyn_account_msdyn_ocliveworkitem_Customer)
 - [msdyn_contact_msdyn_ocliveworkitem_Customer](#BKMK_msdyn_contact_msdyn_ocliveworkitem_Customer)
 - [msdyn_customerasset_msdyn_ocliveworkitems](#BKMK_msdyn_customerasset_msdyn_ocliveworkitems)
+- [msdyn_emailthread_msdyn_ocliveworkitems](#BKMK_msdyn_emailthread_msdyn_ocliveworkitems)
 - [msdyn_incident_msdyn_ocliveworkitem](#BKMK_msdyn_incident_msdyn_ocliveworkitem)
 - [msdyn_msdyn_effortpredictionresult_msdyn_ocliveworkitem_effortpredictionresult](#BKMK_msdyn_msdyn_effortpredictionresult_msdyn_ocliveworkitem_effortpredictionresult)
 - [msdyn_msdyn_language_msdyn_ocliveworkitem_msdyn_languageid](#BKMK_msdyn_msdyn_language_msdyn_ocliveworkitem_msdyn_languageid)
@@ -2575,8 +2744,12 @@ These relationships are many-to-one. Listed by **SchemaName**.
 - [msdyn_msdyn_ocsession_msdyn_ocliveworkitem_lastsessionid](#BKMK_msdyn_msdyn_ocsession_msdyn_ocliveworkitem_lastsessionid)
 - [msdyn_msdyn_sessionparticipant_msdyn_ocliveworkitem_activesessionparticipantid](#BKMK_msdyn_msdyn_sessionparticipant_msdyn_ocliveworkitem_activesessionparticipantid)
 - [msdyn_ocliveworkitem_businessunit_owningbusinessunit](#BKMK_msdyn_ocliveworkitem_businessunit_owningbusinessunit)
+- [msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile](#BKMK_msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile)
 - [msdyn_ocliveworkitem_mailbox_sendermailboxid](#BKMK_msdyn_ocliveworkitem_mailbox_sendermailboxid)
+- [msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile](#BKMK_msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile)
 - [msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid](#BKMK_msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid)
+- [msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser](#BKMK_msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser)
+- [msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension](#BKMK_msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension)
 - [msdyn_ocliveworkitem_owner_ownerid](#BKMK_msdyn_ocliveworkitem_owner_ownerid)
 - [msdyn_ocliveworkitem_regionid_msdyn_region](#BKMK_msdyn_ocliveworkitem_regionid_msdyn_region)
 - [msdyn_ocliveworkitem_service_serviceid](#BKMK_msdyn_ocliveworkitem_service_serviceid)
@@ -2880,6 +3053,19 @@ One-To-Many Relationship: [msdyn_customerasset msdyn_customerasset_msdyn_oclivew
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
 
+### <a name="BKMK_msdyn_emailthread_msdyn_ocliveworkitems"></a> msdyn_emailthread_msdyn_ocliveworkitems
+
+One-To-Many Relationship: [msdyn_emailthread msdyn_emailthread_msdyn_ocliveworkitems](msdyn_emailthread.md#BKMK_msdyn_emailthread_msdyn_ocliveworkitems)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_emailthread`|
+|ReferencedAttribute|`msdyn_emailthreadid`|
+|ReferencingAttribute|`regardingobjectid`|
+|ReferencingEntityNavigationPropertyName|`regardingobjectid_msdyn_emailthread_msdyn_ocliveworkitem`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `NoCascade`<br />Assign: `Cascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `Cascade`<br />RollupView: `NoCascade`<br />Share: `Cascade`<br />Unshare: `Cascade`|
+
 ### <a name="BKMK_msdyn_incident_msdyn_ocliveworkitem"></a> msdyn_incident_msdyn_ocliveworkitem
 
 One-To-Many Relationship: [incident msdyn_incident_msdyn_ocliveworkitem](incident.md#BKMK_msdyn_incident_msdyn_ocliveworkitem)
@@ -3075,6 +3261,19 @@ One-To-Many Relationship: [businessunit msdyn_ocliveworkitem_businessunit_owning
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `NoCascade`<br />Delete: `NoCascade`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
 
+### <a name="BKMK_msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile"></a> msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile
+
+One-To-Many Relationship: [msdyn_conversationprofile msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile](msdyn_conversationprofile.md#BKMK_msdyn_ocliveworkitem_conversationprofileid_msdyn_conversationprofile)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_conversationprofile`|
+|ReferencedAttribute|`msdyn_conversationprofileid`|
+|ReferencingAttribute|`conversationprofileid`|
+|ReferencingEntityNavigationPropertyName|`conversationprofileid`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `RemoveLink`<br />Assign: `NoCascade`<br />Delete: `Cascade`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+
 ### <a name="BKMK_msdyn_ocliveworkitem_mailbox_sendermailboxid"></a> msdyn_ocliveworkitem_mailbox_sendermailboxid
 
 One-To-Many Relationship: [mailbox msdyn_ocliveworkitem_mailbox_sendermailboxid](mailbox.md#BKMK_msdyn_ocliveworkitem_mailbox_sendermailboxid)
@@ -3088,6 +3287,19 @@ One-To-Many Relationship: [mailbox msdyn_ocliveworkitem_mailbox_sendermailboxid]
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `NoCascade`<br />Delete: `NoCascade`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
 
+### <a name="BKMK_msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile"></a> msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile
+
+One-To-Many Relationship: [msdyn_channelprofile msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile](msdyn_channelprofile.md#BKMK_msdyn_ocliveworkitem_msdyn_engagementprofileid_msdyn_channelprofile)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_channelprofile`|
+|ReferencedAttribute|`msdyn_channelprofileid`|
+|ReferencingAttribute|`msdyn_engagementprofileid`|
+|ReferencingEntityNavigationPropertyName|`msdyn_engagementprofileid`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `RemoveLink`<br />Assign: `NoCascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+
 ### <a name="BKMK_msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid"></a> msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid
 
 One-To-Many Relationship: [msdyn_ocexternalcontext msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid](msdyn_ocexternalcontext.md#BKMK_msdyn_ocliveworkitem_msdyn_externalcontext_msdyn_ocexternalcontextid)
@@ -3100,6 +3312,32 @@ One-To-Many Relationship: [msdyn_ocexternalcontext msdyn_ocliveworkitem_msdyn_ex
 |ReferencingEntityNavigationPropertyName|`msdyn_externalcontext_msdyn_ocliveworkitem`|
 |IsHierarchical||
 |CascadeConfiguration|Archive: `NoCascade`<br />Assign: `NoCascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+
+### <a name="BKMK_msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser"></a> msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser
+
+One-To-Many Relationship: [systemuser msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser](systemuser.md#BKMK_msdyn_ocliveworkitem_msdyn_lastactiveownerid_systemuser)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`systemuser`|
+|ReferencedAttribute|`systemuserid`|
+|ReferencingAttribute|`msdyn_lastactiveownerid`|
+|ReferencingEntityNavigationPropertyName|`msdyn_lastactiveownerid_msdyn_ocliveworkitem`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `RemoveLink`<br />Assign: `NoCascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
+
+### <a name="BKMK_msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension"></a> msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension
+
+One-To-Many Relationship: [msdyn_ocliveworkitemextension msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension](msdyn_ocliveworkitemextension.md#BKMK_msdyn_ocliveworkitem_ocliveworkitemextensionid_msdyn_ocliveworkitemextension)
+
+|Property|Value|
+|---|---|
+|ReferencedEntity|`msdyn_ocliveworkitemextension`|
+|ReferencedAttribute|`msdyn_ocliveworkitemextensionid`|
+|ReferencingAttribute|`msdyn_ocliveworkitemextensionid`|
+|ReferencingEntityNavigationPropertyName|`msdyn_ocliveworkitemextensionid_msdyn_ocliveworkitem`|
+|IsHierarchical||
+|CascadeConfiguration|Archive: `RemoveLink`<br />Assign: `NoCascade`<br />Delete: `RemoveLink`<br />Merge: `NoCascade`<br />Reparent: `NoCascade`<br />RollupView: `NoCascade`<br />Share: `NoCascade`<br />Unshare: `NoCascade`|
 
 ### <a name="BKMK_msdyn_ocliveworkitem_owner_ownerid"></a> msdyn_ocliveworkitem_owner_ownerid
 
@@ -3484,6 +3722,12 @@ One-To-Many Relationship: [site site_msdyn_ocliveworkitems](site.md#BKMK_site_ms
 These relationships are one-to-many. Listed by **SchemaName**.
 
 - [CampaignResponse_msdyn_ocliveworkitems](#BKMK_CampaignResponse_msdyn_ocliveworkitems)
+- [msdyn_AgentNudge_msdyn_ocliveworkitem](#BKMK_msdyn_AgentNudge_msdyn_ocliveworkitem)
+- [msdyn_conversationdispositioncodemap_ocliveworkitem](#BKMK_msdyn_conversationdispositioncodemap_ocliveworkitem)
+- [msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem](#BKMK_msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem)
+- [msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem](#BKMK_msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem)
+- [msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem](#BKMK_msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem)
+- [msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId](#BKMK_msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId)
 - [msdyn_msdyn_ocliveworkitem_msdyn_cdsentityengagementctx_liveworkitemid](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_cdsentityengagementctx_liveworkitemid)
 - [msdyn_msdyn_ocliveworkitem_msdyn_conversationinsight_ConversationId](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_conversationinsight_ConversationId)
 - [msdyn_msdyn_ocliveworkitem_msdyn_conversationsummaryinteraction_conversationid](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_conversationsummaryinteraction_conversationid)
@@ -3498,6 +3742,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_msdyn_ocliveworkitem_msdyn_ocrecording_liveworkitemid_recordingtarget](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_ocrecording_liveworkitemid_recordingtarget)
 - [msdyn_msdyn_ocliveworkitem_msdyn_ocrequest_LiveWorkItemId](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_ocrequest_LiveWorkItemId)
 - [msdyn_msdyn_ocliveworkitem_msdyn_ocsession_liveworkstreamid](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_ocsession_liveworkstreamid)
+- [msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid)
 - [msdyn_msdyn_ocliveworkitem_msdyn_salesocmessage_conversationid](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_salesocmessage_conversationid)
 - [msdyn_msdyn_ocliveworkitem_msdyn_suggestioninteraction_msdyn_suggestionfor](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_suggestioninteraction_msdyn_suggestionfor)
 - [msdyn_msdyn_ocliveworkitem_msdyn_suggestionrequestpayload](#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_suggestionrequestpayload)
@@ -3519,11 +3764,16 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msdyn_ocliveworkitem_msdyn_conversationmessageblock_msdyn_ocliveworkitemid](#BKMK_msdyn_ocliveworkitem_msdyn_conversationmessageblock_msdyn_ocliveworkitemid)
 - [msdyn_ocliveworkitem_msdyn_liveworkitemevent_liveworkitemid](#BKMK_msdyn_ocliveworkitem_msdyn_liveworkitemevent_liveworkitemid)
 - [msdyn_ocliveworkitem_msdyn_ocliveworkitemcapacityprofile](#BKMK_msdyn_ocliveworkitem_msdyn_ocliveworkitemcapacityprofile)
+- [msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid](#BKMK_msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid)
 - [msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses](#BKMK_msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses)
 - [msdyn_ocliveworkitem_ProcessSession](#BKMK_msdyn_ocliveworkitem_ProcessSession)
 - [msdyn_ocliveworkitem_QueueItems](#BKMK_msdyn_ocliveworkitem_QueueItems)
 - [msdyn_ocliveworkitem_SyncErrors](#BKMK_msdyn_ocliveworkitem_SyncErrors)
+- [msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem](#BKMK_msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem)
+- [msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem](#BKMK_msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem)
 - [msdyn_readtracker_poly_msdyn_ocliveworkitem](#BKMK_msdyn_readtracker_poly_msdyn_ocliveworkitem)
+- [msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem](#BKMK_msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem)
+- [msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem](#BKMK_msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem)
 
 ### <a name="BKMK_CampaignResponse_msdyn_ocliveworkitems"></a> CampaignResponse_msdyn_ocliveworkitems
 
@@ -3536,6 +3786,78 @@ Many-To-One Relationship: [campaignresponse CampaignResponse_msdyn_ocliveworkite
 |ReferencedEntityNavigationPropertyName|`CampaignResponse_msdyn_ocliveworkitems`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_AgentNudge_msdyn_ocliveworkitem"></a> msdyn_AgentNudge_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_agentnudge msdyn_AgentNudge_msdyn_ocliveworkitem](msdyn_agentnudge.md#BKMK_msdyn_AgentNudge_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_agentnudge`|
+|ReferencingAttribute|`msdyn_ocliveworkitem`|
+|ReferencedEntityNavigationPropertyName|`msdyn_AgentNudge_msdyn_ocliveworkitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_conversationdispositioncodemap_ocliveworkitem"></a> msdyn_conversationdispositioncodemap_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_conversationdispositioncodemap msdyn_conversationdispositioncodemap_ocliveworkitem](msdyn_conversationdispositioncodemap.md#BKMK_msdyn_conversationdispositioncodemap_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_conversationdispositioncodemap`|
+|ReferencingAttribute|`msdyn_ocliveworkitemid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_conversationdispositioncodemap_ocliveworkitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem"></a> msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_conversationstep msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem](msdyn_conversationstep.md#BKMK_msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_conversationstep`|
+|ReferencingAttribute|`msdyn_conversationid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_ConversationStep_ConversationId_msdyn_ocliveworkitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem"></a> msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_evaluationplanontriggerbacklog msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem](msdyn_evaluationplanontriggerbacklog.md#BKMK_msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_evaluationplanontriggerbacklog`|
+|ReferencingAttribute|`msdyn_objectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_evaluationplanontriggerbacklog_ObjectId_msdyn_ocliveworkitem`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem"></a> msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_intentcontexthistory msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem](msdyn_intentcontexthistory.md#BKMK_msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_intentcontexthistory`|
+|ReferencingAttribute|`msdyn_relatedrecordid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_intentcontexthistory_poly_msdyn_ocliveworkitem`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId"></a> msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId
+
+Many-To-One Relationship: [msdyn_evaluation msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId](msdyn_evaluation.md#BKMK_msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_evaluation`|
+|ReferencingAttribute|`msdyn_regardingobjectid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_msdyn_evaluation_msdyn_ocliveworkitem_msdyn_RegardingObjectId`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msdyn_msdyn_ocliveworkitem_msdyn_cdsentityengagementctx_liveworkitemid"></a> msdyn_msdyn_ocliveworkitem_msdyn_cdsentityengagementctx_liveworkitemid
 
@@ -3702,6 +4024,18 @@ Many-To-One Relationship: [msdyn_ocsession msdyn_msdyn_ocliveworkitem_msdyn_ocse
 |ReferencingEntity|`msdyn_ocsession`|
 |ReferencingAttribute|`msdyn_liveworkitemid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_msdyn_ocliveworkitem_msdyn_ocsession_liveworkstreamid`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid"></a> msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid
+
+Many-To-One Relationship: [msdyn_productmap msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid](msdyn_productmap.md#BKMK_msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_productmap`|
+|ReferencingAttribute|`msdyn_recordid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_msdyn_ocliveworkitem_msdyn_productmap_msdyn_recordid`|
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
@@ -3957,6 +4291,18 @@ Many-To-One Relationship: [msdyn_ocliveworkitemcapacityprofile msdyn_ocliveworki
 |IsCustomizable|`False`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid"></a> msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid
+
+Many-To-One Relationship: [msdyn_queueextension msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid](msdyn_queueextension.md#BKMK_msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_queueextension`|
+|ReferencingAttribute|`msdyn_conversationid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_ocliveworkitem_msdyn_queueextension_msdyn_conversationid`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses"></a> msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses
 
 Many-To-One Relationship: [principalobjectattributeaccess msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses](principalobjectattributeaccess.md#BKMK_msdyn_ocliveworkitem_PrincipalObjectAttributeAccesses)
@@ -4005,6 +4351,30 @@ Many-To-One Relationship: [syncerror msdyn_ocliveworkitem_SyncErrors](syncerror.
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem"></a> msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_ocliveworkitemcontextitemelastic msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem](msdyn_ocliveworkitemcontextitemelastic.md#BKMK_msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocliveworkitemcontextitemelastic`|
+|ReferencingAttribute|`msdyn_ocliveworkitemid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_ocliveworkitemcontextitemelastic_msdyn_ocliveworkitemid_msdyn_ocliveworkitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem"></a> msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_ocliveworkitemmatchingcriteria msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem](msdyn_ocliveworkitemmatchingcriteria.md#BKMK_msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_ocliveworkitemmatchingcriteria`|
+|ReferencingAttribute|`msdyn_ocliveworkitemid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_ocliveworkitemmatchingcriteria_ocliveworkitemid_msdyn_ocliveworkitem`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 ### <a name="BKMK_msdyn_readtracker_poly_msdyn_ocliveworkitem"></a> msdyn_readtracker_poly_msdyn_ocliveworkitem
 
 Many-To-One Relationship: [msdyn_readtracker msdyn_readtracker_poly_msdyn_ocliveworkitem](msdyn_readtracker.md#BKMK_msdyn_readtracker_poly_msdyn_ocliveworkitem)
@@ -4015,6 +4385,30 @@ Many-To-One Relationship: [msdyn_readtracker msdyn_readtracker_poly_msdyn_oclive
 |ReferencingAttribute|`msdyn_regardingobjectid`|
 |ReferencedEntityNavigationPropertyName|`msdyn_readtracker_poly_msdyn_ocliveworkitem`|
 |IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem"></a> msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_screenrecordinglink msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem](msdyn_screenrecordinglink.md#BKMK_msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_screenrecordinglink`|
+|ReferencingAttribute|`msdyn_relatedobject`|
+|ReferencedEntityNavigationPropertyName|`msdyn_screenrecordinglink_RelatedObject_msdyn_ocliveworkitem`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem"></a> msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem
+
+Many-To-One Relationship: [msdyn_sessionextension msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem](msdyn_sessionextension.md#BKMK_msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msdyn_sessionextension`|
+|ReferencingAttribute|`msdyn_ocliveworkitemid`|
+|ReferencedEntityNavigationPropertyName|`msdyn_sessionextension_ocliveworkitemid_msdyn_ocliveworkitem`|
+|IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 

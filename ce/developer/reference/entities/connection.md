@@ -64,26 +64,31 @@ Changes from [Record1ObjectTypeCode (Microsoft Dataverse)](/power-apps/developer
 |9700|**Entitlement**|
 |9701|**Entitlement Channel**|
 |9703|**Entitlement Template Channel**|
-|10406|**Customer Asset**|
-|10428|**IoT Alert**|
-|10429|**IoT Device**|
-|10430|**IoT Device Category**|
-|10431|**IoT Device Command**|
-|10435|**IoT Device Registration History**|
-|10623|**Profile Album**|
-|10628|**Customer Voice alert**|
-|10638|**Customer Voice survey invite**|
-|10640|**Customer Voice survey response**|
-|10714|**Ongoing conversation (Deprecated)**|
-|10726|**Conversation**|
-|10743|**Session**|
-|10853|**Sequence**|
-|10855|**Sequence Target**|
-|10867|**Assignment Rule**|
-|10870|**Assignment Map**|
-|10877|**Insight**|
-|10886|**Suggestion Principal Object Access**|
-|10931|**Copilot Transcript**|
+|10441|**Invitation**|
+|10442|**Invite Redemption**|
+|10461|**Publishing State Transition Rule**|
+|10463|**Shortcut**|
+|10475|**Website**|
+|10522|**Customer Asset**|
+|10544|**IoT Alert**|
+|10545|**IoT Device**|
+|10546|**IoT Device Category**|
+|10547|**IoT Device Command**|
+|10551|**IoT Device Registration History**|
+|10753|**Profile Album**|
+|10758|**Customer Voice alert**|
+|10773|**Customer Voice survey invite**|
+|10776|**Customer Voice survey response**|
+|10871|**Ongoing conversation (Deprecated)**|
+|10883|**Conversation**|
+|10900|**Session**|
+|11061|**Sequence**|
+|11063|**Sequence Target**|
+|11075|**Assignment Rule**|
+|11078|**Assignment Map**|
+|11085|**Insight**|
+|11094|**Suggestion Principal Object Access**|
+|11252|**Copilot Transcript**|
 
 ### <a name="BKMK_Record2Id"></a> Record2Id
 
@@ -123,26 +128,31 @@ Changes from [Record2ObjectTypeCode (Microsoft Dataverse)](/power-apps/developer
 |9700|**Entitlement**|
 |9701|**Entitlement Channel**|
 |9703|**Entitlement Template Channel**|
-|10406|**Customer Asset**|
-|10428|**IoT Alert**|
-|10429|**IoT Device**|
-|10430|**IoT Device Category**|
-|10431|**IoT Device Command**|
-|10435|**IoT Device Registration History**|
-|10623|**Profile Album**|
-|10628|**Customer Voice alert**|
-|10638|**Customer Voice survey invite**|
-|10640|**Customer Voice survey response**|
-|10714|**Ongoing conversation (Deprecated)**|
-|10726|**Conversation**|
-|10743|**Session**|
-|10853|**Sequence**|
-|10855|**Sequence Target**|
-|10867|**Assignment Rule**|
-|10870|**Assignment Map**|
-|10877|**Insight**|
-|10886|**Suggestion Principal Object Access**|
-|10931|**Copilot Transcript**|
+|10441|**Invitation**|
+|10442|**Invite Redemption**|
+|10461|**Publishing State Transition Rule**|
+|10463|**Shortcut**|
+|10475|**Website**|
+|10522|**Customer Asset**|
+|10544|**IoT Alert**|
+|10545|**IoT Device**|
+|10546|**IoT Device Category**|
+|10547|**IoT Device Command**|
+|10551|**IoT Device Registration History**|
+|10753|**Profile Album**|
+|10758|**Customer Voice alert**|
+|10773|**Customer Voice survey invite**|
+|10776|**Customer Voice survey response**|
+|10871|**Ongoing conversation (Deprecated)**|
+|10883|**Conversation**|
+|10900|**Session**|
+|11061|**Sequence**|
+|11063|**Sequence Target**|
+|11075|**Assignment Rule**|
+|11078|**Assignment Map**|
+|11085|**Insight**|
+|11094|**Suggestion Principal Object Access**|
+|11252|**Copilot Transcript**|
 
 ## Many-to-One relationships
 

@@ -1,17 +1,21 @@
 ---
 title: Troubleshoot issues with Solution Health Hub
 description: Learn how to troubleshoot Dynamics 365 Field Service issues with the Solution Health Hub.
-ms.date: 08/27/2024
+ms.date: 08/21/2026
 ms.topic: how-to
-ms.reviewer: mhart
+ms.reviewer: puneetsingh
 author: jshotts
 ms.author: jasonshotts
-ms.custom: bap-template
+ms.custom: 
+    - bap-template
+    - ai-gen-docs-bap
+    - ai-seo-date: 08/21/2026
+ai-usage: ai-assisted
 ---
 
 # Troubleshoot issues with Solution Health Hub
 
-Solution Health Hub allows you to get a better picture of the state of your environment and detect issues with your Dynamics 365 environment. The Solution Health Hub runs rules within an instance to validate the environment's configuration, which might change over time through natural system operations. Some of the rules are specific to Dynamics 365 Field Service and you can run the rules on demand when you encounter an issue. Some rules automatically trigger when Field Service is installed or updated. Regularly run the Field Service ruleset to monitor the health of your environment.
+Solution Health Hub helps you understand the state of your environment and detect issues in your Dynamics 365 environment. It runs rules within an instance to validate the environment's configuration, which can change over time through natural system operations. Some rules are specific to Dynamics 365 Field Service, and you can run these rules on demand when you encounter an issue. Other rules automatically trigger when Field Service is installed or updated. Run the Field Service ruleset regularly to monitor your environment's health.  
 
 Here are a few common issues the Solution Health Hub detects:
 
@@ -19,7 +23,7 @@ Here are a few common issues the Solution Health Hub detects:
 - If processes that cause an upgrade to fail are assigned to disabled users.
 - If customized web resources lead to runtime issues.
 
-In addition to running Solution Health Hub, check out [best practices for customizing Dynamics 365 Field Service](field-service-customization-best-practices.md) and [running Solution Checker to improve scripts, plugins, HTML, and workflows](/powerapps/maker/data-platform/use-powerapps-checker)
+In addition to running Solution Health Hub, check out [best practices for customizing Dynamics 365 Field Service](/dynamics365/guidance/resources/field-service-customize-best-practices) and [running Solution Checker to improve scripts, plugins, HTML, and workflows](/powerapps/maker/data-platform/use-powerapps-checker)
 
 ## Prerequisites
 
@@ -34,8 +38,9 @@ To run an analysis job for Field Service:
 
    :::image type="content" source="media/troubleshoot-solution-health-nav.png" alt-text="Screenshot of the Solution Health Hub in the navigation.":::
 
-1. Select **Analysis Jobs** and create a new analysis job.
-1. When the dialog box opens, select **Field Service**.
+1. Select **Analysis Jobs**.
+1. Select **New** to create a new analysis job.
+1. In the Create Analysis Job dialog box, select **Field Service** for the **Rule Set** field.
 1. Select **OK** and the analysis job starts.
 
 ## View health check results
@@ -139,11 +144,11 @@ Severity: High
 
 ### What it checks
 
-For all work order forms, this rule checks whether the number of subgrid controls or lookup controls exceed the limit, which might affect performance. The limit is 4 subgrids or 20 lookups. This rule triggers a notification to system administrators stating which forms have too many subgrid controls or lookup controls.
+This rule checks if the number of subgrid controls or lookup controls on work order forms exceeds the limit, which might affect performance. The limit is 4 subgrids or 20 lookups. It notifies system administrators about forms with too many subgrid controls or lookup controls.
 
-A [subgrid control](/powerapps/developer/model-driven-apps/clientapi/reference/grids) is a table in the form that lists records of another table. For example, the work order product subgrid control on the work order form that is included in Field Service out of the box.
+A [subgrid control](/powerapps/developer/model-driven-apps/clientapi/reference/grids) is a table in the form that lists records from another table. For example, the work order product subgrid control on the work order form is included in Field Service by default.
 
-A lookup control is a field on the form that searches the records of another table and allows you to select one or more records to populate the field.
+A lookup control is a field on the form that searches records from another table and lets you select one or more records to populate the field.
 
 ### Why it fails
 
@@ -154,6 +159,25 @@ This rule fails if the default tab (the first tab) of any work order form has mo
 Reduce the number of lookup fields and subgrid controls on the default tab. Either move them to other tabs on the form or hide them from the form if not needed.
 
 Check out more ways to [Improve form load time](/dynamics365/customerengagement/on-premises/customize/optimize-form-performance?view=op-9-1&preserve-view=true).
+
+## Booking custom control usage
+
+Severity: High
+
+### What it checks
+
+This rule checks whether the Bookable Resource Booking table's forms and views use custom controls that aren't supported, such as a read-only grid control configured for a phone or tablet form factor. Unsupported controls can cause issues in the schedule board and booking experiences.
+
+### Why it fails
+
+This rule fails if the Bookable Resource Booking table uses an unsupported custom control, or if a read-only grid control is configured on a non-web form factor.
+
+### How to fix
+
+1. In [Power Apps](https://make.powerapps.com), sign in and select your environment.
+1. Select **Tables** > **All** and search for Bookable Resource Booking.
+1. Review the forms and views for the table, and remove or replace the unsupported custom controls identified in the analysis result.
+1. Save and publish your changes.
 
 ## Check if the required level of fields is modified
 
@@ -361,22 +385,6 @@ This rule fails if the Field Service booking setup metadata record doesn't exist
 
 Contact support.
 
-## Field Service Settings
-
-Severity: High
-
-### What it checks
-
-This rule validates that the Field Service settings record exists correctly in the system.
-
-### Why it fails
-
-This rule fails if the Field Service settings record doesn't exist or isn't configured properly.
-
-### How to fix
-
-The system recreates this record if it doesn't exist during normal usage of Field Service. If the record isn't automatically regenerated, contact support.
-
 ## Forms missing execution context
 
 Severity: High
@@ -403,7 +411,7 @@ This rule fails because Field Service code expects the execution context paramet
 
 ## Incomplete Field Service upgrade
 
-Severity: Low
+Severity: Critical
 
 ### What it checks
 
@@ -417,22 +425,6 @@ This rule fails if a Field Service upgrade was started but not successfully comp
 
 Restart the Field Service upgrade. Once the upgrade succeeds, this rule repeats a pass. If the upgrade fails again, contact support.
 
-## Latitude and Longitude values on account record
-
-Severity: Low
-
-### What it checks
-
-This rule checks if any latitude or longitude values are on an account record.
-
-### Why it fails
-
-This rule fails if latitude, longitude, or both aren't present on an account record.  
-
-### How to fix
-
-Check if the address on the account form is provided. If so, then geocode the account by selecting the geocode button on the command bar of the account form.
-
 ## Privilege check for Agreement Booking Setup owners
 
 Severity: High
@@ -445,7 +437,7 @@ This rule checks if agreement booking setup record owners have the required priv
 
 This rule fails if agreement booking setup owners don’t have the following privilege:
 
-`1.prvCreatemsdyn_workorder`
+`prvCreatemsdyn_workorder`
 
 ### How to fix
 
@@ -463,7 +455,7 @@ This rule checks if agreement invoice setup record owners have the required priv
 
 This rule fails if agreement invoice setup owners don’t have the following privilege:
 
-`1.prvCreateInvoice`
+`prvCreateInvoice`
 
 ### How to fix
 
@@ -581,6 +573,25 @@ This rule fails if a frontline worker has access to the Field Service mobile app
 
 Add the **Field Service-Resource** security role and the **Field Service-Resource** field security profile to the user. Learn more: [Set up frontline workers](/dynamics365/field-service/frontline-worker-set-up).
 
+## Work order product line status default value
+
+Severity: Medium
+
+### What it checks
+
+This rule checks whether the default value of the **Line Status** field on the Work Order Product form is configured correctly while active work order products exist in the system. An incorrect default can cause new work order products to be created with the wrong line status.
+
+### Why it fails
+
+This rule fails if the default value of the Work Order Product **Line Status** field is set to a value other than the expected default while active work order products exist.
+
+### How to fix
+
+1. In [Power Apps](https://make.powerapps.com), sign in and select your environment.
+1. Select **Tables** > **All** and search for Work Order Product.
+1. Under **Data experiences**, select **Forms**, and open the main form.
+1. Select the **Line Status** field and set its default value back to the expected value, then save and publish.
+
 ## Waiting workflow instances owned by disabled users
 
 Severity: High
@@ -592,6 +603,9 @@ This rule checks if any waiting workflow instances are assigned to users that ar
 ### Why it fails
 
 This rule fails if a suspended workflow is assigned to a disabled user account in the suspended state with the reason 'Waiting'.
+
+> [!NOTE]
+> This rule evaluates waiting workflow instances from the last year.
 
 ### How to fix
 

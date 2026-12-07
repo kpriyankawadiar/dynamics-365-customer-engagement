@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_sequencetargetsteps(*msdyn_sequencetargetstepid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_sequencetargetsteps<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -167,7 +166,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Shows which msdyn_sequencestep_type this was before it was converted to current step type**|
+|Description|**Shows which msdyn\_sequencestep\_type this was before it was converted to current step type**|
 |DisplayName|**Converted To Manual From**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -188,6 +187,13 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |5|**LinkedIn action**|
 |6|**Automated text message**|
 |7|**Automated Experimentation**|
+|8|**EmailValidation**|
+|9|**Research**|
+|10|**Outreach**|
+|11|**Engage**|
+|12|**Competitor**|
+|13|**Stakeholder**|
+|14|**Handover**|
 |4202|**Email**|
 |4210|**Phone call**|
 |4212|**Task**|
@@ -431,6 +437,13 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |5|**LinkedIn action**|
 |6|**Automated text message**|
 |7|**Automated Experimentation**|
+|8|**EmailValidation**|
+|9|**Research**|
+|10|**Outreach**|
+|11|**Engage**|
+|12|**Competitor**|
+|13|**Stakeholder**|
+|14|**Handover**|
 |4202|**Email**|
 |4210|**Phone call**|
 |4212|**Task**|

@@ -27,7 +27,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `Disassociate`<br />Event: True |[Disassociate records](/power-apps/developer/data-platform/webapi/associate-disassociate-entities-using-web-api) |[Disassociate records](/power-apps/developer/data-platform/org-service/entity-operations-associate-disassociate#use-the-disassociate-method-or-disassociaterequest)|
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_recurringsalesactionsv2(*msdyn_recurringsalesactionv2id*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_recurringsalesactionsv2<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -166,8 +165,17 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |19|**Similar opportunities**|
 |20|**Stalled opportunities**|
 |21|**Opportunities to focus**|
-|22|**Check Azure Storage for Sales Skill Usage Data**|
-|23|**Sync sales skill usage data from azure storage to CDS**|
+|22|**Check Azure Storage for copilot usage data**|
+|23|**Sync copilot usage data from Azure Storage to MDL**|
+|24|**Clean up expired Email NBA records**|
+|25|**Refresh PBI report through PBIE service**|
+|26|**Who Knows Whom**|
+|27|**Schedule ODOS deprecation**|
+|28|**Clean up expired activity mapping records**|
+|29|**Process TSA records**|
+|30|**AutoUpdate DataEnrichment Agent Suggestions**|
+|31|**Trigger RecommendedActionsAgent Orchestrator**|
+|32|**Auto Enable Catalyst Sales Chat**|
 
 ### <a name="BKMK_msdyn_IsRecurrencePatternSchedule"></a> msdyn_IsRecurrencePatternSchedule
 

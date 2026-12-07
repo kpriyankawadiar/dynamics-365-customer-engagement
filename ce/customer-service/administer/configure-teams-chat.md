@@ -1,10 +1,10 @@
 ---
-title: Configure Microsoft Teams chats in Customer Service
-description: Learn how to configure Microsoft Teams chat functionality in Dynamics 365 Customer Service.
-ms.date: 01/21/2025
+title: Configure Microsoft Teams chats
+description: Learn how to configure Microsoft Teams chat functionality for customer service representatives in Dynamics 365 Contact Center.
+ms.date: 07/31/2026
 author: lalexms
 ms.author: laalexan
-ms.topic: article
+ms.topic: how-to
 ms.reviewer: laalexan
 search.audienceType: 
   - admin
@@ -16,16 +16,16 @@ search.audienceType:
 
 [!INCLUDE[cc-feature-availability](../../includes/cc-feature-availability.md)]
 
-You can configure the ability for customer service representatives (service representatives or representatives) to chat in Microsoft Teams from within Customer Service Hub, Customer Service workspace, Contact Center workspace, and your custom apps. Teams chat is also available in other customer engagement apps such as Dynamics 365 Field Service and Dynamics 365 Sales.
+You can configure Microsoft Teams chat for customer service representatives (service representatives or representatives) in Copilot Service workspace, Customer Service Hub, and your custom apps. Teams chat is also available in other customer engagement apps such as Dynamics 365 Field Service and Dynamics 365 Sales.
 
 > [!NOTE]
-> Teams chat is already enabled for Customer Service workspace, Contact Center workspace, and Customer Service Hub, and you can select other apps that you want to enable it for. 
+> Teams chat is already enabled for Copilot Service workspace and Customer Service Hub, and you can select other apps that you want to enable it for. 
 
 When the feature is enabled for an app, representatives who work on customer records can start a new chat or connect an existing chat to a record. They can collaborate efficiently without switching context or leaving the application. Connecting the associated chats to a record can help representatives maintain all the chats related to the record in one place. You can also configure an optional introduction note that representatives can use to provide further context when collaborating in Teams.
 
 ## Enable or disable Teams chat
 
-If you’re using the Customer Service workspace, Contact Center workspace, or Customer Service Hub apps, Teams chat is automatically enabled. If you want to use Teams chat in other customer engagement apps, you must manually enable it. Teams chat also requires certain permissions to access Teams data.
+If you’re using the Copilot Service workspace or Customer Service Hub apps, Teams chat is automatically enabled. If you want to use Teams chat in other customer engagement apps, you must manually enable it. Teams chat also requires certain permissions to access Teams data.
 
 ### Permissions required
 
@@ -33,8 +33,8 @@ When Teams chat is enabled, the app has the following permissions:
 
 |Permission | What the app does with the permission |
 |-------------|-----------------------|
-|Chat.ReadWrite.All |Reads user’s chats and recent messages to display in chat list. |
-|Directory.Read.All	|Reads user’s teams and channels display name. |
+|Chat.ReadWrite.All |Reads users' chats and recent messages to display in chat list. |
+|Directory.Read.All	|Reads users' teams and channels display name. |
 |Presence.Read.All	|Reads presence information of all users to be displayed on the user avatars in chat list. |
 |User.Read.All	|Reads users’ display name and licenses to validate if the suggested participants have a Teams license assigned. This permission is used by the suggested section in the chat list.|
 |User.ReadBasic.All	|Reads users’ photos. |
@@ -84,9 +84,9 @@ The following data security and privacy considerations apply for Teams chat func
 ### Access the Teams settings
 
 > [!NOTE]
-> Teams settings are enabled by default for the Customer Service workspace and Customer Service Hub apps. If you’re using either of these apps, you can skip this section. If you want to enable Teams chat for other apps, follow these steps.
+> Teams settings are enabled by default for the Copilot Service workspace and Customer Service Hub apps. If you’re using either of these apps, you can skip this section. If you want to enable Teams chat for other apps, follow these steps.
 
-1. In the site map of Customer Service admin app, in **Agent experience**, select **Collaboration**.
+1. In the site map of Copilot Service admin app, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
 
@@ -94,33 +94,33 @@ The following data security and privacy considerations apply for Teams chat func
 
 1. Select one of the following options:
    - **Turn on for all Dynamics 365 apps** – Enables Teams chat for all supported Dynamics 365 apps in your organization, including any that you add in the future.
-    - **Turn on for selected Dynamics 365 apps** – Enables Teams chat for the apps you choose. If your organization already uses Teams, the selection you made previously remains. If you didn't previously set up Teams, it's on by default for the Customer Service workspace and Customer Service Hub apps.
+    - **Turn on for selected Dynamics 365 apps** – Enables Teams chat for the apps you choose. If your organization already uses Teams, the selection you made previously remains. If you didn't previously set up Teams, it's on by default for the Copilot Service workspace and Customer Service Hub apps.
 
 1. Save the changes.<br>
-   Teams settings are now enabled for Dynamics 365 Customer Service Hub, Customer Service workspace, and your custom apps (and also Field Service and Sales customer engagement apps, if you're using them). You can open a record and verify if you’re able to view the chats and channels related to the record.
+   Teams settings are now enabled for Dynamics 365 Customer Service Hub, Copilot Service workspace, and your custom apps (and also Field Service and Sales customer engagement apps, if you're using them). You can open a record and verify if you’re able to view the chats and channels related to the record.
     
 ### Add the Teams chat settings page for specific multisession users
 
 If you're using the default profile, once you complete the steps in [Add the Teams chat settings page to the sitemap of your app](#add-the-teams-collaboration-and-chat-settings-page-to-the-sitemap-of-your-app), Teams chat is enabled.
 
-If you want Teams chat to work for specific users, you must enable the feature for your custom profile. Learn more about creating custom profiles in [Agent experience profiles](add-profile-default.md).
+If you want Teams chat to work for specific users, you must enable the feature for your custom profile. Learn more about creating custom profiles in [Experience profiles](add-profile-default.md).
 
 To enable Teams chat settings for a custom multisession user, complete the following steps:
 
-1. Create the custom profile from the default profile. Learn more in [Create and use agent experience profiles](/dynamics365/customer-service/administer/create-agent-experience-profile)
+1. Create the custom profile from the default profile. Learn more in [Create and use experience profiles](/dynamics365/customer-service/administer/create-agent-experience-profile)
 
-1. In the site map, in **Agent experience**, select **Collaboration**.
+1. In the site map, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
     
-1. Ensure that the toggle for **Turn on Microsoft Teams chats inside Dynamics 365** is set to **Yes**, and then in **Turn on for specific multisession users**, select **Manage**. The **Agent experiences profiles** page is displayed.
+1. Ensure that the toggle for **Turn on Microsoft Teams chats inside Dynamics 365** is set to **Yes**, and then in **Turn on for specific multisession users**, select **Manage**. The **Experiences profiles** page is displayed.
 
 1. Select the profile to open it.
 
 1. On the profile page, you can take the following actions:
    - **Add users**: Learn more in [Assign profiles to users](/dynamics365/app-profile-manager/app-profile-manager#assign-profiles-to-users)
-   - **Add an entity session template**: Learn more in [Manage session templates](/dynamics365/app-profile-manager/session-templates?tabs=customerserviceadmincenter)
-   - **Enable the inbox**: Learn more in [Configure the inbox for agents](configure-inbox.md)
+   - **Add an entity session template**: Learn more in [Manage session templates](session-templates.md)
+   - **Enable the inbox**: Learn more in [Configure the inbox for representatives](configure-inbox.md)
    - **Enable productivity pane features**: Learn more in [Productivity pane overview](productivity-pane.md)
    - **Set up channel providers**: Learn more in [Overview of productivity tools](/dynamics365/app-profile-manager/productivity-tools)
 
@@ -128,7 +128,7 @@ To enable Teams chat settings for a custom multisession user, complete the follo
 
 After you enable Teams chats, you can connect the chats to different record types. Standard record types, including case, account, contacts, knowledge article, and email, are available out-of-the-box, or you can add your desired record type.
 
-1. In the site map of the admin app, in **Agent experience**, select **Collaboration**.
+1. In the site map of the admin app, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
    
@@ -141,7 +141,7 @@ After you enable Teams chats, you can connect the chats to different record type
 
 To add a record type to connect chats to in Dynamics 365 records:
 
-1. In the site map, in **Agent experience**, select **Collaboration**.
+1. In the site map, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
    
@@ -158,14 +158,12 @@ For any view selected, keep in mind the following details:
  - The first five fields of any view are used as the context card details (in addition to a connection to the record).
  - If a field isn't supported, it's skipped and the display includes the first four fields that are supported. You can review from the configuration experience that the specific field isn't supported.
  
-   > [!div class="mx-imgBorder"] 
-   > ![View for supported fields and message for an unsupported field.](../media/teams-chat-unsupported-field-type.png "View for supported fields and message for unsupported field")
+:::image type="content" source="../media/teams-chat-unsupported-field-type.png" alt-text="Screenshot of configuration pane showing supported fields for a Teams chat context card and a message indicating that a selected field type isn't supported.":::
     
  - Because the data fields are static, field-level permissions aren't checked for collaborators. Therefore, if the representative has the field-level permissions to view data fields, collaborators can also review those fields.
 - If you don't select a view for the **Case record** type, the default, out-of-box **Case introduction message** view is set for representatives.
 
-   > [!div class="mx-imgBorder"] 
-   > ![Default case introduction message view.](../media/teams-chat-case-intro-message-view.png "Default case introduction message view")
+:::image type="content" source="../media/teams-chat-case-intro-message-view.png" alt-text="Screenshot of case introduction message view used to display record details when connecting a Teams chat to a case.":::
  
 - For other out-of-box standard record types, including account, contacts, knowledge article, and email, the default view is the **Quick find** view.
 
@@ -192,7 +190,7 @@ You can assign the ability to disconnect chats to record owners or users who con
 
 **To enable or disable user-specific rights to disconnect chats:**
 
-1. In the site map of the admin app, in **Agent experience**, select **Collaboration**.
+1. In the site map of the admin app, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
    
@@ -210,25 +208,23 @@ The following table details the apps and security roles where the disconnect cha
 |---------|-----------|
 |Admin    |System admin  |
 |Customer Service apps | CSR manager<br>Customer Service Representative |
-|Omnichannel for Customer Service | OC admin<br>OC supervisor<br>OC agent |
+|Dynamics 365 Contact Center | OC admin<br>OC supervisor<br>OC agent |
 
 
 **To edit disconnect chat rights to security roles:**
 
-1. In the site map of the admin app, in **Agent experience**, select **Collaboration**.
+1. In the site map of the admin app, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
 1. On the **Microsoft Teams collaboration and chat** page, scroll down to **More settings**.
 1. In **Set who can disconnect chats**, select **Edit in security roles settings**. The Power Platform admin center app is opened.
 1. In **Security roles**, select the role that you want to assign the rights to, and then select **Edit**.
 
-    > [!div class="mx-imgBorder"] 
-    > ![Select role you want to assign disconnect chat rights to.](../media/unlink-teams-chat-security-roles.png "Select the role you want to assign disconnect chat rights to")
+:::image type="content" source="../media/unlink-teams-chat-security-roles.png" alt-text="Screenshot of security roles selection interface for assigning disconnect chat rights.":::
     
 1. For the specific security role, go to **Business management** > **Miscellaneous Privileges** > **Disconnect Teams chat from Dynamics 365 record**.
 
-    > [!div class="mx-imgBorder"] 
-    > ![Disconnect Teams chat from Dynamics 365 record.](../media/unlink-teams-chat-record.png "Security role setting for disconnecting Teams chats")
+:::image type="content" source="../media/unlink-teams-chat-record.png" alt-text="Screenshot of security role setting for disconnecting Teams chats."::::
 
 
 ### How user rights work together for disconnecting chats
@@ -247,7 +243,6 @@ The following table summarizes whether a user can disconnect a connected chat ba
 |N |Y |N |N |N |N |
 |N |N |N |N |N |N |
 
-
 ## Configure the ability for users to join chats
 
 As an admin, you can enable users to view and easily join chats that are connected to records they have write access to, even if they weren't originally part of those chats. You can configure the ability for users to join connected chats at a record-type level. This functionality can help you tailor the user experience for your business processes.
@@ -262,7 +257,7 @@ The ability for users to join existing chats related to cases is especially usef
 
 **To turn on or off the join chat capability for a record type**:
 
-1. In the site map, in **Agent experience**, select **Collaboration**.
+1. In the site map, in **Support experience**, select **Collaboration**.
     
 1. In **Embedded chat using Teams**, select **Manage**.
    
@@ -301,8 +296,7 @@ Automatic event updates can’t fully render inline images in rich text fields.
 1. Next to **Embed chat using Teams**, select **Manage**.
 1. On the **Microsoft Teams collaboration and chat** page under **Connect chats to Dynamics 365 records**, select the entity for which you want to enable automatic event updates, or create a new one if needed. The record settings pane for that entity is opened on the right side of the page.
 
-   > [!div class="mx-imgBorder"] 
-   > ![View of record settings pane.](../media/auto-event-updates.png "View of record settings pane")
+:::image type="content" source="../media/auto-event-updates.png" alt-text="Screenshot of record settings pane."::::
    
 1. Set the **Receive notification on key updates** toggle to **On**.
 1. View the Suggested attributes list by placing your cursor in the field below the toggle, and then select up to five attributes for which you want to send notifications.
@@ -312,8 +306,7 @@ Automatic event updates can’t fully render inline images in rich text fields.
    > - Status
    > - Status Reason
   
-   > [!div class="mx-imgBorder"] 
-   > ![Suggested attributes for configuring chat updates when a field is changed.](../media/suggested-attributes.png "Suggested attributes for configuring chat updates when a field is changed")
+:::image type="content" source="../media/suggested-attributes.png" alt-text="Screenshot of suggested attributes for configuring chat updates when a field is changed."::::
    
 1. Save your changes. Now, automatic notifications are sent whenever the attributes you defined for the entities are updated.
 
@@ -328,11 +321,10 @@ Additionally, if the representative assigned to the record changes, the new repr
 - Only global administrators can configure Teams chat data to sync with Dynamics 365 records.
 - For multisession users, you must enable Teams integration in the productivity pane for the app profile assigned to the signed-in user in order for them to be able to select **Open chat** on the timeline. 
 
-### Enable representatives to view Teams chats on a connected record’s timeline:
-1. In the site map, in **Agent experience**, select **Collaboration**.
-    
-1. In **Embedded chat using Teams**, select **Manage**. 
- 
+### Enable representatives to view Teams chats on a connected record’s timeline
+
+1. In the site map, in **Support experience**, select **Collaboration**.  
+1. In **Embedded chat using Teams**, select **Manage**.  
 1. Set the toggle to **Yes** for **Turn on Microsoft Teams chats inside Dynamics 365**.
 1. Set the toggle to **Yes** for **Sync Teams chats with records (Preview)**.
 
@@ -343,6 +335,6 @@ Additionally, if the representative assigned to the record changes, the new repr
 [Install and set up Microsoft Teams integration](/dynamics365/teams-integration/teams-install-app)  
 [Microsoft Teams integration FAQ](/dynamics365/teams-integration/teams-in-dynamics-faq)  
 [Configure AI suggestions for contacts in Microsoft Teams](configure-teams-collaboration.md)  
-[Collaborate with AI-suggested agents in Microsoft Teams](../use/use-ai-suggested-contacts-teams.md)  
+[Collaborate with AI-suggested representatives in Microsoft Teams](../use/use-ai-suggested-contacts-teams.md)  
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

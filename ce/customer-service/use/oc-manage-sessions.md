@@ -1,16 +1,14 @@
 ---
 title: Manage sessions in the workspace app
-description: Learn how to start and manage sessions using the session panel in Customer Service workspace.
-ms.date: 12/13/2024
-ms.topic: article
+description: Learn how to start and manage sessions using the session panel in Copilot Service workspace.
+ms.date: 04/15/2026
+ms.topic: how-to
 author: neeranelli
 ms.author: nenellim
 ms.reviewer: nenellim
 ---
 
 # Manage sessions in the workspace app
-
-[!INCLUDE[cc-use-with-omnichannel](../../includes/cc-use-with-omnichannel.md)]
 
 As a customer service representative (service representative or representative), you can switch between sessions without losing context of the conversation and customer details. You can handle multiple sessions simultaneously (while preserving customer context) and improve productivity.
 
@@ -68,6 +66,9 @@ If your organization has chosen persistent chat as the mode of conversation, you
 
 You can close any session manually by selecting the **X** button next to the session title. When you hover the cursor on a session, you'll see the **X** button, and if you select the button, a confirmation dialog is shown to you.
 
+> [!NOTE]
+> If your administrator has enabled disposition codes, you must specify at least one disposition code before you can close the session.
+
 ## Mode of the session panel
 
 By default, the session panel is in expanded mode. Use the burger icon to toggle between expand or collapse mode.
@@ -114,10 +115,10 @@ For an authenticated chat, the contact name, account, or title of the case is di
 
 ### Related information
 
-- [Manage applications](oc-manage-applications.md)
-- [Understand conversation states](oc-conversation-state.md)
-- [View communication panel](oc-conversation-control.md)
-- [View agent dashboard and conversations (work items)](oc-agent-dashboard.md)
+[Manage applications](oc-manage-applications.md)  
+[Understand conversation states](oc-conversation-state.md)  
+[View communication panel](oc-conversation-control.md)  
+[View agent dashboard and conversations (work items)](oc-agent-dashboard.md)  
 
 
 [!INCLUDE[footer-include](../../includes/footer-banner.md)]

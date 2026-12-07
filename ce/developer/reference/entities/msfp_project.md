@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msfp_projects(*msfp_projectid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msfp_projects<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -73,6 +72,9 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [msfp_description](#BKMK_msfp_description)
 - [msfp_environmentid](#BKMK_msfp_environmentid)
 - [msfp_environmentregion](#BKMK_msfp_environmentregion)
+- [msfp_isgroupdeleted](#BKMK_msfp_isgroupdeleted)
+- [msfp_isgroupproject](#BKMK_msfp_isgroupproject)
+- [msfp_issharedproject](#BKMK_msfp_issharedproject)
 - [msfp_name](#BKMK_msfp_name)
 - [msfp_permanentID](#BKMK_msfp_permanentID)
 - [msfp_projectId](#BKMK_msfp_projectId)
@@ -106,7 +108,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Stores Customer Insights configuration in JSON format.**|
-|DisplayName|**Customer Insights configuration**|
+|DisplayName|**\[DEPRECATED\] Customer Insights configuration**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msfp_customerinsightsconfiguration`|
@@ -157,7 +159,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Environment ID where project is stored.**|
-|DisplayName|**Environment ID**|
+|DisplayName|**\[DEPRECATED\] Environment ID**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msfp_environmentid`|
@@ -174,7 +176,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Environment region where project is stored.**|
-|DisplayName|**Environment region**|
+|DisplayName|**\[DEPRECATED\] Environment region**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msfp_environmentregion`|
@@ -185,6 +187,54 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |ImeMode|Auto|
 |IsLocalizable|False|
 |MaxLength|100|
+
+### <a name="BKMK_msfp_isgroupdeleted"></a> msfp_isgroupdeleted
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Is Group Deleted**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msfp_isgroupdeleted`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msfp_project_msfp_isgroupdeleted`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msfp_isgroupproject"></a> msfp_isgroupproject
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Is Group Project**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msfp_isgroupproject`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msfp_project_msfp_isgroupproject`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
+
+### <a name="BKMK_msfp_issharedproject"></a> msfp_issharedproject
+
+|Property|Value|
+|---|---|
+|Description|**For internal use only.**|
+|DisplayName|**Is Shared Project**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msfp_issharedproject`|
+|RequiredLevel|None|
+|Type|Boolean|
+|GlobalChoiceName|`msfp_project_msfp_issharedproject`|
+|DefaultValue|False|
+|True Label|Yes|
+|False Label|No|
 
 ### <a name="BKMK_msfp_name"></a> msfp_name
 
@@ -275,7 +325,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |Property|Value|
 |---|---|
 |Description|**Version number of the project template.**|
-|DisplayName|**Template version**|
+|DisplayName|**\[DEPRECATED\] Template version**|
 |IsValidForForm|True|
 |IsValidForRead|True|
 |LogicalName|`msfp_templateversion`|
@@ -714,6 +764,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 
 - [msfp_msfp_project_msfp_alert_project](#BKMK_msfp_msfp_project_msfp_alert_project)
 - [msfp_msfp_project_msfp_alertrule_project](#BKMK_msfp_msfp_project_msfp_alertrule_project)
+- [msfp_msfp_project_msfp_customervoiceuseractivity_project](#BKMK_msfp_msfp_project_msfp_customervoiceuseractivity_project)
 - [msfp_msfp_project_msfp_satisfactionmetric_project](#BKMK_msfp_msfp_project_msfp_satisfactionmetric_project)
 - [msfp_msfp_project_msfp_survey_project](#BKMK_msfp_msfp_project_msfp_survey_project)
 - [msfp_project_AsyncOperations](#BKMK_msfp_project_AsyncOperations)
@@ -722,6 +773,7 @@ These relationships are one-to-many. Listed by **SchemaName**.
 - [msfp_project_PrincipalObjectAttributeAccesses](#BKMK_msfp_project_PrincipalObjectAttributeAccesses)
 - [msfp_project_ProcessSession](#BKMK_msfp_project_ProcessSession)
 - [msfp_project_SyncErrors](#BKMK_msfp_project_SyncErrors)
+- [msfp_satisfactionmetricsurveymapping_projectid_msfp_project](#BKMK_msfp_satisfactionmetricsurveymapping_projectid_msfp_project)
 
 ### <a name="BKMK_msfp_msfp_project_msfp_alert_project"></a> msfp_msfp_project_msfp_alert_project
 
@@ -746,6 +798,18 @@ Many-To-One Relationship: [msfp_alertrule msfp_msfp_project_msfp_alertrule_proje
 |ReferencedEntityNavigationPropertyName|`msfp_msfp_project_msfp_alertrule_project`|
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
+### <a name="BKMK_msfp_msfp_project_msfp_customervoiceuseractivity_project"></a> msfp_msfp_project_msfp_customervoiceuseractivity_project
+
+Many-To-One Relationship: [msfp_customervoiceuseractivity msfp_msfp_project_msfp_customervoiceuseractivity_project](msfp_customervoiceuseractivity.md#BKMK_msfp_msfp_project_msfp_customervoiceuseractivity_project)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msfp_customervoiceuseractivity`|
+|ReferencingAttribute|`msfp_project`|
+|ReferencedEntityNavigationPropertyName|`msfp_msfp_project_msfp_customervoiceuseractivity_project`|
+|IsCustomizable|`True`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
 ### <a name="BKMK_msfp_msfp_project_msfp_satisfactionmetric_project"></a> msfp_msfp_project_msfp_satisfactionmetric_project
 
@@ -843,10 +907,22 @@ Many-To-One Relationship: [syncerror msfp_project_SyncErrors](syncerror.md#BKMK_
 |IsCustomizable|`True`|
 |AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `DoNotDisplay`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: <br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
 
+### <a name="BKMK_msfp_satisfactionmetricsurveymapping_projectid_msfp_project"></a> msfp_satisfactionmetricsurveymapping_projectid_msfp_project
+
+Many-To-One Relationship: [msfp_satisfactionmetricsurveymapping msfp_satisfactionmetricsurveymapping_projectid_msfp_project](msfp_satisfactionmetricsurveymapping.md#BKMK_msfp_satisfactionmetricsurveymapping_projectid_msfp_project)
+
+|Property|Value|
+|---|---|
+|ReferencingEntity|`msfp_satisfactionmetricsurveymapping`|
+|ReferencingAttribute|`msfp_projectid`|
+|ReferencedEntityNavigationPropertyName|`msfp_satisfactionmetricsurveymapping_projectid_msfp_project`|
+|IsCustomizable|`False`|
+|AssociatedMenuConfiguration|AvailableOffline: True<br />Behavior: `UseCollectionName`<br />Group: `Details`<br />Label: <br />MenuId: null<br />Order: 10000<br />QueryApi: null<br />ViewId: `00000000-0000-0000-0000-000000000000`|
+
 
 
 ### See also
 
 [Dataverse table/entity reference](/power-apps/developer/data-platform/reference/about-entity-reference)  
 [Dataverse Web API Reference](/power-apps/developer/data-platform/webapi/reference/about)   
-<xref:Microsoft.Dynamics.CRM.msfp_project?displayProperty=fullName>
+

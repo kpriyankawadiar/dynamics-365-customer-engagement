@@ -1,11 +1,11 @@
 ---
 title: Lead management FAQs
 description: Get answers to frequently asked questions about various aspects of Lead management such as lead qualification, duplicate detection, and scoring. 
-ms.date: 01/24/2025
-ms.topic: troubleshooting
-author: udaykirang
-ms.author: udag
-ms.reviewer: udag
+ms.date: 10/26/2026
+ms.topic: faq
+author: lavanyakr01
+ms.author: lavanyakr
+ms.reviewer: lavanyakr
 ms.owner: shujoshi
 ms.custom:
   - bap-template
@@ -16,7 +16,7 @@ ms.custom:
 
 # Lead management FAQs
 
-This article answers frequently asked questions about Lead management in Dynamics 365 Sales, Sales premium, and Sales professional.
+This article answers frequently asked questions about Lead management in Dynamics 365 Sales.
 
 ## FAQs about lead qualification experience
 
@@ -56,6 +56,18 @@ The **New Opportunity** button is disabled in the following scenarios:
 
 For more information, see [Customize opportunity creation experience for qualified leads](define-lead-qualification-experience.md#customize-opportunity-creation-experience-for-qualified-leads).
 
+## Why can't I see the business process flow on all the newly created opportunities?
+
+A lead's business process flow can only be associated with one opportunity record. If you create multiple opportunities for a lead, the business process flow is only associated with the default opportunity record.
+
+To associate the business process flow with a different opportunity,
+
+1. Open the lead record and select the **Qualify** section of the process bar.
+1. Select **Set Active** and then select **Next Stage**.
+   You'll see all the opportunities you created for the lead.
+1. Select the opportunity you want to associate with the business process flow and save the record.
+1. Open the opportunity record to verify whether the business process flow is associated with the record.
+
 ### Why can't I edit the account and contact records in the Qualify lead side pane?
 
 If your admin has set account and contact records to be created automatically, these records aren't editable in the Qualify lead side pane. To make changes, you need to close the side pane, edit the details in the Lead form, and then select **Qualify** again. 
@@ -86,8 +98,8 @@ When a lead is qualified, certain fields from the lead are automatically mapped 
 
 While qualifying a lead, one of the following errors occurs due to duplicate leads:
 
-- Lead record was not created or updated because a duplicate of the current record already exists. 
-- Opportunity record was not created or updated because a duplicate of the current record already exists.
+- Lead record wasn't created or updated because a duplicate of the current record already exists. 
+- Opportunity record wasn't created or updated because a duplicate of the current record already exists.
 
 If the [duplicate detection rules](/power-platform/admin/set-up-duplicate-detection-rules-keep-data-clean) feature is enabled in your organization, the application won't allow qualification of leads if duplicates of that lead exist. To mitigate the issue, try the following resolutions:
 
@@ -129,11 +141,14 @@ Install [!INCLUDE[pn_dynamics_sales_insights](../includes/pn-dynamics-sales-insi
 - To build a lead scoring model, you need to have a minimum of 40 qualified and 40 disqualified leads.  
 - To build an opportunity scoring model, you need to have a minimum of 40 won and 40 lost opportunities.  
 - The leads and opportunities must have been created on or after January 1 of the previous year.
+- Enable auto-retraining so that the model can update itself with recent outcomes without manual intervention.
 
 <a name="scoring-minimum-requirement"></a>
 ### How do I verify whether I have the required number of leads or opportunities to create a scoring model?
 
-Before you create a lead or opportunity scoring model, you need to ensure that you have a minimum of 40 qualified and 40 disqualified leads or 40 won and 40 lost opportunities to train the model. You can select a time frame between 3 months and 2 years to train the model.
+Before you create a lead or opportunity scoring model, you need to ensure that you have a minimum of 40 qualified and 40 disqualified leads or 40 won and 40 lost opportunities to train the model. If you have more than the minimum requirement, ensure that the data is balanced between the two outcomes (qualified vs. disqualified or won vs. lost) for better model performance.
+
+You can select a time frame between 3 months and 2 years to train the model. Increase the time frame to one to two years if you don't have the required number of leads or opportunities within a shorter time frame.
 
 Let's understand the minimum requirement with an example scenario:
 
@@ -161,13 +176,17 @@ You want to build a lead scoring model and train it with leads created and close
 
 ### Why aren't my leads or opportunities scored or rescored?
 
-If a lead or opportunity is not scored or the score is not updated, ensure that the following conditions are met:
+If a lead or opportunity isn't scored or the score isn't updated, ensure that the following conditions are met:
 
 - The scoring model is published.
 - The record is in the **Open** state.
 - The record meets all the conditions defined in the scoring model.
 - The record is using the same business process flow that is configured in the scoring model.
 - The record was created within the last 2 years from the current date. The model checks the date every time it scores a record. If a record was scored earlier but goes outside the 2-year window in the next scoring cycle, the score won't be updated.
+- If the newly calculated score is the same as the current score, the score displayed remains unchanged even after scoring process completes.
+
+Enable auto-retraining so the model can update itself with recent outcomes without manual intervention each time. If there are limited opportunities, consider extending the training period for the predictive model to one to two years. Ensure the data contains a balanced mix of won and lost cases. Retrain the model to reflect recent outcomes, especially if the data has changed, and check the model's production performance to determine if the issue remains.
+
 
 ### How frequently are the predictive lead scores updated?
 
@@ -195,7 +214,7 @@ Grades are just a grouping of scores in four buckets that the admin can configur
 
 ### What happens when duplicates are found while qualifying leads?
 
-When qualifying a lead, if a duplicate account or contact is detected while creating new records, you'll see a duplicate warning. Depending on whether your system administrator has enabled the improved duplicate detection and merge experience, you'll see the options to resolve duplicates. More information: [Enable the improved duplicate detection and merge experience](/power-platform/admin/enable-improved-duplicate-detection)
+When you qualify a lead and create new records, the system checks for duplicate accounts or contacts. If it finds any, it shows a duplicate warning. If your system administrator enables the improved duplicate detection and merge experience, you see options to resolve duplicates. For more information, see [Merge duplicate records](/power-apps/user/merge-duplicate-records).
 
 ### What's the difference between the duplicate detection capability in Power Platform and Dynamics 365 Sales?
 
@@ -216,8 +235,7 @@ More information: [Enable duplicate lead detection](enable-duplicate-lead-detect
 
 When the improved duplicate detection experience is disabled, you'll see the **Duplicate warning** dialog box.
 
-> [!div class="mx-imgBorder"] 
-> ![Screenshot of the Duplicate warning dialog box.](media/duplicate-records-warning.png "Duplicate warning while qualifying a lead")
+:::image type="content" source="media/duplicate-records-warning.png" alt-text="Screenshot of the Duplicate warning dialog box shown when a potential duplicate account or contact is detected while qualifying a lead.":::
 
 In the **Account** and **Contact** fields, select the matching account and contact record and then select **Continue**. To ignore the duplicate warning and create new records, leave the Account and Contact fields blank, and select **Continue**.
 
@@ -227,8 +245,7 @@ The **Account** and **Contact** lookup fields are filtered with matched results 
 
 When the improved duplicate detection and merge experience is enabled, you'll see the **Account or Contact may already exist** dialog box.
 
-> [!div class="mx-imgBorder"] 
-> ![Screenshot of dialog box showing records that might already exist.](media/duplicate-records-already-exists.png "Records may already exist")
+:::image type="content" source="media/duplicate-records-already-exists.png" alt-text="Screenshot of the dialog listing matched accounts and contacts when the improved duplicate detection and merge experience is enabled.":::
 
 The **Matched accounts** and **Matched contacts** sections will show all the matching records (based on the duplicate detection rules) along with additional information to precisely identify the record to which the lead should be linked.
 

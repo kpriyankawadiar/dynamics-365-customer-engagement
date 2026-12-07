@@ -9,7 +9,7 @@ metadata:
   author: lavanyakr01
   ms.author: lavanyakr
   ms.reviewer: lavanyakr
-  ms.date: 02/07/2025
+  ms.date: 08/12/2025
   ms.custom: bap-template
   hide_bc: true
 
@@ -93,6 +93,14 @@ additionalContent:
         text: LinkedIn Sales Navigator integration
       - url: install-lsi-solution.md
         text: Install LinkedIn Sales Insights
+    - title: Autonomous AI agents
+      links:
+      - url: configure-sales-qualification-agent.md
+        text: Set up and configure the Sales Qualification Agent
+      - url: configure-sales-opportunity-agent.md
+        text: Configure the Sales Opportunity Agent 
+      - url: sales-dev-agent/activate-agent.md
+        text: Activate the Sales Development agent
     - title: Copilot
       links: 
       - url: enable-setup-copilot.md
@@ -128,14 +136,22 @@ additionalContent:
         text: Manage opportunities
       - url: sales-transactions.md
         text: Manage quote, order, and invoice
+    - title: Autonomous AI agents
+      links:
+      - url: use-sales-qualification-agent.md
+        text: Work on leads handed over by the Sales Qualification Agent 
+      - url: monitor-leads-by-sales-qualification-agent.md
+        text: Monitor leads handled by the Sales Qualification Agent 
+      - url: use-sales-opportunity-agent.md  
+        text: Work on opportunities handled by the Sales Opportunity Agent
+      - url: sales-dev-agent/create-instance.md
+        text: Create a Sales Development agent instance
     - title: Copilot
       links: 
       - url: use-sales-copilot.md
         text: Ask questions of Copilot
       - url: copilot-get-information.md
         text: Get Copilot summaries for records
-      - url: compose-send-email-copilot.md
-        text: Compose and send email messages using Copilot
       - url: copilot-get-doc-suggestions.md
         text: Get content recommendations and answers from SharePoint
       - url: responsible-ai-overview.md
@@ -199,10 +215,10 @@ additionalContent:
     items:
         # Card
         
-        - title: Microsoft 365 Copilot for Sales
+        - title: Sales agent
           summary: Use Microsoft 365 applications to automatically capture, access, and register data into any CRM system. 
           url: /Viva/sales/introduction
-        - title: Dynamics 365 Customer Insights
+        - title: Dynamics 365 Customer Insights - Data
           summary: Connect data from various transactional, behavioral, and observational sources to create a 360-degree customer view.
           url: /dynamics365/customer-insights/
         - title: Dynamics 365 Customer Insights - Journeys
@@ -211,3 +227,4 @@ additionalContent:
         - title: Microsoft Power Platform
           summary: Build custom apps using Power Apps, automate workflows to improve business productivity using Power Automate, and analyze data for insights using Power BI. 
           url: /power-platform
+

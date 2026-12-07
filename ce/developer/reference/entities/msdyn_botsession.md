@@ -30,7 +30,6 @@ Messages represent operations that can be performed on the table. They may also 
 | `IsValidStateTransition`<br />Event: False |<xref:Microsoft.Dynamics.CRM.IsValidStateTransition?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.IsValidStateTransitionRequest>|
 | `ModifyAccess`<br />Event: True |<xref:Microsoft.Dynamics.CRM.ModifyAccess?displayProperty=nameWithType /> |<xref:Microsoft.Crm.Sdk.Messages.ModifyAccessRequest>|
 | `PurgeRetainedContent`<br />Event: True |<xref:Microsoft.Dynamics.CRM.PurgeRetainedContent?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
-| `Restore`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Restore?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retain`<br />Event: True |<xref:Microsoft.Dynamics.CRM.Retain?displayProperty=nameWithType /> |[Learn to use messages with the SDK for .NET](/power-apps/developer/data-platform/org-service/use-messages)|
 | `Retrieve`<br />Event: True |`GET` /msdyn_botsessions(*msdyn_botsessionid*)<br />See [Retrieve](/powerapps/developer/data-platform/webapi/retrieve-entity-using-web-api) |[Retrieve records](/power-apps/developer/data-platform/org-service/entity-operations-retrieve)|
 | `RetrieveMultiple`<br />Event: True |`GET` /msdyn_botsessions<br />See [Query data](/power-apps/developer/data-platform/webapi/query-data-web-api) |[Query data](/power-apps/developer/data-platform/org-service/entity-operations-query-data)|
@@ -70,9 +69,13 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 - [ImportSequenceNumber](#BKMK_ImportSequenceNumber)
 - [msdyn_botid](#BKMK_msdyn_botid)
 - [msdyn_botsessionId](#BKMK_msdyn_botsessionId)
+- [msdyn_convtranscriptid](#BKMK_msdyn_convtranscriptid)
 - [msdyn_csatscore](#BKMK_msdyn_csatscore)
 - [msdyn_endedon](#BKMK_msdyn_endedon)
 - [msdyn_isengaged](#BKMK_msdyn_isengaged)
+- [msdyn_lastsessionoutcome](#BKMK_msdyn_lastsessionoutcome)
+- [msdyn_lastsessionoutcomereason](#BKMK_msdyn_lastsessionoutcomereason)
+- [msdyn_mcsbotsessionid](#BKMK_msdyn_mcsbotsessionid)
 - [msdyn_Name](#BKMK_msdyn_Name)
 - [msdyn_outcome](#BKMK_msdyn_outcome)
 - [msdyn_outcomereason](#BKMK_msdyn_outcomereason)
@@ -128,6 +131,23 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |RequiredLevel|SystemRequired|
 |Type|Uniqueidentifier|
 
+### <a name="BKMK_msdyn_convtranscriptid"></a> msdyn_convtranscriptid
+
+|Property|Value|
+|---|---|
+|Description|**Conversation Transcript Id**|
+|DisplayName|**Conversation Transcript Id**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_convtranscriptid`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|100|
+
 ### <a name="BKMK_msdyn_csatscore"></a> msdyn_csatscore
 
 |Property|Value|
@@ -175,6 +195,75 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |True Label|Yes|
 |False Label|No|
 
+### <a name="BKMK_msdyn_lastsessionoutcome"></a> msdyn_lastsessionoutcome
+
+|Property|Value|
+|---|---|
+|Description|**Represents the last bot session outcome.**|
+|DisplayName|**Last Bot Session Outcome**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_lastsessionoutcome`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|419570000|
+|GlobalChoiceName|`msdyn_lastsessionoutcome`|
+
+#### msdyn_lastsessionoutcome Choices/Options
+
+|Value|Label|
+|---|---|
+|419570000|**None**|
+|419570001|**Abandoned**|
+|419570002|**Escalated**|
+|419570003|**Resolved**|
+
+### <a name="BKMK_msdyn_lastsessionoutcomereason"></a> msdyn_lastsessionoutcomereason
+
+|Property|Value|
+|---|---|
+|Description|**Represents the reason for the last bot session outcome.**|
+|DisplayName|**Last Bot Session Outcome Reason**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_lastsessionoutcomereason`|
+|RequiredLevel|None|
+|Type|Picklist|
+|DefaultFormValue|419580000|
+|GlobalChoiceName|`msdyn_lastsessionoutcomereason`|
+
+#### msdyn_lastsessionoutcomereason Choices/Options
+
+|Value|Label|
+|---|---|
+|419580000|**No Error**|
+|419580001|**User Error**|
+|419580002|**System Error**|
+|419580003|**User Exit**|
+|419580004|**Agent Transfer Without Error**|
+|419580005|**Agent Transfer Requested By User**|
+|419580006|**Resolved**|
+|419580007|**Agent Transfer Configured By Author**|
+|419580008|**Agent Transfer From Question Max Attempts**|
+|419580009|**Agent Transfer Max Silence Detected**|
+
+### <a name="BKMK_msdyn_mcsbotsessionid"></a> msdyn_mcsbotsessionid
+
+|Property|Value|
+|---|---|
+|Description|**MCS Bot Session Id**|
+|DisplayName|**MCS Bot Session Id**|
+|IsValidForForm|True|
+|IsValidForRead|True|
+|LogicalName|`msdyn_mcsbotsessionid`|
+|RequiredLevel|None|
+|Type|String|
+|Format|Text|
+|FormatName|Text|
+|ImeMode|Auto|
+|IsLocalizable|False|
+|MaxLength|501|
+
 ### <a name="BKMK_msdyn_Name"></a> msdyn_Name
 
 |Property|Value|
@@ -219,7 +308,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 
 |Property|Value|
 |---|---|
-|Description|**Bot Session Outcome Reason:  NoError, UserError, SystemError, UserExit, AgentTransferWithoutError, AgentTransferRequestedByUser, Resolved, AgentTransferConfiguredByAuthor, or AgentTransferFromQuestionMaxAttempts from option, sessionoutcomereason**|
+|Description|**Bot Session Outcome Reason:  NoError, UserError, SystemError, UserExit, AgentTransferWithoutError, AgentTransferRequestedByUser, Resolved, AgentTransferConfiguredByAuthor, AgentTransferFromQuestionMaxAttempts, or AgentTransferMaxSilenceDetected from option, sessionoutcomereason**|
 |DisplayName|**Bot Session Outcome Reason**|
 |IsValidForForm|True|
 |IsValidForRead|True|
@@ -242,6 +331,7 @@ These columns/attributes return true for either **IsValidForCreate** or **IsVali
 |419560006|**resolved**|
 |419560007|**agentTransferConfiguredByAuthor**|
 |419560008|**agentTransferFromQuestionMaxAttempts**|
+|419560009|**agentTransferMaxSilenceDetected**|
 
 ### <a name="BKMK_msdyn_sessionid"></a> msdyn_sessionid
 

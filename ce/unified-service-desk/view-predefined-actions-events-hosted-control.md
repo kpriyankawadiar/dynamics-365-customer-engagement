@@ -2,14 +2,13 @@
 title: "View predefined UII actions and events for hosted controls | MicrosoftDocs"
 description: "Find information about how you can view predefined UII actions and events for hosted controls in Unified Service Desk."
 ms.date: 06/27/2024
-ms.topic: article
+ms.topic: how-to
 author: gandhamm
 ms.author: mgandham
 ms.reviewer: mgandham
 search.audienceType: 
   - customizer
   - developer
-ms.custom: evergreen
 ---
 # View predefined actions and events for a hosted control in Unified Service Desk
 
